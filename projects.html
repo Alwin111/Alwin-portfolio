@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Projects — Alwin Varghese</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -40,34 +40,46 @@
       <!-- Vanguard — Featured -->
       <a href="projects/vanguard.html" class="featured-card" style="text-decoration:none;color:inherit">
         <div class="featured-img">
-          <img src="img/vanguard_pcb_front.webp" alt="Vanguard PCB front">
+          <img src="img/vanguard_pcb_front.webp" alt="Vanguard PCB front" width="1200" height="1200" loading="lazy">
         </div>
         <div class="featured-body">
           <span class="badge">★ Flagship</span>
-          <h3>Vanguard — Portable Hardware Security Lab</h3>
-          <p>A handheld, battery-powered security platform built for the bi0s Hardware team. Equal parts badge, field radio, games console, and live CTF target — designed to be handed to a participant who can play with it and hack it on the same device.</p>
-          <div class="featured-tech">ESP32-S3 · LoRa · BLE · ESP-IDF · KiCad</div>
+          <h3>Vanguard — Portable Hardware Security Badge</h3>
+          <p>May – Aug 2026 · Team project, bi0s Hardware. ESP32-S3 firmware integrating LoRa, BLE, an ST7789 TFT, joystick, addressable LEDs and buzzer, with LoRa radio chat, PeerDrop and satellite-themed CTF challenges.</p>
+          <div class="featured-tech">ESP32-S3 · LoRa · BLE · ESP-IDF · FreeRTOS</div>
+        </div>
+      </a>
+
+      <!-- CompatrIoT -->
+      <a href="https://github.com/traboda/CompatrIoT" target="_blank" rel="noopener" class="card project-card" style="text-decoration:none;color:inherit">
+        <div class="card-body">
+          <h3>CompatrIoT — Hardware Security Training Platform</h3>
+          <p>2026 · Contributor. Open-source, offline platform for UART, I²C, SPI, SWD, CAN/UDS, BLE and Wi-Fi training across 18 hands-on challenges.</p>
+          <div class="card-footer">
+            <span class="card-tech">ESP32-C6 · STM32F103 · W5500</span>
+            <span class="card-link">GitHub →</span>
+          </div>
         </div>
       </a>
 
       <!-- D4RK NULL -->
       <a href="projects/d4rk-null.html" class="card project-card" style="text-decoration:none;color:inherit">
         <div class="card-body">
-          <h3>D4RK NULL — ML-Based Adaptive PI Controller</h3>
-          <p>LSTM-based adaptive controller that monitors error and disturbance history to generate real-time gain corrections for self-adjusting PI control. 2nd Runner-Up at Caterpillar Tech Challenge 2026.</p>
+          <h3>ML-Based Adaptive PI Controller</h3>
+          <p>2025 – present · LSTM trained on 448 Simulink-simulated operating conditions to predict Kp/Ki for each control cycle. 2nd Runner-Up &amp; Special Mention, Caterpillar 2026 Tech Challenge.</p>
           <div class="card-footer">
-            <span class="card-tech">Python · TensorFlow · Simulink</span>
+            <span class="card-tech">Python · TensorFlow/Keras · Simulink</span>
             <span class="card-link">View Project →</span>
           </div>
         </div>
       </a>
 
       <!-- PeerDrop -->
-      <a href="projects.html" class="card project-card" style="text-decoration:none;color:inherit">
-        <img class="card-img" src="img/peerdrop.webp" alt="PeerDrop">
+      <a href="https://github.com/Alwin111/PeerDrop" target="_blank" rel="noopener" class="card project-card" style="text-decoration:none;color:inherit">
+        <img class="card-img" src="img/peerdrop.webp" alt="PeerDrop" width="1200" height="800" loading="lazy">
         <div class="card-body">
           <h3>PeerDrop</h3>
-          <p>BLE peer-to-peer secure data exchange on ESP32 with RSSI-based proximity verification. Zero cloud, zero persistent identifiers.</p>
+          <p>Dec 2025 – Jan 2026 · BLE peer-to-peer secure data exchange on ESP32 with RSSI-based proximity verification.</p>
           <div class="card-footer">
             <span class="card-tech">ESP32 · BLE · C++ · RSSI</span>
             <span class="card-link">GitHub →</span>
@@ -75,54 +87,90 @@
         </div>
       </a>
 
+      <!-- AutoFuzzer -->
+      <article class="card project-card">
+        <div class="card-body">
+          <h3>AutoFuzzer — Embedded Communication Fuzzer</h3>
+          <p>Aug – Sep 2026. Standalone ESP32 fuzzer injecting mutated UART, SPI and I²C packets; Python companion for replay, minimisation and robustness scoring.</p>
+          <div class="card-footer">
+            <span class="card-tech">ESP32 · C/C++ · Python</span>
+            <span class="card-link"><span hidden><!-- TODO: repo link --></span>Details pending</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Digital Cognitive Extension -->
+      <article class="card project-card">
+        <div class="card-body">
+          <h3>Digital Cognitive Extension — Wearable Memory Device</h3>
+          <p>Apr – May 2026. Raspberry Pi Zero 2W system with GPIO capture, offline speech-to-text, SQLite storage, TTS playback and I²C OLED feedback.</p>
+          <div class="card-footer">
+            <span class="card-tech">Raspberry Pi Zero 2W · Python · SQLite</span>
+            <span class="card-link"><span hidden><!-- TODO: photo --></span>Details pending</span>
+          </div>
+        </div>
+      </article>
+
       <!-- SmartPocket -->
-      <a href="projects.html" class="card project-card" style="text-decoration:none;color:inherit">
-        <img class="card-img" src="img/smartpocket.webp" alt="SmartPocket Tutor">
+      <article class="card project-card">
+        <img class="card-img" src="img/smartpocket.webp" alt="SmartPocket Tutor" width="1200" height="800" loading="lazy">
         <div class="card-body">
           <h3>SmartPocket Tutor</h3>
-          <p>Voice AI assistant on ESP32 with OLED display and speaker for on-device interaction and learning.</p>
+          <p>May – Jun 2025 · Hybrid edge-and-cloud voice assistant: ESP32 handles voice I/O and OLED, cloud services provide speech recognition, Gemini LLM and TTS. Research paper submitted to ICESC 2026.</p>
           <div class="card-footer">
-            <span class="card-tech">ESP32 · Voice AI · OLED</span>
-            <span class="card-link">GitHub →</span>
+            <span class="card-tech">ESP32 · Gemini · OLED · Cloud AI</span>
+            <span class="card-link">Project details</span>
           </div>
         </div>
-      </a>
+      </article>
 
-      <!-- Meta-Learning -->
-      <a href="projects.html" class="card project-card" style="text-decoration:none;color:inherit">
+      <!-- Guardian -->
+      <article class="card project-card">
         <div class="card-body">
-          <h3>Meta-Learning Optimization Framework</h3>
-          <p>Automatically selects the optimal optimization strategy for deploying pre-trained ML models on constrained edge hardware.</p>
+          <h3>Guardian — IoT Security Framework</h3>
+          <p>FastAPI server, React dashboard and ESP32-C6 agent on FreeRTOS, with a pytest suite.</p>
           <div class="card-footer">
-            <span class="card-tech">Python · TensorFlow · ONNX</span>
-            <span class="card-link">GitHub →</span>
+            <span class="card-tech">FastAPI · React · ESP32 · FreeRTOS · pytest</span>
+            <span class="card-link"><span hidden><!-- TODO: link and date --></span>Details pending</span>
           </div>
         </div>
-      </a>
+      </article>
 
       <!-- Audio Encryption -->
-      <a href="projects.html" class="card project-card" style="text-decoration:none;color:inherit">
+      <article class="card project-card">
         <div class="card-body">
-          <h3>Audio Encryption Device</h3>
-          <p>Real-time hardware voice encryption. Plug-and-play device for secure voice communication.</p>
+          <h3>Audio Encryption Device <span class="status">In progress</span></h3>
+          <p>Aug 2025 – ongoing. External USB-based module with ESP32 ESP-IDF firmware, I²C digital microphone and dynamic key-cycling; a receiver device decrypts in real time.</p>
           <div class="card-footer">
-            <span class="card-tech">Embedded C · Hardware · Encryption</span>
-            <span class="card-link">GitHub →</span>
+            <span class="card-tech">ESP32 · ESP-IDF · I²C · Encryption</span>
+            <span class="card-link">In progress</span>
           </div>
         </div>
-      </a>
+      </article>
 
       <!-- BLE Tracking -->
-      <a href="projects.html" class="card project-card" style="text-decoration:none;color:inherit">
+      <article class="card project-card">
         <div class="card-body">
           <h3>BLE Asset Tracking System</h3>
-          <p>Hospital-grade asset tracking using ESP32 BLE beacons and Raspberry Pi server. RSSI-based triangulation with a live monitoring dashboard. Scalable mesh — add more nodes to cover larger floor plans.</p>
+          <p>In progress · BLE-based asset tracking project.</p>
           <div class="card-footer">
-            <span class="card-tech">ESP32 · BLE · Raspberry Pi · MQTT</span>
-            <span class="card-link">GitHub →</span>
+            <span class="card-tech">ESP32 · BLE · C++</span>
+            <span class="card-link">In progress</span>
           </div>
         </div>
-      </a>
+      </article>
+
+      <!-- Meta-Learning -->
+      <article class="card project-card">
+        <div class="card-body">
+          <h3>Meta-Learning Optimization Framework</h3>
+          <p>In progress · Python framework for optimisation strategies for pre-trained machine-learning models on constrained edge hardware.</p>
+          <div class="card-footer">
+            <span class="card-tech">Python</span>
+            <span class="card-link">In progress</span>
+          </div>
+        </div>
+      </article>
 
     </div>
   </div>

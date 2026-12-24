@@ -5,10 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Alwin Varghese — Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 
 <!-- NAV -->
 <nav id="navbar">
@@ -16,6 +17,7 @@
   <ul class="nav-links" id="navLinks">
     <li><a href="index.html" class="active">Home</a></li>
     <li><a href="projects.html">Projects</a></li>
+    <li><a href="#talks">Talks &amp; Events</a></li>
     <li><a href="achievements.html">Achievements</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="contact.html">Contact</a></li>
@@ -28,17 +30,50 @@
 <!-- HERO -->
 <section class="hero" id="top">
   <div class="hero-content">
-    <h1 class="animate-in">Hi, I'm <span class="accent">Alwin</span>.</h1>
-    <p class="tagline animate-in d1">Embedded systems engineer and wireless security researcher at bi0s Hardware. I build things that talk wirelessly — and find vulnerabilities in the protocols most people trust.</p>
+    <h1 class="animate-in">Hi, I'm <span class="accent">Alwin Varghese</span>.</h1>
+    <p class="tagline animate-in d1">Hardware Security Researcher · RF / Wireless Exploitation · Embedded Systems</p>
+    <p class="hero-intro animate-in d1">Hardware security researcher and developer working on embedded systems, RF communications, BLE, SDR and custom PCB design. Co-Lead of bi0s Hardware — building and breaking wireless and embedded devices, mentoring the team, and writing hardware CTF challenges used at national and international events.</p>
     <div class="hero-buttons animate-in d2">
       <a href="projects.html" class="btn btn-primary">View Projects →</a>
       <a href="about.html" class="btn btn-ghost">About Me</a>
     </div>
     <div class="hero-stats animate-in d3">
-      <div class="stat-item"><span class="stat-val">bi0s</span><span class="stat-label">HW Security Team</span></div>
+      <div class="stat-item"><span class="stat-val">2×</span><span class="stat-label">Black Hat Arsenal</span></div>
+      <div class="stat-item"><span class="stat-val">3×</span><span class="stat-label">Talks</span></div>
       <div class="stat-item"><span class="stat-val">Top 10</span><span class="stat-label">ISEA ISAP CTF 2025</span></div>
-      <div class="stat-item"><span class="stat-val">6+</span><span class="stat-label">Projects Built</span></div>
-      <div class="stat-item"><span class="stat-val">2nd</span><span class="stat-label">Caterpillar Tech Challenge</span></div>
+      <div class="stat-item"><span class="stat-val">18</span><span class="stat-label">CompatrIoT Challenges</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TALKS & EVENTS -->
+<section class="section talks-section" id="talks">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">Talks &amp; Events</div>
+      <h2 class="section-title">Recent and upcoming</h2>
+    </div>
+    <div class="talk-timeline">
+      <article class="talk-item reveal">
+        <time datetime="2027-03-02">2–3 Mar 2027</time>
+        <div><h3>Black Hat Asia Arsenal 2027 <span class="status">Upcoming</span></h3><p>CompatrIoT: A Multi-Domain Cyber-Physical Security Range — submission approved 2 Dec 2026; public announcement 3 Dec.</p></div>
+      </article>
+      <article class="talk-item reveal">
+        <time datetime="2026-11-17">17–18 Nov 2026</time>
+        <div><h3>CODE BLUE 2026, Tokyo — remote volunteer</h3><p>Authored embedded and wireless challenges on the Vanguard badge and CompatrIoT platform. Contributed remotely.</p></div>
+      </article>
+      <article class="talk-item reveal">
+        <time datetime="2026-10-30">30 Oct 2026, 1:30 PM</time>
+        <div><h3>Black Hat India 2026 — Arsenal Lab</h3><p>Presented “Sysrupt: Portable OT Cyber Range” with Gautham Sai at the Sheraton Grand Bangalore.</p></div>
+      </article>
+      <article class="talk-item reveal">
+        <time>2026 <span hidden><!-- TODO: exact date --></span></time>
+        <div><h3>IndiaFOSS 2026 — Security Devroom</h3><p>“Extracting AES Keys from Embedded Devices Using Open Source Hardware” — power analysis and ChipWhisperer, with Gautham Sai.</p></div>
+      </article>
+      <article class="talk-item reveal">
+        <time datetime="2026-09">Sep 2026</time>
+        <div><h3>bi0s Meetups, Kochi</h3><p>“Introduction to Side-Channel Analysis,” with Gautham Sai.</p></div>
+      </article>
     </div>
   </div>
 </section>
@@ -59,9 +94,9 @@
         </div>
         <div class="featured-body">
           <span class="badge">★ Flagship</span>
-          <h3>Vanguard — Portable Hardware Security Lab</h3>
-          <p>A handheld, battery-powered security platform built for the bi0s Hardware team. Badge, field radio, games console, and live CTF target — all in one device.</p>
-          <div class="featured-tech">ESP32-S3 · LoRa · BLE · ESP-IDF</div>
+          <h3>Vanguard — Portable Hardware Security Badge</h3>
+          <p>May – Aug 2026 · Team project, bi0s Hardware. ESP32-S3 C++ firmware integrating LoRa, BLE, an ST7789 TFT, joystick, LEDs and buzzer, with LoRa Radio Chat, PeerDrop and satellite-themed CTF challenges.</p>
+          <div class="featured-tech">ESP32-S3 · LoRa · BLE · ESP-IDF · FreeRTOS</div>
         </div>
       </a>
 
@@ -82,7 +117,7 @@
         <img class="card-img" src="img/peerdrop.webp" alt="PeerDrop">
         <div class="card-body">
           <h3>PeerDrop</h3>
-          <p>BLE peer-to-peer secure data exchange with RSSI-based proximity verification. Zero cloud, zero persistent identifiers.</p>
+          <p>Dec 2025 – Jan 2026 · BLE peer-to-peer secure data exchange on ESP32 with RSSI-based proximity verification.</p>
           <div class="card-footer">
             <span class="card-tech">ESP32 · BLE · C++ · RSSI</span>
             <span class="card-link">View Project →</span>
@@ -95,9 +130,9 @@
         <img class="card-img" src="img/smartpocket.webp" alt="SmartPocket Tutor">
         <div class="card-body">
           <h3>SmartPocket Tutor</h3>
-          <p>Voice AI assistant on ESP32 with OLED display and speaker for on-device interaction and learning.</p>
+          <p>Hybrid edge-and-cloud voice assistant: ESP32 handles voice I/O and OLED feedback; cloud services provide speech recognition, Gemini LLM and TTS.</p>
           <div class="card-footer">
-            <span class="card-tech">ESP32 · Voice AI · OLED</span>
+            <span class="card-tech">ESP32 · Gemini · OLED · Cloud AI</span>
             <span class="card-link">View Project →</span>
           </div>
         </div>
@@ -121,22 +156,12 @@
 </footer>
 
 <script>
-// Nav scroll effect
-const nav = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 10);
-});
-
-// Mobile nav toggle
-const toggle = document.getElementById('navToggle');
-const links = document.getElementById('navLinks');
-toggle.addEventListener('click', () => links.classList.toggle('open'));
-
-// Scroll reveal
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
-}, { threshold: 0.1 });
-document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+const nav=document.getElementById('navbar'),toggle=document.getElementById('navToggle'),links=document.getElementById('navLinks');
+let last=0;
+window.addEventListener('scroll',()=>{const y=window.scrollY;nav.classList.toggle('scrolled',y>24);nav.classList.toggle('nav-hidden',y>last&&y>120);last=y},{passive:true});
+toggle.addEventListener('click',()=>links.classList.toggle('open'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.setProperty('--i',Math.min(i%5,4));io.observe(el)});
 </script>
 </body>
 </html>
