@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vanguard — Alwin Varghese</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -44,7 +44,7 @@
     </h1>
 
     <p style="font-size:1rem;color:var(--text);margin-top:.8rem;max-width:600px;line-height:1.7">
-      A handheld, battery-powered hardware security platform built for the bi0s Hardware team. Equal parts badge, field radio, games console, and live CTF target.
+      A handheld hardware security badge built for the bi0s Hardware team, with LoRa radio chat, BLE interactions and on-device CTF challenges.
     </p>
 
     <!-- Full hero image — both PCBs side by side -->
@@ -65,7 +65,6 @@
       <span class="tag tag-accent">LoRa</span>
       <span class="tag tag-accent">BLE</span>
       <span class="tag tag-accent">ESP-IDF</span>
-      <span class="tag tag-accent">KiCad</span>
       <span class="tag tag-accent">MIT License</span>
     </div>
 
@@ -81,9 +80,10 @@
 <!-- OVERVIEW -->
 <div class="project-section">
   <h2>Overview</h2>
-  <p>Vanguard is a <strong style="color:var(--text-bright)">handheld, battery-powered hardware security platform</strong> designed for the bi0s Hardware team — India's premier hardware security student group. It combines a badge, field radio, games console, and live CTF target into a single portable device.</p>
-  <p>The core idea: build a device that a participant can <strong style="color:var(--text-bright)">play with and hack on the same hardware</strong>. The CTF system runs directly on the badge, creating a self-contained security challenge environment that doesn't require external infrastructure.</p>
-  <p>Vanguard is built around the <strong style="color:var(--text-bright)">ESP32-S3</strong> microcontroller, chosen for its dual-core architecture, integrated Wi-Fi and Bluetooth, and extensive peripheral support. The device communicates via <strong style="color:var(--text-bright)">LoRa</strong> for long-range mesh networking and <strong style="color:var(--text-bright)">BLE</strong> for short-range interactions.</p>
+  <p>Vanguard is a handheld hardware security badge developed as a team project for bi0s Hardware. It combines LoRa radio chat, BLE interactions, interactive games and on-device CTF challenges.</p>
+  <p>Four-stage on-device CTF progression: UART recon, RF/protocol reverse engineering, authenticated uplink scripting and file-format forensics. The platform also includes games and a companion satellite simulator.</p>
+  <p>Vanguard is built around the ESP32-S3 and uses ESP-IDF with FreeRTOS for its firmware.</p>
+  <p><strong style="color:var(--text-bright)">Team scope:</strong> Gautham Sai publicly led the hardware and custom-PCB development, while Alwin's documented scope covers C++/ESP-IDF firmware, LoRa Radio Chat with Morse/CW, BLE PeerDrop and satellite-themed CTF content. Alwin's individual PCB credit remains to be confirmed.</p>
 </div>
 
 <div class="project-divider"><hr></div>
@@ -91,7 +91,7 @@
 <!-- HOW IT WORKS -->
 <div class="project-section">
   <h2>How It Works</h2>
-  <p>The system architecture follows a modular firmware design where each subsystem operates independently but communicates through a shared event bus:</p>
+  <p>The platform combines several firmware modes and peripherals on a single ESP32-S3 badge:</p>
 
   <div class="feature-grid">
     <div class="feature-item">
@@ -99,8 +99,8 @@
       <p>Progressive difficulty challenge framework with real-time scoring. Each level introduces new attack vectors — from basic reconnaissance to full protocol exploitation.</p>
     </div>
     <div class="feature-item">
-      <h4>📡 LoRa Mesh Network</h4>
-      <p>Long-range device-to-device communication for field operations. Multiple Vanguard units can form an ad-hoc mesh network without external infrastructure.</p>
+      <h4>📡 LoRa Radio Chat</h4>
+      <p>Badge-to-badge radio communication with a Morse/CW mode.</p>
     </div>
     <div class="feature-item">
       <h4>🔋 Battery Powered</h4>
@@ -108,7 +108,7 @@
     </div>
     <div class="feature-item">
       <h4>🎮 Interactive Display</h4>
-      <p>OLED UI with menus, games, and real-time status monitoring. Provides the primary interface for both normal use and CTF challenges.</p>
+      <p>ST7789 TFT interface for menus, CTF challenges, games and Radio Chat.</p>
     </div>
   </div>
 
@@ -135,13 +135,13 @@
   <h2>Implementation</h2>
 
   <h3>Hardware Design</h3>
-  <p>The PCB was designed in KiCad with a 4-layer stackup to accommodate the ESP32-S3 module, LoRa transceiver, BLE antenna, OLED display connector, battery management IC, and expansion headers for future modules.</p>
-  <p>Key hardware decisions:</p>
+  <p>Vanguard integrates an ESP32-S3 with LoRa, BLE, an ST7789 TFT, joystick, addressable LEDs and a buzzer.</p>
+  <p><span hidden><!-- TODO: PCB tools, layer count, key parts, ownership, photos --></span>Alwin's PCB design credit is pending confirmation.</p>
   <ul>
-    <li><strong style="color:var(--text-bright)">ESP32-S3</strong> — Dual-core 240MHz with integrated Wi-Fi/BLE, sufficient GPIO for peripherals, and hardware crypto acceleration</li>
-    <li><strong style="color:var(--text-bright)">LoRa transceiver</strong> — Long-range RF communication for mesh networking in outdoor CTF scenarios</li>
-    <li><strong style="color:var(--text-bright)">OLED display</strong> — Low-power visual interface for menus, status, and game rendering</li>
-    <li><strong style="color:var(--text-bright)">Battery management</strong> — Integrated charging, protection, and voltage regulation for all-day portable use</li>
+    <li><strong style="color:var(--text-bright)">ESP32-S3</strong> — C++ firmware with ESP-IDF and FreeRTOS</li>
+    <li><strong style="color:var(--text-bright)">LoRa radio chat</strong> — manual Morse/CW operation</li>
+    <li><strong style="color:var(--text-bright)">BLE PeerDrop</strong> — short-range peer interactions</li>
+    <li><strong style="color:var(--text-bright)">On-device CTF</strong> — UART, RF/protocol reverse engineering, uplink scripting and file-format forensics</li>
   </ul>
 
   <h3>Firmware Architecture</h3>
@@ -152,7 +152,6 @@
     <div class="tech-item"><span class="tech-name">ESP-IDF</span><span class="tech-desc">Firmware framework</span></div>
     <div class="tech-item"><span class="tech-name">FreeRTOS</span><span class="tech-desc">Task scheduling</span></div>
     <div class="tech-item"><span class="tech-name">C</span><span class="tech-desc">Core firmware</span></div>
-    <div class="tech-item"><span class="tech-name">KiCad</span><span class="tech-desc">PCB design</span></div>
     <div class="tech-item"><span class="tech-name">BLE</span><span class="tech-desc">Short-range comms</span></div>
     <div class="tech-item"><span class="tech-name">LoRa</span><span class="tech-desc">Long-range mesh</span></div>
   </div>
@@ -164,11 +163,9 @@
 <div class="project-section">
   <h2>Results</h2>
   <ul>
-    <li><strong style="color:var(--text-bright)">Fully functional prototype</strong> with working CTF system, mesh networking, and battery operation</li>
-    <li><strong style="color:var(--text-bright)">Deployed at bi0s Hardware events</strong> as a hands-on security training platform</li>
-    <li><strong style="color:var(--text-bright)">Modular design</strong> allows easy addition of new CTF challenges and peripheral modules</li>
-    <li><strong style="color:var(--text-bright)">Self-contained operation</strong> — no external infrastructure required for CTF deployment</li>
-    <li><strong style="color:var(--text-bright)">Open source under MIT License</strong> — available for other hardware security teams to build and modify</li>
+    <li><strong style="color:var(--text-bright)">Used at InCTF 2026 Wired Village</strong> as the Operation VAJRA badge</li>
+    <li><strong style="color:var(--text-bright)">Used for CODE BLUE 2026 challenges</strong>, with Alwin contributing remotely</li>
+    <li><strong style="color:var(--text-bright)">Open source under MIT License</strong></li>
   </ul>
 </div>
 
