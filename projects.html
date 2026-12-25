@@ -1,44 +1,130 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Projects — Alwin Varghese</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Projects — Alwin Varghese</title>
+<link rel="stylesheet" href="css/press/print-01.DxI1Zz2e.css">
+<link rel="stylesheet" href="css/press/ProofSheetRow.D8OtImtd.css">
+<link rel="stylesheet" href="css/press/index.BdGUiLYh.css">
+<link rel="stylesheet" href="css/press/Base.CBf6zZiv.css">
+<link rel="stylesheet" href="css/portfolio.css"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/interactions.css">
+<link rel="stylesheet" href="css/sound.css">
+<link rel="stylesheet" href="css/projects-index.css">
+<link rel="stylesheet" href="css/type-motion.css">
+<style id="portfolio-scenes">
+.v-orbit {--vo-stock:#f2e6d7; --vo-size:88px; position:fixed; right:2px; top:18vh; width:var(--vo-size); aspect-ratio:104/80; pointer-events:none; z-index:8; color:#415046;}
+.vo-sky {display:block;width:100%;height:100%;opacity:.64;filter:drop-shadow(0 0 1px var(--vo-stock));}
+.vo-send {position:absolute;left:50%;top:50%;width:30px;height:30px; margin:-15px 0 0 -15px;display:grid;place-items:center;pointer-events:auto;background:transparent;border:0;color:#304238;padding:2px;cursor:pointer;touch-action:manipulation;}
+.vo-send svg {width:100%;filter:drop-shadow(0 0 1px #fff);}
+.vo-send:focus-visible {outline:2px solid #bd6d40;border-radius:50%;}
+.vo-tip {position:absolute;right:3px;top:100%;width:max-content;max-width:85vw;padding:.5rem .65rem;background:var(--vo-stock);border:1px solid #797869;color:#26392d;font:500 11px/1.5 var(--font-label,monospace);visibility:hidden;}
+.vo-tip p {margin:0;}
+.vo-send:hover+.vo-tip,.vo-send:focus-visible+.vo-tip,.v-orbit[data-open] .vo-tip {visibility:visible;}
+.vo-result {font-weight:700;}
+.vo-beam {opacity:0;stroke:#ad6337;stroke-width:1.8;}
+.v-orbit[data-pulse] .vo-beam {opacity:1;}
+@media(max-width:800px){.v-orbit{--vo-size:48px;right:1px;}.vo-send{width:25px;height:25px;margin:-12.5px 0 0 -12.5px;}}
+@media print{.v-orbit{display:none;}}
+.boot-bench{width:min(90%,68rem);margin:2rem auto;padding:clamp(1rem,3vw,2rem);border:1px solid #625952;background:#221d1a;color:#f4f3ee;box-sizing:border-box}
+.boot-intro h3{font:700 clamp(1.6rem,3vw,2.4rem)/1 var(--font-print-geometric,sans-serif);margin:0 0 .45rem}
+.boot-intro p{margin:0;color:#d4ccc5;font-size:.95rem}
+.boot-face{display:grid;grid-template-columns:clamp(5rem,14vw,9rem) minmax(0,1fr);align-items:center;gap:1rem;background:#151311;border:1px solid #544d48;margin:1rem 0;padding:.75rem}
+.boot-face svg{width:100%;color:#e0afa0}
+.boot-status,.boot-log,.boot-actions button{font:500 .78rem/1.5 var(--font-label,monospace)}
+.boot-status{color:#e0afa0;text-transform:uppercase}
+.boot-log{min-height:5.9em;margin:.25rem 0 0;color:#d4ccc5;white-space:pre-wrap}
+.boot-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.boot-actions button{padding:.55rem .8rem;border:1px solid #998980;color:inherit;background:transparent;cursor:pointer}
+.boot-actions button:focus-visible{outline:3px solid #e0afa0;outline-offset:2px}
+.boot-crack{opacity:0}
+.boot-bench[data-state=fault] .boot-crack{opacity:1}
+.boot-bench[data-state=fault] .boot-die{opacity:.5}
+.boot-bench[data-state=running] .boot-led{animation:boot-pulse 1.4s ease-in-out infinite alternate}
+.boot-bench[data-paused] .boot-led{animation-play-state:paused}
+@keyframes boot-pulse{to{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.boot-bench[data-state=running] .boot-led{animation:none}}
 
-<!-- NAV -->
-<nav id="navbar">
-  <a href="index.html" class="logo">Alwin Varghese</a>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="projects.html" class="active">Projects</a></li>
-    <li><a href="achievements.html">Achievements</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-  <button class="nav-toggle" id="navToggle" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
+.boot-face {position:relative;overflow:hidden}
+.boot-face::before {content:"";position:absolute;top:48%;left:26%;width:11px;height:2px;background:#e0afa0;opacity:0;pointer-events:none}
+.boot-bench[data-state=packet] .boot-face::before {animation:boot-arrival .4s linear 2}
+.boot-bench[data-state=fault] .boot-face {border-color:#a26e63}
+@keyframes boot-arrival {from{opacity:1;transform:translateX(0)}to{opacity:0;transform:translateX(-38px)}}
+@media(prefers-reduced-motion:reduce){.boot-bench[data-state=packet] .boot-face::before{animation:none}}
+.boot-bench[data-paused] .boot-face::before {animation-play-state:paused}
+</style>
+</head><body>
+<header class="site-header" data-astro-cid-fzpbxy5g="">
+ <div class="container container--wide inner" data-astro-cid-fzpbxy5g="">
+  <a aria-label="Alwin Varghese, home" class="logo" data-astro-cid-qisgtjgl="" href="index.html">
+   <span aria-hidden="true" class="word" data-astro-cid-qisgtjgl="" data-copy="Alwin Varghese">
+    Alwin Varghese
+   </span>
+   <span aria-hidden="true" class="tag" data-astro-cid-qisgtjgl="">
+    Hardware
+   </span>
+  </a>
+  <p aria-hidden="true" class="edition label" data-astro-cid-fzpbxy5g="">
+   <span data-astro-cid-fzpbxy5g="">
+    Portfolio
+    <br data-astro-cid-fzpbxy5g=""/>
+    2026
+    <span class="version" data-astro-cid-fzpbxy5g="">
+     V2
+    </span>
+   </span>
+  </p>
+  <nav aria-label="Main" data-astro-cid-fzpbxy5g="">
+   <ul data-astro-cid-fzpbxy5g="">
+    <li data-astro-cid-fzpbxy5g="">
+     <a class="label" data-astro-cid-fzpbxy5g="" href="projects.html" style="--mark: var(--section-product)">
+      Projects
+     </a>
+    </li>
+    <li data-astro-cid-fzpbxy5g="">
+     <a class="label" data-astro-cid-fzpbxy5g="" href="achievements.html" style="--mark: var(--section-graphic)">
+      Achievements
+     </a>
+    </li>
+    <li data-astro-cid-fzpbxy5g="">
+     <a class="label" data-astro-cid-fzpbxy5g="" href="about.html" style="--mark: var(--paper)">
+      About
+     </a>
+    </li>
+    <li data-astro-cid-fzpbxy5g=""><a class="label" data-astro-cid-fzpbxy5g="" href="index.html#signal-lab">Signal lab</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main class="portfolio-page catalog">
 
-<!-- HEADER -->
-<div class="page-header">
-  <div class="breadcrumb"><a href="index.html">Home</a> / Projects</div>
-  <h1>What I've Built</h1>
-  <p class="subtitle">Hardware security platforms, embedded systems, wireless research tools, and machine learning projects.</p>
-</div>
 
-<!-- PROJECTS -->
-<section class="section" style="padding-top:0">
+<header class="catalog-cover">
+  <div class="catalog-cover-inner">
+    <div class="cover-sheet">
+      <a class="cover-back" href="index.html">← Home</a>
+      <h1>Project<br>index<span>.</span></h1>
+      <p>My electronics work starts with a question I can test on the bench. Vanguard brings radio firmware together with my interest in satellites.</p>
+      <a class="catalog-jump" href="#catalog">Browse projects ↓</a>
+    </div>
+    <figure class="board-study">
+      <img id="study-image" src="assets/vanguard-cutout.webp" alt="Component side of the Vanguard PCB">
+      <figcaption><a href="projects/vanguard.html">Vanguard ↗</a>
+        <button id="flip-board" type="button" hidden>View reverse ↻</button>
+      </figcaption>
+    </figure>
+  </div>
+</header>
+<section id="catalog" class="catalog-content" aria-labelledby="catalog-title">
   <div class="container">
+    <h2 id="catalog-title">On the workbench</h2>
+    <div class="domain-controls" role="group" aria-label="Filter projects by domain" hidden>
+      <button type="button" data-domain="all" aria-pressed="true">All projects</button>
+      <button type="button" data-domain="embedded" aria-pressed="false">Embedded</button>
+      <button type="button" data-domain="wireless" aria-pressed="false">Wireless</button>
+      <button type="button" data-domain="ml" aria-pressed="false">Machine learning</button>
+      <output aria-live="polite">6 projects</output>
+    </div>
     <div class="project-grid">
 
       <!-- Vanguard — Featured -->
-      <a href="projects/vanguard.html" class="featured-card" style="text-decoration:none;color:inherit">
+      <a data-domains="embedded wireless" href="projects/vanguard.html" class="featured-card" style="text-decoration:none;color:inherit">
         <div class="featured-img">
           <img src="img/vanguard_pcb_front.webp" alt="Vanguard PCB front" width="1200" height="1200" loading="lazy">
         </div>
@@ -51,22 +137,26 @@
       </a>
 
       <!-- CompatrIoT -->
-      <a href="https://github.com/traboda/CompatrIoT" target="_blank" rel="noopener" class="card project-card" style="text-decoration:none;color:inherit">
-        <img class="card-img" src="assets/compatriot.webp" alt="CompatrIoT hardware security badge" width="1200" height="903" loading="lazy">
+      <a data-domains="embedded wireless" href="projects/compatriot.html" class="card project-card" style="text-decoration:none;color:inherit">
+        <img class="card-img" src="assets/compatriot.webp" alt="CompatrIoT training board with display and labeled connectors" width="1599" height="899" loading="lazy">
         <div class="card-body">
           <h3>CompatrIoT — Hardware Security Training Platform</h3>
           <p>2026 · Contributor. Open-source, offline platform for UART, I²C, SPI, SWD, CAN/UDS, BLE and Wi-Fi training across 18 hands-on challenges.</p>
           <div class="card-footer">
             <span class="card-tech">ESP32-C6 · STM32F103 · W5500</span>
-            <span class="card-link">GitHub →</span>
+            <span class="card-link">View project →</span>
           </div>
         </div>
       </a>
 
       <!-- D4RK NULL -->
-      <a href="projects/d4rk-null.html" class="card project-card" style="text-decoration:none;color:inherit">
+      <a data-domains="ml" href="projects/d4rk-null.html" class="card project-card" style="text-decoration:none;color:inherit">
+        <picture class="project-demo">
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/d4rk-null-demo.webp">
+          <img class="card-img" src="assets/d4rk-null-demo.gif" alt="Illustration of the D4RK NULL feedback loop adjusting PI gains as the response approaches its target." loading="lazy">
+        </picture>
         <div class="card-body">
-          <h3>ML-Based Adaptive PI Controller</h3>
+          <h3>D4RK NULL — ML-Based Adaptive PI Controller</h3>
           <p>2025 – present · LSTM trained on 448 Simulink-simulated operating conditions to predict Kp/Ki for each control cycle. 2nd Runner-Up &amp; Special Mention, Caterpillar 2026 Tech Challenge.</p>
           <div class="card-footer">
             <span class="card-tech">Python · TensorFlow/Keras · Simulink</span>
@@ -76,20 +166,23 @@
       </a>
 
       <!-- PeerDrop -->
-      <a href="https://github.com/Alwin111/PeerDrop" target="_blank" rel="noopener" class="card project-card" style="text-decoration:none;color:inherit">
-        <img class="card-img" src="assets/peerdrop-working.webp" alt="PeerDrop BLE exchange demo" width="1200" height="675" loading="lazy">
+      <a data-domains="wireless" href="projects/peerdrop.html" class="card project-card" style="text-decoration:none;color:inherit">
+        <picture class="project-demo">
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/peerdrop-demo.webp">
+          <img class="card-img" src="assets/peerdrop-demo.gif" alt="Illustration of two PeerDrop-enabled BLE devices discovering each other, checking proximity and exchanging data." loading="lazy">
+        </picture>
         <div class="card-body">
           <h3>PeerDrop</h3>
-          <p>Dec 2025 – Jan 2026 · BLE peer-to-peer secure data exchange on ESP32 with RSSI-based proximity verification.</p>
+          <p>PeerDrop lets nearby devices exchange data offline over Bluetooth Low Energy. It is designed for any device that implements PeerDrop. The ESP32 version uses signal strength to estimate when a peer is close enough to exchange data.</p>
           <div class="card-footer">
-            <span class="card-tech">ESP32 · BLE · C++ · RSSI</span>
-            <span class="card-link">GitHub →</span>
+            <span class="card-tech">Bluetooth Low Energy · RSSI · ESP32 implementation</span>
+            <span class="card-link">Try the demo →</span>
           </div>
         </div>
       </a>
 
       <!-- AutoFuzzer -->
-      <a href="https://github.com/Alwin111/AutoFuzzer" target="_blank" rel="noopener" class="card project-card" style="text-decoration:none;color:inherit">
+      <a data-domains="embedded" href="https://github.com/Alwin111/AutoFuzzer" target="_blank" rel="noopener" class="card project-card" style="text-decoration:none;color:inherit">
         <img class="card-img" src="assets/autofuzzer.webp" alt="AutoFuzzer ESP32 hardware testbench" width="1200" height="675" loading="lazy">
         <div class="card-body">
           <h3>AutoFuzzer — Embedded Communication Fuzzer</h3>
@@ -101,47 +194,15 @@
         </div>
       </a>
 
-      <!-- Digital Cognitive Extension -->
-      <article class="card project-card">
-        <div class="card-body">
-          <h3>Digital Cognitive Extension — Wearable Memory Device</h3>
-          <p>Apr – May 2026. Raspberry Pi Zero 2W system with GPIO capture, offline speech-to-text, SQLite storage, TTS playback and I²C OLED feedback.</p>
-          <div class="card-footer">
-            <span class="card-tech">Raspberry Pi Zero 2W · Python · SQLite</span>
-            <span class="card-link"><span hidden><!-- TODO: photo --></span>Details pending</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- Guardian -->
-      <article class="card project-card">
-        <div class="card-body">
-          <h3>Guardian — IoT Security Framework</h3>
-          <p>FastAPI server, React dashboard and ESP32-C6 agent on FreeRTOS, with a pytest suite.</p>
-          <div class="card-footer">
-            <span class="card-tech">FastAPI · React · ESP32 · FreeRTOS · pytest</span>
-            <span class="card-link"><span hidden><!-- TODO: link and date --></span>Details pending</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- Audio Encryption -->
-      <article class="card project-card">
-        <div class="card-body">
-          <h3>Audio Encryption Device <span class="status">In progress</span></h3>
-          <p>Aug 2025 – ongoing. External USB-based module with ESP32 ESP-IDF firmware, I²C digital microphone and dynamic key-cycling; a receiver device decrypts in real time.</p>
-          <div class="card-footer">
-            <span class="card-tech">ESP32 · ESP-IDF · I²C · Encryption</span>
-            <span class="card-link">In progress</span>
-          </div>
-        </div>
-      </article>
-
       <!-- BLE Tracking -->
-      <article class="card project-card">
+      <article id="ble-asset-tracking" data-domains="wireless" class="card project-card">
+        <picture class="project-demo">
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/hospital-ble-demo.webp">
+          <img class="card-img" src="assets/hospital-ble-demo.gif" alt="A tagged infusion pump moves from the equipment store to Ward B. The nearest BLE receiver changes as it passes the nurse station." width="960" height="540" loading="lazy">
+        </picture>
         <div class="card-body">
           <h3>BLE Asset Tracking System</h3>
-          <p>In progress · BLE-based asset tracking project.</p>
+          <p>Follow a tagged infusion pump from the equipment store to Ward B. As it moves, the display updates to show the nearest BLE receiver.</p>
           <div class="card-footer">
             <span class="card-tech">ESP32 · BLE · C++</span>
             <span class="card-link">In progress</span>
@@ -149,40 +210,279 @@
         </div>
       </article>
 
-      <!-- Meta-Learning -->
-      <article class="card project-card">
-        <div class="card-body">
-          <h3>Meta-Learning Optimization Framework</h3>
-          <p>In progress · Python framework for optimisation strategies for pre-trained machine-learning models on constrained edge hardware.</p>
-          <div class="card-footer">
-            <span class="card-tech">Python</span>
-            <span class="card-link">In progress</span>
-          </div>
-        </div>
-      </article>
+
 
     </div>
   </div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-links">
-    <a href="https://github.com/Alwin111" target="_blank" rel="noopener">GitHub</a>
-    <a href="https://linkedin.com/in/alwin-varghese-58a45a330" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="contact.html">Contact</a>
+<section class="boot-bench" aria-labelledby="boot-title">
+  <div class="boot-intro"><h3 id="boot-title">ESP32 test bench</h3><p>Vanguard firmware boots; AutoFuzzer’s simulated test events show how a device fails and recovers.</p></div>
+  <div class="boot-face">
+    <svg viewBox="0 0 136 116" aria-hidden="true"><defs><pattern id="boot-pins" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M1 0v8M0 1h8" fill="none" stroke="currentColor"/></pattern></defs><g class="boot-die"><rect x="24" y="13" width="88" height="88" fill="url(#boot-pins)"/><rect x="30" y="19" width="76" height="76" rx="3" fill="#221d1a" stroke="currentColor"/><circle cx="39" cy="28" r="2" fill="currentColor"/><text x="68" y="61" text-anchor="middle" fill="currentColor" font-size="14" font-family="monospace">ESP32</text><path class="boot-crack" d="m81 20-9 13 7 6-13 14 6 10-12 18" fill="none" stroke="#ee8f84" stroke-width="2"/></g><circle class="boot-led" cx="125" cy="89" r="3.5" fill="currentColor"/></svg>
+    <div><output class="boot-status" aria-live="polite">Power on</output><pre class="boot-log" aria-hidden="true">ESP32 / firmware console</pre></div>
   </div>
-  <p>© 2026 Alwin Varghese</p>
-</footer>
-
+  <div class="boot-actions"><button type="button" class="boot-inject">Send malformed packet</button><button type="button" class="boot-reset">Reset</button></div>
+</section>
+</main>
 <script>
-const nav = document.getElementById('navbar');
-window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 10));
-document.getElementById('navToggle').addEventListener('click', () => document.getElementById('navLinks').classList.toggle('open'));
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-}, { threshold: 0.1 });
-document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  const flip = document.querySelector('#flip-board');
+  const board = document.querySelector('#study-image');
+  flip.hidden = false;
+  let reverse = false;
+  flip.addEventListener('click', () => {
+    reverse = !reverse;
+    board.src = reverse ? 'assets/vanguard-back-cutout.webp' : 'assets/vanguard-cutout.webp';
+    board.alt = reverse ? 'Reverse side of the Vanguard PCB' : 'Component side of the Vanguard PCB';
+    flip.textContent = reverse ? 'View front ↻' : 'View reverse ↻';
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      board.animate([{ transform: 'rotateY(72deg)' }, { transform: 'rotateY(0)' }], { duration: 240 });
+    }
+  });
+  const controls = document.querySelector('.domain-controls');
+  const filters = controls.querySelectorAll('button');
+  const entries = document.querySelectorAll('.project-grid > [data-domains]');
+  controls.hidden = false;
+  controls.addEventListener('click', event => {
+    const selected = event.target.closest('button');
+    if (!selected) return;
+    const domain = selected.dataset.domain;
+    let count = 0;
+    for (const entry of entries) {
+      entry.hidden = domain !== 'all' && !entry.dataset.domains.split(' ').includes(domain);
+      if (!entry.hidden) count++;
+    }
+    for (const button of filters) button.setAttribute('aria-pressed', String(button === selected));
+    controls.querySelector('output').textContent = count + (count === 1 ? ' project' : ' projects');
+  });
 </script>
-</body>
-</html>
+<footer class="site-footer" data-astro-cid-nns7i3if="" id="contact">
+ <div class="container" data-astro-cid-nns7i3if="">
+  <div class="top" data-astro-cid-nns7i3if="">
+   <div class="reach" data-astro-cid-nns7i3if="">
+    <div class="title-wrap" data-astro-cid-nns7i3if="">
+     <p class="display" data-astro-cid-nns7i3if="">
+      <span class="title-text" data-astro-cid-nns7i3if="" data-shader-word="">
+       Let’s talk
+      </span>
+     </p>
+    </div>
+    <ul class="contact" data-astro-cid-nns7i3if="">
+     <li data-astro-cid-nns7i3if="">
+      <a class="label" data-astro-cid-nns7i3if="" href="mailto:alwinroman123@gmail.com">
+       alwinroman123@gmail.com
+      </a>
+     </li>
+     <li data-astro-cid-nns7i3if="">
+      <a class="label" data-astro-cid-nns7i3if="" href="https://linkedin.com/in/alwin-varghese-58a45a330" rel="noopener" target="_blank">
+       LinkedIn ↗
+      </a>
+     </li>
+    </ul>
+   </div>
+   <section aria-labelledby="built-heading" class="built" data-astro-cid-nns7i3if="">
+    <h2 class="label built-heading" data-astro-cid-nns7i3if="" id="built-heading">
+     Explore
+    </h2>
+    <ul data-astro-cid-nns7i3if="">
+     <li data-astro-cid-nns7i3if="">
+      <a data-astro-cid-nns7i3if="" href="projects.html" rel="noopener">
+       <span class="label built-name" data-astro-cid-nns7i3if="">
+        Projects
+       </span>
+       <span class="built-what" data-astro-cid-nns7i3if="">
+        Hardware and firmware
+       </span>
+      </a>
+     </li>
+     <li data-astro-cid-nns7i3if="">
+      <a data-astro-cid-nns7i3if="" href="contact.html" rel="noopener">
+       <span class="label built-name" data-astro-cid-nns7i3if="">
+        Contact
+       </span>
+       <span class="built-what" data-astro-cid-nns7i3if="">
+        Get in touch
+       </span>
+      </a>
+     </li>
+     <li data-astro-cid-nns7i3if="">
+      <a data-astro-cid-nns7i3if="" href="https://github.com/Alwin111" rel="noopener" target="_blank">
+       <span class="label built-name" data-astro-cid-nns7i3if="">
+        GitHub ↗
+       </span>
+       <span class="built-what" data-astro-cid-nns7i3if="">
+        Code and builds
+       </span>
+      </a>
+     </li>
+    </ul>
+   </section>
+  </div>
+  <div class="base label" data-astro-cid-nns7i3if="">
+   <p class="availability" data-astro-cid-nns7i3if="">
+    bi0s Hardware · Embedded systems &amp; wireless security
+   </p>
+   <p class="credit-line" data-astro-cid-nns7i3if="">
+    Alwin Varghese · © 2026
+   </p>
+  </div>
+ </div>
+</footer>
+<script src="js/interactions.js" defer></script>
+<script src="js/sound.js" defer></script>
+<script src="js/type-motion.js" defer></script>
+<aside class="v-orbit" aria-label="Vanguard satellite telemetry simulation">
+  <svg class="vo-sky" viewBox="0 0 104 80" fill="none" stroke="currentColor" stroke-width=".9" aria-hidden="true">
+    <ellipse cx="52" cy="40" rx="44" ry="24" stroke-dasharray="2 4"/>
+    <g transform="rotate(-15 52 40)"><circle cx="52" cy="40" r="18" fill="var(--vo-stock)"/><ellipse cx="52" cy="40" rx="8" ry="18"/><ellipse cx="52" cy="40" rx="18" ry="6"/></g>
+    <line class="vo-beam" x1="52" y1="40" x2="90" y2="40"/>
+  </svg>
+  <button type="button" class="vo-send" aria-label="Send a simulated Vanguard uplink packet" aria-describedby="vo-caption">
+    <svg viewBox="0 0 32 24" aria-hidden="true" stroke="currentColor" fill="var(--vo-stock)" stroke-width="1.6"><g transform="rotate(-22 16 12)"><path d="M2 8h8v8H2zm20 0h8v8h-8zM10 12h12"/><path d="M12 6h8v12h-8zm4-4v4M6 8v8m20-8v8"/></g></svg>
+  </button>
+  <div class="vo-tip"><p id="vo-caption">Vanguard’s simulated satellite link.</p><p>LoRa 433 MHz · AX.25 · CCSDS</p><p><span class="vo-state">In orbit</span> · Packets <span class="vo-count">0</span></p><output class="vo-result" aria-live="polite"></output></div>
+</aside>
+<script>
+(() => {
+// Animate the Vanguard orbit and render simulated uplink telemetry.
+function initOrbit() {
+  const scene = document.querySelector('.v-orbit');
+  if (!scene || scene.dataset.ready) return;
+  scene.dataset.ready = 'true';
+  const craft = scene.querySelector('.vo-send');
+  const beam = scene.querySelector('.vo-beam');
+  const counter = scene.querySelector('.vo-count');
+  const result = scene.querySelector('.vo-result');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let angle = -.6, previous = 0, speed = 0, y = scrollY, count = 0, pulseUntil = 0, handle = 0, inView = true, tracking = false;
+  // Rebuild geometry on resize so the animation reuses cached transforms.
+  let steps, lastStep = -1;
+  function measureOrbit() {
+    const ratio = scene.clientWidth / 104;
+    steps = Array.from({length: 360}, (_, degree) => {
+      const rad = degree * Math.PI / 180;
+      const x = 44 * Math.cos(rad), y = 24 * Math.sin(rad);
+      return ['translate(' + x*ratio + 'px,' + y*ratio + 'px)', String(52+x), String(40+y)];
+    });
+    lastStep = -1;
+    paint();
+  }
+  function paint() {
+    const index = (Math.round(angle * 180 / Math.PI) % 360 + 360) % 360;
+    if (lastStep === index) return;
+    lastStep = index;
+    const point = steps[index];
+    craft.style.transform = point[0];
+    beam.setAttribute('x2', point[1]);
+    beam.setAttribute('y2', point[2]);
+  }
+  function tick(now) {
+    handle = 0;
+    const dt = previous ? Math.min(now-previous, 60) : 0;
+    previous = now;
+    if (!tracking && !reduced.matches) {
+      angle += dt * (.0003 + speed);
+      speed *= .95;
+      paint();
+    }
+    if (now >= pulseUntil) scene.removeAttribute('data-pulse');
+    if (!document.hidden && inView && (!reduced.matches || now < pulseUntil)) handle = requestAnimationFrame(tick);
+  }
+  function resume() {
+    cancelAnimationFrame(handle); previous = 0;
+    if (!document.hidden && inView) handle = requestAnimationFrame(tick);
+  }
+  function edgePosition() {
+    speed = Math.min(.001, Math.abs(scrollY-y)*.00001);
+    y = scrollY;
+    const progress = Math.min(1, y/Math.max(1,document.documentElement.scrollHeight-innerHeight));
+    scene.style.top = 18 + progress*48 + 'vh';
+  }
+  craft.addEventListener('click', () => {
+    scene.setAttribute('data-open',''); scene.setAttribute('data-pulse','');
+    counter.textContent = ++count; result.textContent = 'UPLINK OK'; pulseUntil = performance.now()+700;
+    resume();
+  });
+  craft.addEventListener('pointerenter', () => { tracking=true; });
+  craft.addEventListener('pointerleave', () => { tracking=false; });
+  document.addEventListener('pointerdown', e => { if (!scene.contains(e.target)) scene.removeAttribute('data-open'); });
+  document.addEventListener('keydown', e => { if(e.key==='Escape') {scene.removeAttribute('data-open'); craft.blur();} });
+  window.addEventListener('portfolio:deploy', e => {
+    scene.querySelector('.vo-state').textContent = e.detail?.deployed ? 'Deployed' : 'In orbit';
+    scene.toggleAttribute('data-open', Boolean(e.detail?.deployed));
+  });
+  window.addEventListener('scroll',edgePosition,{passive:true});
+  window.addEventListener('resize', measureOrbit);
+  document.addEventListener('visibilitychange',resume);
+  reduced.addEventListener('change',resume);
+  new IntersectionObserver(entries => { inView=entries[0].isIntersecting; resume(); }).observe(scene);
+  edgePosition(); measureOrbit(); resume();
+}
+
+// Animate the illustrative firmware console only while the bench is visible.
+function initBootDemo() {
+  const bench = document.querySelector('.boot-bench');
+  if (!bench || bench.dataset.initialized) return;
+  bench.dataset.initialized = 'true';
+  const log = bench.querySelector('.boot-log');
+  const status = bench.querySelector('.boot-status');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const boot = 'ROM boot\nFreeRTOS tasks start\nLoRa ready · BLE ready';
+  const prefixes = Array.from({length: boot.length + 1}, (_, i) => boot.slice(0, i));
+  const faults = ['Task unresponsive', 'Guru Meditation Error', 'Bad checksum accepted', 'Watchdog reset'];
+  let visible = false, frame = 0, elapsed = 0, previous = null, index = 0;
+  function enter(state, label, text) {
+    bench.dataset.state = state;
+    status.textContent = label;
+    log.textContent = text;
+    elapsed = 0;
+  }
+  function reset() {
+    if (motion.matches) enter('running', 'Running', boot);
+    else enter('boot', 'Power on', '');
+  }
+  function inject() {
+    if (bench.dataset.state === 'packet') return;
+    if (motion.matches) fault();
+    else enter('packet', 'Packet received', 'Test event → firmware');
+  }
+  function fault() {
+    enter('fault', 'Fault detected', faults[index]);
+    index = (index + 1) % faults.length;
+  }
+  function tick(now) {
+    elapsed += previous === null ? 0 : Math.min(100, now - previous);
+    previous = now;
+    switch (bench.dataset.state) {
+      case 'boot': {
+        const text = prefixes[Math.min(boot.length, Math.floor(elapsed / 34))];
+        if (log.textContent !== text) log.textContent = text;
+        if (elapsed > 2100) enter('running', 'Running', boot);
+        break;
+      }
+      case 'running': if (elapsed > 5200) inject(); break;
+      case 'packet': if (elapsed > 800) fault(); break;
+      case 'fault': if (elapsed > 2600) enter('reset', 'Reset', 'Restarting firmware…'); break;
+      case 'reset': if (elapsed > 800) reset(); break;
+    }
+    frame = requestAnimationFrame(tick);
+  }
+  function sync() {
+    cancelAnimationFrame(frame);
+    previous = null;
+    const paused = !visible || document.hidden || motion.matches;
+    bench.toggleAttribute('data-paused', paused);
+    if (!paused) frame = requestAnimationFrame(tick);
+  }
+  bench.querySelector('.boot-reset').addEventListener('click', reset);
+  bench.querySelector('.boot-inject').addEventListener('click', inject);
+  new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(bench);
+  document.addEventListener('visibilitychange', sync);
+  motion.addEventListener('change', () => { reset(); sync(); });
+  reset();
+}
+initOrbit();
+initBootDemo();
+})();
+</script>
+</body></html>

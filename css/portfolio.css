@@ -1,0 +1,103 @@
+@font-face {
+  font-family: "Instrument Sans Variable";
+  src: url("press/instrument-sans-latin-wght-normal.BbzFLZTg.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  --print-texture: url("paper.webp");
+  --page-plate: var(--print-red);
+  --page-on-plate: var(--ink);
+}
+.hero .hardware-disc {
+  position: absolute;
+  inset: 14% 8% auto auto;
+  width: 65%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #efd85b url("press/paper.webp") center / cover;
+  background-blend-mode: multiply;
+}
+.hardware-print, .bench-print {
+  position: absolute;
+  display: block;
+  color: var(--ink);
+  text-decoration: none;
+}
+.hardware-print { width: 52%; top: 12%; left: 5%; rotate: -11deg; z-index: 2; }
+.hardware-print img { width: 100%; max-height: min(53vh, 32rem); object-fit: contain; filter: drop-shadow(.35rem .5rem .12rem #10101055); }
+.bench-print { right: 2%; bottom: 13%; width: 58%; padding: .65rem; background: #fff8db; rotate: 9deg; box-shadow: .25rem .36rem .15rem #10101040; }
+.bench-print img { display: block; width: 100%; }
+.hardware-print span, .bench-print span {
+  display: inline-block;
+  padding: .35em .65em;
+  font: 600 clamp(.65rem, 1vw, .9rem) var(--font-display);
+  text-transform: uppercase;
+  background: var(--paper);
+}
+.hardware-print span { position: absolute; bottom: 8%; left: 10%; rotate: 6deg; white-space: nowrap; }
+.hero .sticker { inset: auto auto 8% 49%; rotate: 8deg; background-color: #acd2cd; color: #121210; }
+.hero .note-row { inset: auto 0 0 auto; }
+.hero .shuffle-note.label {
+  visibility: visible; width: 8.5rem; height: 3.4rem; padding: .85rem 1rem;
+  background: var(--paper); color: var(--ink);
+  clip-path: polygon(8% 20%,100% 0,100% 100%,0 100%);
+}
+.hero .shuffle-note .tear-words, .hero .shuffle-note .tear-text { position: static; transform: none; display: inline; }
+.hero .shuffle-note:hover, .hero .shuffle-note:focus-visible { background: #f3dc6b; }
+.hero[data-edition="1"] .hardware-print { left: 40%; rotate: 8deg; }
+.hero[data-edition="1"] .bench-print { right: 43%; rotate: -8deg; }
+.hero[data-edition="2"] .hardware-disc { border-radius: 0; rotate: 7deg; }
+.hero .panel { isolation: isolate; }
+.hero .statement { --panel-rest: 17rem; }
+.feature .media img[src*="vanguard"] { object-fit: contain; background: #e8ddbf url("press/paper.webp") center / cover; background-blend-mode: soft-light; }
+.site-footer .title-text:hover { color: var(--page-plate); }
+@media (width < 960px) {
+  .hero .sticker { inset: 1rem 1rem auto auto; rotate: 5deg; }
+  .hero .panel-head { padding-inline-end: 4rem; }
+  .hardware-print img { max-height: 62vw; }
+}
+.site-footer .title-text { white-space: nowrap; }
+.site-footer .availability { display: block; }
+.hero .tape.primary { background-color: #3449ce; color: white; }
+.hero .note-row .tear-text { inset: auto; white-space: nowrap; }
+.hero .note-row .tear-text span { display: inline; }
+.hardware-print, .bench-print { cursor: grab; user-select: none; }
+.hardware-print:active, .bench-print:active { cursor: grabbing; }
+
+/* Preserve diagram labels and all four board corners at every card width. */
+.project-demo { display: block; }
+.feature .media .project-demo img { aspect-ratio: auto; object-fit: contain; }
+.feature .media img[src$="compatriot.webp"] { object-fit: contain; background: var(--paper-raised); }
+
+/* Edge connector along the masthead, with copper pads and a solder-mask edge. */
+.site-header::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 3px;
+  background: repeating-linear-gradient(90deg, #c6a46a 0 3px, transparent 3px 8px) left / 72px 100% no-repeat,
+    linear-gradient(90deg, #8d875b, #344d42 34%, #152821 82%, #77927e);
+  pointer-events: none;
+}
+
+/* Orbital paths and a registration grid extend across the footer paper. */
+.site-footer {
+  position: relative;
+  isolation: isolate;
+}
+.site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 35% 79% at 65% -12%, transparent 96%, #9dc4a438 96.3% 96.6%, transparent 97%),
+    radial-gradient(ellipse 47% 105% at 65% -12%, transparent 96%, #9dc4a430 96.3% 96.6%, transparent 97%),
+    radial-gradient(circle, #bad3bd27 1px, transparent 1.3px) 0 0 / 19px 19px;
+}
+@media print, (forced-colors: active) {
+  .site-header::after, .site-footer::before { display: none; }
+}

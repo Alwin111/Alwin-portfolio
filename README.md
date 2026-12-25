@@ -18,9 +18,7 @@ This portfolio showcases my work in:
 |---|---|
 | [CompatrIoT](https://github.com/traboda/CompatrIoT) | Offline cyber-physical security range with 18 hands-on challenges |
 | [AutoFuzzer](https://github.com/Alwin111/AutoFuzzer) | Standalone ESP32 embedded communication robustness testing |
-| [PeerDrop](https://github.com/Alwin111/PeerDrop) | Offline BLE peer-to-peer data exchange |
-| [Meta-Learning Framework](https://github.com/Alwin111/Meta-Learning-Based-Optimization-Framework-for-Pre-Trained-ML-Models) | Python optimization framework for pre-trained ML models |
-| Audio Encryption Device | ESP32 ESP-IDF real-time audio encryption, in progress |
+| [PeerDrop](projects/peerdrop.html) | Offline BLE peer-to-peer data exchange |
 
 ## Tech Stack
 
