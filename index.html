@@ -1,142 +1,973 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alwin Varghese — Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Alwin Varghese — Portfolio</title>
+<link rel="stylesheet" href="css/press/print-01.DxI1Zz2e.css">
+<link rel="stylesheet" href="css/press/ProofSheetRow.D8OtImtd.css">
+<link rel="stylesheet" href="css/press/index.BdGUiLYh.css">
+<link rel="stylesheet" href="css/press/Base.CBf6zZiv.css">
+<link rel="stylesheet" href="css/portfolio.css"><link rel="stylesheet" href="css/interactions.css">
+<link rel="stylesheet" href="css/sound.css">
+<link rel="stylesheet" href="css/signal-lab.css">
+<link rel="stylesheet" href="css/type-motion.css">
+<style id="portfolio-scenes">
+.v-orbit {--vo-stock:#f2e6d7; --vo-size:88px; position:fixed; right:2px; top:18vh; width:var(--vo-size); aspect-ratio:104/80; pointer-events:none; z-index:8; color:#415046;}
+.vo-sky {display:block;width:100%;height:100%;opacity:.64;filter:drop-shadow(0 0 1px var(--vo-stock));}
+.vo-send {position:absolute;left:50%;top:50%;width:30px;height:30px; margin:-15px 0 0 -15px;display:grid;place-items:center;pointer-events:auto;background:transparent;border:0;color:#304238;padding:2px;cursor:pointer;touch-action:manipulation;}
+.vo-send svg {width:100%;filter:drop-shadow(0 0 1px #fff);}
+.vo-send:focus-visible {outline:2px solid #bd6d40;border-radius:50%;}
+.vo-tip {position:absolute;right:3px;top:100%;width:max-content;max-width:85vw;padding:.5rem .65rem;background:var(--vo-stock);border:1px solid #797869;color:#26392d;font:500 11px/1.5 var(--font-label,monospace);visibility:hidden;}
+.vo-tip p {margin:0;}
+.vo-send:hover+.vo-tip,.vo-send:focus-visible+.vo-tip,.v-orbit[data-open] .vo-tip {visibility:visible;}
+.vo-result {font-weight:700;}
+.vo-beam {opacity:0;stroke:#ad6337;stroke-width:1.8;}
+.v-orbit[data-pulse] .vo-beam {opacity:1;}
+@media(max-width:800px){.v-orbit{--vo-size:48px;right:1px;}.vo-send{width:25px;height:25px;margin:-12.5px 0 0 -12.5px;}}
+@media print{.v-orbit{display:none;}}
+.boot-bench{width:min(90%,68rem);margin:2rem auto;padding:clamp(1rem,3vw,2rem);border:1px solid #625952;background:#221d1a;color:#f4f3ee;box-sizing:border-box}
+.boot-intro h3{font:700 clamp(1.6rem,3vw,2.4rem)/1 var(--font-print-geometric,sans-serif);margin:0 0 .45rem}
+.boot-intro p{margin:0;color:#d4ccc5;font-size:.95rem}
+.boot-face{display:grid;grid-template-columns:clamp(5rem,14vw,9rem) minmax(0,1fr);align-items:center;gap:1rem;background:#151311;border:1px solid #544d48;margin:1rem 0;padding:.75rem}
+.boot-face svg{width:100%;color:#e0afa0}
+.boot-status,.boot-log,.boot-actions button{font:500 .78rem/1.5 var(--font-label,monospace)}
+.boot-status{color:#e0afa0;text-transform:uppercase}
+.boot-log{min-height:5.9em;margin:.25rem 0 0;color:#d4ccc5;white-space:pre-wrap}
+.boot-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.boot-actions button{padding:.55rem .8rem;border:1px solid #998980;color:inherit;background:transparent;cursor:pointer}
+.boot-actions button:focus-visible{outline:3px solid #e0afa0;outline-offset:2px}
+.boot-crack{opacity:0}
+.boot-bench[data-state=fault] .boot-crack{opacity:1}
+.boot-bench[data-state=fault] .boot-die{opacity:.5}
+.boot-bench[data-state=running] .boot-led{animation:boot-pulse 1.4s ease-in-out infinite alternate}
+.boot-bench[data-paused] .boot-led{animation-play-state:paused}
+@keyframes boot-pulse{to{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.boot-bench[data-state=running] .boot-led{animation:none}}
 
-<!-- NAV -->
-<nav id="navbar">
-  <a href="index.html" class="logo">Alwin Varghese</a>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="index.html" class="active">Home</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><a href="achievements.html">Achievements</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-  <button class="nav-toggle" id="navToggle" aria-label="Menu">
-    <span></span><span></span><span></span>
+.boot-face {position:relative;overflow:hidden}
+.boot-face::before {content:"";position:absolute;top:48%;left:26%;width:11px;height:2px;background:#e0afa0;opacity:0;pointer-events:none}
+.boot-bench[data-state=packet] .boot-face::before {animation:boot-arrival .4s linear 2}
+.boot-bench[data-state=fault] .boot-face {border-color:#a26e63}
+@keyframes boot-arrival {from{opacity:1;transform:translateX(0)}to{opacity:0;transform:translateX(-38px)}}
+@media(prefers-reduced-motion:reduce){.boot-bench[data-state=packet] .boot-face::before{animation:none}}
+.boot-bench[data-paused] .boot-face::before {animation-play-state:paused}
+.av-launch{display:grid;grid-template-columns:1fr 1fr;gap:1px;max-width:76rem;width:90%;margin:2rem auto 4rem;background:#968b80;border:1px solid #968b80;color:#eee8df}
+.av-launch>div{min-width:0;background:#221d1a;padding:clamp(1rem,3vw,2.5rem)}
+.av-launch h2{margin:0;font:700 clamp(1.7rem,3vw,3rem)/1 var(--font-print-geometric,system-ui)}
+.av-launch p{margin:.6rem 0;font-size:.93rem;max-width:46ch}
+.av-launch svg{display:block;height:9rem;width:100%;stroke:#e0afa0;stroke-width:1.5;fill:none;overflow:hidden}
+.av-launch button,.av-launch output,.av-launch label{font:500 .78rem/1.5 var(--font-label,monospace)}
+.av-launch button{color:#221d1a;background:#e0afa0;padding:.45rem .9rem;cursor:pointer;border:1px solid}
+.av-launch input{accent-color:#e0afa0;vertical-align:middle;max-width:45%}
+.av-launch output{margin-inline:.5rem}.av-dish output{display:block;margin:.25rem 0 0}
+.av-reflector{transform-origin:120px 99px}.av-beam{stroke-dasharray:4 5;opacity:.45}.av-exhaust{opacity:0}
+.av-launch :focus-visible{outline:3px solid white;outline-offset:2px}
+@media(max-width:700px){.av-launch{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head><body>
+<header class="site-header" data-astro-cid-fzpbxy5g="">
+ <div class="container container--wide inner" data-astro-cid-fzpbxy5g="">
+  <a aria-label="Alwin Varghese, home" class="logo" data-astro-cid-qisgtjgl="" href="index.html">
+   <span aria-hidden="true" class="word" data-astro-cid-qisgtjgl="" data-copy="Alwin Varghese">
+    Alwin Varghese
+   </span>
+   <span aria-hidden="true" class="tag" data-astro-cid-qisgtjgl="">
+    Hardware
+   </span>
+  </a>
+  <p aria-hidden="true" class="edition label" data-astro-cid-fzpbxy5g="">
+   <span data-astro-cid-fzpbxy5g="">
+    Portfolio
+    <br data-astro-cid-fzpbxy5g=""/>
+    2026
+    <span class="version" data-astro-cid-fzpbxy5g="">
+     V2
+    </span>
+   </span>
+  </p>
+  <nav aria-label="Main" data-astro-cid-fzpbxy5g="">
+   <ul data-astro-cid-fzpbxy5g="">
+    <li data-astro-cid-fzpbxy5g="">
+     <a class="label" data-astro-cid-fzpbxy5g="" href="projects.html" style="--mark: var(--section-product)">
+      Projects
+     </a>
+    </li>
+    <li data-astro-cid-fzpbxy5g="">
+     <a class="label" data-astro-cid-fzpbxy5g="" href="achievements.html" style="--mark: var(--section-graphic)">
+      Achievements
+     </a>
+    </li>
+    <li data-astro-cid-fzpbxy5g="">
+     <a class="label" data-astro-cid-fzpbxy5g="" href="about.html" style="--mark: var(--paper)">
+      About
+     </a>
+    </li>
+    <li data-astro-cid-fzpbxy5g=""><a class="label" data-astro-cid-fzpbxy5g="" href="index.html#signal-lab">Signal lab</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main>
+<section aria-labelledby="hero-heading" class="hero" data-astro-cid-ge2uvauf="" style="--hero-paint:var(--print-red);--hero-fg:var(--ink);--hero-texture:url('paper.webp');--headline-font:var(--font-print-grotesque);--headline-weight:800;--headline-fit:14.4;--headline-tracking:-.035em">
+ <div class="container container--wide stage" data-astro-cid-ge2uvauf="">
+  <div class="sheet" data-astro-cid-ge2uvauf="">
+   <span aria-hidden="true" class="marks" data-astro-cid-ge2uvauf="">
+   </span>
+   <div class="panel" data-astro-cid-ge2uvauf="">
+    <div class="panel-body" data-astro-cid-ge2uvauf="">
+     <header class="panel-head" data-astro-cid-ge2uvauf="">
+      <p class="roles" data-astro-cid-ge2uvauf="">
+       Electronics research · RF &amp; embedded systems
+      </p>
+      <span aria-hidden="true" class="edition" data-astro-cid-ge2uvauf="">
+      </span>
+     </header>
+     <div class="headline" data-astro-cid-ge2uvauf="">
+      <h1 class="statement" data-astro-cid-ge2uvauf="" id="hero-heading">
+       <span class="visually-hidden" data-astro-cid-ge2uvauf="">
+        Alwin Varghese,
+       </span>
+       <span class="line-1" data-astro-cid-ge2uvauf="">
+        Builder
+       </span>
+       <span class="line-2 who" data-astro-cid-ge2uvauf="">
+        who
+       </span>
+       <span class="line-3" data-astro-cid-ge2uvauf="">
+        probes.
+       </span>
+      </h1>
+     </div>
+     <div class="panel-grid" data-astro-cid-ge2uvauf="">
+      <div class="attribution" data-astro-cid-ge2uvauf="">
+       <p data-astro-cid-ge2uvauf="">
+        <span data-astro-cid-ge2uvauf="">
+         Alwin Varghese
+        </span>
+        <span data-astro-cid-ge2uvauf="">
+         Co-lead
+        </span>
+        <span data-astro-cid-ge2uvauf="">
+         bi0s Hardware
+        </span>
+        <span data-astro-cid-ge2uvauf="">
+         RF &amp; wireless
+        </span>
+       </p>
+       <span aria-hidden="true" class="rule" data-astro-cid-ge2uvauf="">
+       </span>
+      </div>
+      <div class="panel-copy" data-astro-cid-ge2uvauf="">
+       <p class="intro" data-astro-cid-ge2uvauf="">
+        <strong class="intro-lede" data-astro-cid-ge2uvauf="">
+         I study electronics with a probe in hand.
+        </strong>
+        <span class="intro-body" data-astro-cid-ge2uvauf="">
+         At bi0s Hardware I work on radios, firmware and custom boards. Satellites are what keep me looking up. How does a signal from a tiny spacecraft reach a receiver on Earth?
+        </span>
+       </p>
+       <p class="actions" data-astro-cid-ge2uvauf="">
+        <a class="tape label peel button primary" data-astro-cid-ge2uvauf="true" data-peel-follow="true" data-tape="true" href="#work">
+         See selected work
+         <span aria-hidden="true" data-astro-cid-ge2uvauf="">
+          ↓
+         </span>
+        </a>
+        <a href="#lab-orbit" class="lab-jump">Track a satellite ↘</a>
+        <a href="#lab-board" class="lab-jump">Inspect a PCB ↘</a>
+       </p>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div class="print-slot" data-astro-cid-ge2uvauf="">
+   <div class="print" data-astro-cid-ge2uvauf="" data-collage="">
+    <div class="hardware-disc">
+    </div>
+    <a class="hardware-print" href="projects/vanguard.html">
+     <img alt="Vanguard badge" src="assets/vanguard-cutout.webp"/>
+     <span>
+      ■ Vanguard ↗
+     </span>
+    </a>
+    <a class="bench-print" href="projects/compatriot.html">
+     <img alt="CompatrIoT test board" src="assets/compatriot.webp"/>
+     <span>
+      ■ CompatrIoT ↗
+     </span>
+    </a>
+   </div>
+  </div>
+ </div>
+ <div class="note-row" data-astro-cid-ge2uvauf="">
+  <button class="shuffle-note label" data-astro-cid-ge2uvauf="" type="button">
+   <span class="tear-words" data-astro-cid-ge2uvauf="">
+    <span class="tear-text" data-astro-cid-ge2uvauf="">
+     New
+     <span data-astro-cid-ge2uvauf="">
+      page
+     </span>
+    </span>
+   </span>
+   <span class="visually-hidden" data-astro-cid-ge2uvauf="">
+    , with a new collage
+   </span>
   </button>
-</nav>
+  <span class="visually-hidden" data-astro-cid-ge2uvauf="" role="status">
+  </span>
+ </div>
+ <a class="tape label peel sticker" data-astro-cid-ge2uvauf="true" data-tape="true" href="https://linkedin.com/in/alwin-varghese-58a45a330" rel="noopener" target="_blank">
+  LinkedIn
+  <span class="visually-hidden" data-astro-cid-ge2uvauf="">
+   profile
+  </span>
+  <span aria-hidden="true" class="tape-arrow">
+   ↗
+  </span>
+  <span class="visually-hidden">
+   (opens in a new tab)
+  </span>
+ </a>
+</section>
 
-<!-- HERO -->
-<section class="hero" id="top">
-  <div class="hero-content">
-    <h1 class="animate-in">Hi, I'm <span class="accent">Alwin</span>.</h1>
-    <p class="tagline animate-in d1">Embedded systems engineer and wireless security researcher at bi0s Hardware. I build things that talk wirelessly — and find vulnerabilities in the protocols most people trust.</p>
-    <div class="hero-buttons animate-in d2">
-      <a href="projects.html" class="btn btn-primary">View Projects →</a>
-      <a href="about.html" class="btn btn-ghost">About Me</a>
+<section class="signal-lab container section" id="signal-lab" aria-labelledby="lab-title">
+  <header class="lab-heading">
+    <h2 id="lab-title">Satellites &amp; circuits</h2>
+    <p>Explore a circuit board or follow a spacecraft over a ground station.</p>
+  </header>
+  <div class="lab-pair">
+  <div class="lab-panel" id="lab-board">
+    <div class="lab-figure lab-board-figure">
+      <div class="lab-board">
+        <img src="assets/compatriot.webp" width="1599" height="899" loading="lazy" alt="CompatrIoT board, viewed from above at an angle">
+        <button type="button" aria-pressed="true" aria-label="Inspect the microcontroller" data-part="mcu" style="--x:47%;--y:47%">01</button>
+        <button type="button" aria-pressed="false" aria-label="Inspect the display" data-part="display" style="--x:70%;--y:47%">02</button>
+        <button type="button" aria-pressed="false" aria-label="Inspect the board headers" data-part="headers" style="--x:55%;--y:72%">03</button>
+      </div>
     </div>
-    <div class="hero-stats animate-in d3">
-      <div class="stat-item"><span class="stat-val">bi0s</span><span class="stat-label">HW Security Team</span></div>
-      <div class="stat-item"><span class="stat-val">Top 10</span><span class="stat-label">ISEA ISAP CTF 2025</span></div>
-      <div class="stat-item"><span class="stat-val">6+</span><span class="stat-label">Projects Built</span></div>
-      <div class="stat-item"><span class="stat-val">2nd</span><span class="stat-label">Caterpillar Tech Challenge</span></div>
+    <div class="lab-readout">
+      <p class="lab-kicker">CompatrIoT / component viewer</p>
+      <div aria-live="polite">
+        <h3 id="part-name">Microcontroller</h3>
+        <p id="part-description">The controller runs the firmware that reads inputs and coordinates the board’s peripherals.</p>
+      </div>
+      <p class="lab-instruction">Select a numbered component to inspect it.</p>
     </div>
+  </div>
+  <div class="lab-panel" id="lab-orbit">
+    <div class="lab-figure orbit-figure">
+      <canvas width="840" height="450" aria-label="Side view of a satellite passing a ground station on Earth"></canvas>
+    </div>
+    <div class="lab-readout">
+      <p class="lab-kicker">Ground station / simulated pass</p>
+      <h3>Track a satellite</h3>
+      <p>Move the spacecraft along its orbit to see when it clears the station’s horizon.</p>
+      <label class="pass-label" for="pass-position">Pass position <output for="pass-position" id="pass-value">50%</output></label>
+      <input type="range" min="0" max="100" value="50" id="pass-position">
+      <div class="pass-controls"><button type="button" id="pass-play">Play pass</button><output id="link-status">Above horizon</output></div>
+    </div>
+  </div>
   </div>
 </section>
 
-<!-- SELECTED WORK -->
-<section class="section">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-label">Selected Work</div>
-      <h2 class="section-title">Projects I've Built</h2>
-    </div>
-
-    <div class="project-grid">
-      <!-- Vanguard Featured -->
-      <a href="projects/vanguard.html" class="featured-card" style="text-decoration:none;color:inherit">
-        <div class="featured-img">
-          <img src="img/vanguard_pcb_front.webp" alt="Vanguard PCB front">
-        </div>
-        <div class="featured-body">
-          <span class="badge">★ Flagship</span>
-          <h3>Vanguard — Portable Hardware Security Lab</h3>
-          <p>A handheld, battery-powered security platform built for the bi0s Hardware team. Badge, field radio, games console, and live CTF target — all in one device.</p>
-          <div class="featured-tech">ESP32-S3 · LoRa · BLE · ESP-IDF</div>
-        </div>
-      </a>
-
-      <!-- D4RK NULL -->
-      <a href="projects/d4rk-null.html" class="card project-card" style="text-decoration:none;color:inherit">
-        <div class="card-body">
-          <h3>D4RK NULL — ML-Based Adaptive PI Controller</h3>
-          <p>LSTM-based adaptive controller that monitors error history and generates real-time gain corrections for self-adjusting PI control.</p>
-          <div class="card-footer">
-            <span class="card-tech">Python · TensorFlow · Simulink</span>
-            <span class="card-link">View Project →</span>
-          </div>
-        </div>
-      </a>
-
-      <!-- PeerDrop -->
-      <a href="projects.html" class="card project-card" style="text-decoration:none;color:inherit">
-        <img class="card-img" src="img/peerdrop.webp" alt="PeerDrop">
-        <div class="card-body">
-          <h3>PeerDrop</h3>
-          <p>BLE peer-to-peer secure data exchange with RSSI-based proximity verification. Zero cloud, zero persistent identifiers.</p>
-          <div class="card-footer">
-            <span class="card-tech">ESP32 · BLE · C++ · RSSI</span>
-            <span class="card-link">View Project →</span>
-          </div>
-        </div>
-      </a>
-
-      <!-- SmartPocket -->
-      <a href="projects.html" class="card project-card" style="text-decoration:none;color:inherit">
-        <img class="card-img" src="img/smartpocket.webp" alt="SmartPocket Tutor">
-        <div class="card-body">
-          <h3>SmartPocket Tutor</h3>
-          <p>Voice AI assistant on ESP32 with OLED display and speaker for on-device interaction and learning.</p>
-          <div class="card-footer">
-            <span class="card-tech">ESP32 · Voice AI · OLED</span>
-            <span class="card-link">View Project →</span>
-          </div>
-        </div>
-      </a>
-    </div>
-
-    <div style="margin-top:2rem;text-align:center">
-      <a href="projects.html" class="btn btn-ghost btn-sm">View All Projects →</a>
-    </div>
+<section aria-labelledby="directions-heading" class="container section what" data-astro-cid-lcdefpme="">
+ <div class="section-title section-title--lg" data-astro-cid-4fchh5f2="">
+  <h2 class="name" data-astro-cid-4fchh5f2="true" data-ink-flecks="" id="directions-heading">
+   What I do
+  </h2>
+  <div class="side" data-astro-cid-4fchh5f2="">
+   <p class="tagline" data-astro-cid-4fchh5f2="">
+    From PCB traces to radio links.
+   </p>
+   <span aria-hidden="true" class="rule" data-astro-cid-4fchh5f2="">
+    //////////////////////////////////////////////
+   </span>
   </div>
+ </div>
+ <div class="press" data-astro-cid-lcdefpme="">
+  <div aria-hidden="true" class="plate plate--1" data-astro-cid-lcdefpme="" style="--plate: var(--section-product); --on-plate: var(--on-section-product); --tint: var(--section-product-tint)">
+   <span class="screen" data-astro-cid-lcdefpme="">
+   </span>
+  </div>
+  <article aria-labelledby="plate-product-ux" class="copy copy--1" data-astro-cid-lcdefpme="" style="--plate: var(--section-product); --on-plate: var(--on-section-product); --tint: var(--section-product-tint)">
+   <p class="label plate-tag" data-astro-cid-lcdefpme="">
+    <span data-astro-cid-lcdefpme="">
+     Plate 01
+    </span>
+   </p>
+   <div class="knockout" data-astro-cid-lcdefpme="">
+    <h3 data-astro-cid-lcdefpme="" id="plate-product-ux">
+     <a data-astro-cid-lcdefpme="" href="projects/vanguard.html">
+      Hardware &amp; RF
+     </a>
+    </h3>
+    <ul aria-label="Hardware &amp; RF" class="skills" data-astro-cid-lcdefpme="">
+     <li data-astro-cid-lcdefpme="">
+      PCB design
+     </li>
+     <li data-astro-cid-lcdefpme="">
+      Embedded C++
+     </li>
+     <li data-astro-cid-lcdefpme="">
+      LoRa
+     </li>
+     <li data-astro-cid-lcdefpme="">
+      BLE
+     </li>
+    </ul>
+    <p class="proof" data-astro-cid-lcdefpme="">
+     Portable hardware for hands-on security research.
+    </p>
+   </div>
+   <div class="actions" data-astro-cid-lcdefpme="">
+    <a class="start" data-astro-cid-lcdefpme="" href="projects/vanguard.html">
+     <span class="label start-tag" data-astro-cid-lcdefpme="">
+      Start here
+     </span>
+     <span class="start-title" data-astro-cid-lcdefpme="">
+      Vanguard
+     </span>
+    </a>
+    <a class="all label" data-astro-cid-lcdefpme="" href="projects.html">
+     All projects →
+    </a>
+   </div>
+  </article>
+  <div aria-hidden="true" class="plate plate--2" data-astro-cid-lcdefpme="" style="--plate: var(--section-graphic); --on-plate: var(--on-section-graphic); --tint: var(--section-graphic-tint)">
+   <span class="screen" data-astro-cid-lcdefpme="">
+   </span>
+  </div>
+  <article aria-labelledby="plate-graphic-content" class="copy copy--2" data-astro-cid-lcdefpme="" style="--plate: var(--section-graphic); --on-plate: var(--on-section-graphic); --tint: var(--section-graphic-tint)">
+   <p class="label plate-tag" data-astro-cid-lcdefpme="">
+    <span data-astro-cid-lcdefpme="">
+     Plate 02
+    </span>
+   </p>
+   <div class="knockout" data-astro-cid-lcdefpme="">
+    <h3 data-astro-cid-lcdefpme="" id="plate-graphic-content">
+     <a data-astro-cid-lcdefpme="" href="projects/d4rk-null.html">
+      Software &amp; control
+     </a>
+    </h3>
+    <ul aria-label="Software &amp; control" class="skills" data-astro-cid-lcdefpme="">
+     <li data-astro-cid-lcdefpme="">
+      Python
+     </li>
+     <li data-astro-cid-lcdefpme="">
+      Simulink
+     </li>
+     <li data-astro-cid-lcdefpme="">
+      TensorFlow
+     </li>
+     <li data-astro-cid-lcdefpme="">
+      Control systems
+     </li>
+     <li data-astro-cid-lcdefpme="">
+      Photo &amp; video
+     </li>
+    </ul>
+    <p class="proof" data-astro-cid-lcdefpme="">
+     Adaptive control and test tools for embedded devices.
+    </p>
+   </div>
+   <div class="actions" data-astro-cid-lcdefpme="">
+    <a class="start" data-astro-cid-lcdefpme="" href="projects/d4rk-null.html">
+     <span class="label start-tag" data-astro-cid-lcdefpme="">
+      Start here
+     </span>
+     <span class="start-title" data-astro-cid-lcdefpme="">
+      D4RK NULL
+     </span>
+    </a>
+    <a class="all label" data-astro-cid-lcdefpme="" href="projects.html">
+     All projects →
+    </a>
+   </div>
+  </article>
+  <aside aria-labelledby="overprint-heading" class="overprint" data-astro-cid-lcdefpme="">
+   <p class="label" data-astro-cid-lcdefpme="" id="overprint-heading">
+    Hardware × software
+   </p>
+   <p data-astro-cid-lcdefpme="">
+    Vanguard brings custom electronics, radio communication and embedded firmware together on one badge.
+   </p>
+  </aside>
+ </div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-links">
-    <a href="https://github.com/Alwin111" target="_blank" rel="noopener">GitHub</a>
-    <a href="https://linkedin.com/in/alwin-varghese-58a45a330" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="contact.html">Contact</a>
+
+
+<div class="divider-space" data-astro-cid-lcdefpme="" id="work">
+ <section aria-labelledby="work-heading" class="divider" data-astro-cid-r46663es="" style="--divider-texture: url('paper.webp')">
+  <span aria-hidden="true" class="giant" data-astro-cid-r46663es="">
+   Work
+  </span>
+  <h2 class="title" data-astro-cid-r46663es="" id="work-heading">
+   [ Work ]
+  </h2>
+  <p class="label note" data-astro-cid-r46663es="">
+   Selected work
+  </p>
+ </section>
+</div>
+
+<section aria-labelledby="work-heading" class="container" data-astro-cid-lcdefpme="">
+ <article class="feature" data-astro-cid-dgixcx3b="" style="--accent: var(--section-product)">
+  <a aria-hidden="true" class="media crop-marks" data-astro-cid-dgixcx3b="" href="projects/vanguard.html" tabindex="-1">
+   <img alt="Vanguard PCB reverse" data-astro-cid-dgixcx3b="true" loading="lazy" src="img/vanguard_pcb_back.webp"/>
+  </a>
+  <div class="text" data-astro-cid-dgixcx3b="">
+   <p class="label kind" data-astro-cid-dgixcx3b="">
+    [ 01 ]  Hardware &amp; RF
+   </p>
+   <h3 class="title" data-astro-cid-dgixcx3b="">
+    <a data-astro-cid-dgixcx3b="" href="projects/vanguard.html">
+     Vanguard
+    </a>
+   </h3>
+   <p class="summary" data-astro-cid-dgixcx3b="">
+    May – Aug 2026 · Team project, bi0s Hardware. ESP32-S3 C++ firmware integrating LoRa, BLE, an ST7789 TFT, joystick, LEDs and buzzer, with LoRa Radio Chat, PeerDrop and satellite-themed CTF challenges.
+   </p>
+   <p class="role" data-astro-cid-dgixcx3b="">
+    ESP32-S3 · LoRa · BLE · ESP-IDF · FreeRTOS
+   </p>
+   <a class="label cta" data-astro-cid-dgixcx3b="" href="projects/vanguard.html">
+    See the case →
+   </a>
   </div>
-  <p>© 2026 Alwin Varghese</p>
+ </article>
+ <article class="feature feature--reverse" data-astro-cid-dgixcx3b="" style="--accent: var(--section-graphic)">
+  <a aria-hidden="true" class="media crop-marks" data-astro-cid-dgixcx3b="" href="projects/compatriot.html" tabindex="-1">
+   <img alt="CompatrIoT training board with display and labeled connectors" data-astro-cid-dgixcx3b="true" loading="lazy" src="assets/compatriot.webp"/>
+  </a>
+  <div class="text" data-astro-cid-dgixcx3b="">
+   <p class="label kind" data-astro-cid-dgixcx3b="">
+    [ 02 ]  Cyber-physical systems
+   </p>
+   <h3 class="title" data-astro-cid-dgixcx3b="">
+    <a data-astro-cid-dgixcx3b="" href="projects/compatriot.html">
+     CompatrIoT
+    </a>
+   </h3>
+   <p class="summary" data-astro-cid-dgixcx3b="">
+    18 offline challenges across automotive, embedded and wireless security on real silicon and real buses.
+   </p>
+   <p class="role" data-astro-cid-dgixcx3b="">
+    ESP32-C6 · STM32F103 · W5500
+   </p>
+   <a class="label cta" data-astro-cid-dgixcx3b="" href="projects/compatriot.html">
+    See the case →
+   </a>
+  </div>
+ </article>
+ <article class="feature" data-astro-cid-dgixcx3b="" style="--accent: var(--section-product)">
+  <a aria-hidden="true" class="media crop-marks" data-astro-cid-dgixcx3b="" href="projects/d4rk-null.html" tabindex="-1">
+   <picture class="project-demo">
+     <source media="(prefers-reduced-motion: reduce)" srcset="assets/d4rk-null-demo.webp">
+     <img alt="Illustration of the D4RK NULL feedback loop adjusting PI gains as the response approaches its target." data-astro-cid-dgixcx3b="true" loading="lazy" src="assets/d4rk-null-demo.gif"/>
+   </picture>
+  </a>
+  <div class="text" data-astro-cid-dgixcx3b="">
+   <p class="label kind" data-astro-cid-dgixcx3b="">
+    [ 03 ]  Adaptive control
+   </p>
+   <h3 class="title" data-astro-cid-dgixcx3b="">
+    <a data-astro-cid-dgixcx3b="" href="projects/d4rk-null.html">
+     D4RK NULL
+    </a>
+   </h3>
+   <p class="summary" data-astro-cid-dgixcx3b="">
+    LSTM-based adaptive controller that monitors error history and generates real-time gain corrections for self-adjusting PI control.
+   </p>
+   <p class="role" data-astro-cid-dgixcx3b="">
+    Python · TensorFlow · Simulink
+   </p>
+   <a class="label cta" data-astro-cid-dgixcx3b="" href="projects/d4rk-null.html">
+    See the case →
+   </a>
+  </div>
+ </article>
+ <article class="feature feature--reverse" data-astro-cid-dgixcx3b="" style="--accent: var(--section-product)">
+  <a aria-hidden="true" class="media crop-marks" data-astro-cid-dgixcx3b="" href="projects/peerdrop.html" tabindex="-1">
+   <picture class="project-demo">
+     <source media="(prefers-reduced-motion: reduce)" srcset="assets/peerdrop-demo.webp">
+     <img alt="Illustration of two PeerDrop-enabled BLE devices discovering each other, checking proximity and exchanging data." data-astro-cid-dgixcx3b="true" loading="lazy" src="assets/peerdrop-demo.gif"/>
+   </picture>
+  </a>
+  <div class="text" data-astro-cid-dgixcx3b="">
+   <p class="label kind" data-astro-cid-dgixcx3b="">
+    [ 04 ]  Wireless
+   </p>
+   <h3 class="title" data-astro-cid-dgixcx3b="">
+    <a data-astro-cid-dgixcx3b="" href="projects/peerdrop.html">
+     PeerDrop
+    </a>
+   </h3>
+   <p class="summary" data-astro-cid-dgixcx3b="">
+    PeerDrop lets nearby devices exchange data offline over Bluetooth Low Energy. It is designed for any device that implements PeerDrop. The ESP32 version uses signal strength to estimate when a peer is close enough to exchange data.
+   </p>
+   <p class="role" data-astro-cid-dgixcx3b="">
+    Bluetooth Low Energy · RSSI · ESP32 implementation
+   </p>
+   <a class="label cta" data-astro-cid-dgixcx3b="" href="projects/peerdrop.html#radio-bench">
+    Try the BLE demo →
+   </a>
+  </div>
+ </article>
+ <article class="feature" data-astro-cid-dgixcx3b="" style="--accent: var(--section-product)">
+  <a aria-hidden="true" class="media crop-marks" data-astro-cid-dgixcx3b="" href="https://github.com/Alwin111/AutoFuzzer" tabindex="-1">
+   <img alt="AutoFuzzer ESP32 hardware testbench" data-astro-cid-dgixcx3b="true" loading="lazy" src="assets/autofuzzer.webp"/>
+  </a>
+  <div class="text" data-astro-cid-dgixcx3b="">
+   <p class="label kind" data-astro-cid-dgixcx3b="">
+    [ 05 ]  Embedded systems
+   </p>
+   <h3 class="title" data-astro-cid-dgixcx3b="">
+    <a data-astro-cid-dgixcx3b="" href="https://github.com/Alwin111/AutoFuzzer">
+     AutoFuzzer
+    </a>
+   </h3>
+   <p class="summary" data-astro-cid-dgixcx3b="">
+    Standalone ESP32 robustness testing platform for UART, SPI and I²C targets with seeded mutation and deterministic replay.
+   </p>
+   <p class="role" data-astro-cid-dgixcx3b="">
+    ESP32 · C++ · Python · UART/SPI/I²C
+   </p>
+   <a class="label cta" data-astro-cid-dgixcx3b="" href="https://github.com/Alwin111/AutoFuzzer">
+    View project ↗
+   </a>
+  </div>
+ </article>
+<section class="boot-bench" aria-labelledby="boot-title">
+  <div class="boot-intro"><h3 id="boot-title">ESP32 test bench</h3><p>Vanguard firmware boots; AutoFuzzer’s simulated test events show how a device fails and recovers.</p></div>
+  <div class="boot-face">
+    <svg viewBox="0 0 136 116" aria-hidden="true"><defs><pattern id="boot-pins" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M1 0v8M0 1h8" fill="none" stroke="currentColor"/></pattern></defs><g class="boot-die"><rect x="24" y="13" width="88" height="88" fill="url(#boot-pins)"/><rect x="30" y="19" width="76" height="76" rx="3" fill="#221d1a" stroke="currentColor"/><circle cx="39" cy="28" r="2" fill="currentColor"/><text x="68" y="61" text-anchor="middle" fill="currentColor" font-size="14" font-family="monospace">ESP32</text><path class="boot-crack" d="m81 20-9 13 7 6-13 14 6 10-12 18" fill="none" stroke="#ee8f84" stroke-width="2"/></g><circle class="boot-led" cx="125" cy="89" r="3.5" fill="currentColor"/></svg>
+    <div><output class="boot-status" aria-live="polite">Power on</output><pre class="boot-log" aria-hidden="true">ESP32 / firmware console</pre></div>
+  </div>
+  <div class="boot-actions"><button type="button" class="boot-inject">Send malformed packet</button><button type="button" class="boot-reset">Reset</button></div>
+</section>
+ <p class="more" data-astro-cid-lcdefpme="">
+  <a class="label button button--section" data-astro-cid-lcdefpme="" href="projects.html" style="--plate: var(--section-product); --on-plate: var(--on-section-product)">
+   All projects →
+  </a>
+  <a class="label button button--section" data-astro-cid-lcdefpme="" href="achievements.html" style="--plate: var(--section-graphic); --on-plate: var(--on-section-graphic)">
+   Achievements →
+  </a>
+ </p>
+</section>
+
+<section aria-labelledby="path-heading" class="container section" data-astro-cid-lcdefpme="" id="talks">
+ <div class="section-title section-title--lg" data-astro-cid-4fchh5f2="">
+  <h2 class="name" data-astro-cid-4fchh5f2="true" data-ink-flecks="" id="path-heading">
+   Talks &amp; events
+  </h2>
+  <div class="side" data-astro-cid-4fchh5f2="">
+   <p class="tagline" data-astro-cid-4fchh5f2="">
+    From meetups to Black Hat Arsenal.
+   </p>
+   <span aria-hidden="true" class="rule" data-astro-cid-4fchh5f2="">
+    //////////////////////////////////////////////
+   </span>
+  </div>
+ </div>
+ <div class="timeline" data-astro-cid-lcdefpme="">
+  <ol class="credits" data-astro-cid-65vzc6fx="">
+   <li data-astro-cid-65vzc6fx="">
+    <span class="years" data-astro-cid-65vzc6fx="">
+     2–3 Mar 2027
+    </span>
+    <span class="title" data-astro-cid-65vzc6fx="">
+     <span class="title-part" data-astro-cid-65vzc6fx="">
+      Black Hat Asia Arsenal 2027 Upcoming
+     </span>
+    </span>
+    <span class="place" data-astro-cid-65vzc6fx="">
+     CompatrIoT: A Multi-Domain Cyber-Physical Security Range — submission approved 2 Dec 2026; public announcement 3 Dec.
+    </span>
+   </li>
+   <li data-astro-cid-65vzc6fx="">
+    <span class="years" data-astro-cid-65vzc6fx="">
+     17–18 Nov 2026
+    </span>
+    <span class="title" data-astro-cid-65vzc6fx="">
+     <span class="title-part" data-astro-cid-65vzc6fx="">
+      CODE BLUE 2026, Tokyo — remote volunteer
+     </span>
+    </span>
+    <span class="place" data-astro-cid-65vzc6fx="">
+     Authored embedded and wireless challenges on the Vanguard badge and CompatrIoT platform. Contributed remotely.
+    </span>
+   </li>
+   <li data-astro-cid-65vzc6fx="">
+    <span class="years" data-astro-cid-65vzc6fx="">
+     30 Oct 2026, 1:30 PM
+    </span>
+    <span class="title" data-astro-cid-65vzc6fx="">
+     <span class="title-part" data-astro-cid-65vzc6fx="">
+      Black Hat India 2026 — Arsenal Lab
+     </span>
+    </span>
+    <span class="place" data-astro-cid-65vzc6fx="">
+     Presented “Sysrupt: Portable OT Cyber Range” with Gautham Sai at the Sheraton Grand Bangalore.
+    </span>
+   </li>
+   <li data-astro-cid-65vzc6fx="">
+    <span class="years" data-astro-cid-65vzc6fx="">
+     2026
+    </span>
+    <span class="title" data-astro-cid-65vzc6fx="">
+     <span class="title-part" data-astro-cid-65vzc6fx="">
+      IndiaFOSS 2026 — Security Devroom
+     </span>
+    </span>
+    <span class="place" data-astro-cid-65vzc6fx="">
+     “Extracting AES Keys from Embedded Devices Using Open Source Hardware” — power analysis and ChipWhisperer, with Gautham Sai.
+    </span>
+   </li>
+   <li data-astro-cid-65vzc6fx="">
+    <span class="years" data-astro-cid-65vzc6fx="">
+     Sep 2026
+    </span>
+    <span class="title" data-astro-cid-65vzc6fx="">
+     <span class="title-part" data-astro-cid-65vzc6fx="">
+      bi0s Meetups, Kochi
+     </span>
+    </span>
+    <span class="place" data-astro-cid-65vzc6fx="">
+     “Introduction to Side-Channel Analysis,” with Gautham Sai.
+    </span>
+   </li>
+  </ol>
+ </div>
+ <p class="more" data-astro-cid-lcdefpme="">
+  <a class="label button" data-astro-cid-lcdefpme="" href="about.html">
+   About me
+  </a>
+ </p>
+</section>
+<section class="av-launch" aria-labelledby="av-launch-title">
+  <div class="av-pad">
+    <h2 id="av-launch-title">Launch pad</h2>
+    <p>Follow a simulated satellite deployment inspired by Vanguard’s space-themed challenges.</p>
+    <svg viewBox="0 0 420 145" aria-hidden="true" class="av-pad-view">
+      <path d="M3 130h414M116 130V55h18v75m-18-75 18 18-18 18 18 18-18 18m18-51h25m-25 21h25"/>
+      <g class="av-craft"><path class="av-exhaust" d="M161 118q4 21 8 0"/><path d="M158 114V89q0-13 7-22 7 9 7 22v25zm0-14-7 15 7-2m14-13 7 15-7-2m-12 2v4h10v-4"/><circle cx="165" cy="89" r="3"/></g>
+    </svg>
+    <button type="button" class="av-fire">Launch</button> <output class="av-launch-state" aria-live="polite">Pad ready</output>
+  </div>
+  <div class="av-dish">
+    <h2>Ground station</h2>
+    <p>Aim the dish at the satellite to decode a simulated Vanguard beacon.</p>
+    <svg viewBox="0 0 240 130" aria-hidden="true" class="av-dish-view">
+      <path d="M83 118h74m-49 0 12-20 12 20"/>
+      <g class="av-reflector"><path d="M97 85q23 32 46 0zM120 99V76m-4 0h8"/><path class="av-beam" d="M120 71V17"/></g>
+      <g transform="translate(164 29) rotate(28)"><rect x="-5" y="-5" width="10" height="10"/><path d="M-6 0h-15v-4h13v8h-13V0m27 0h15v-4H8v8h13V0"/></g>
+    </svg>
+    <label for="av-angle">Dish angle</label>
+    <input type="range" id="av-angle" min="-55" max="55" value="-28">
+    <output class="av-beacon" aria-live="polite">Searching for beacon</output>
+  </div>
+</section>
+</main>
+<footer class="site-footer" data-astro-cid-nns7i3if="" id="contact">
+ <div class="container" data-astro-cid-nns7i3if="">
+  <div class="top" data-astro-cid-nns7i3if="">
+   <div class="reach" data-astro-cid-nns7i3if="">
+    <div class="title-wrap" data-astro-cid-nns7i3if="">
+     <p class="display" data-astro-cid-nns7i3if="">
+      <span class="title-text" data-astro-cid-nns7i3if="" data-shader-word="">
+       Let’s talk
+      </span>
+     </p>
+    </div>
+    <ul class="contact" data-astro-cid-nns7i3if="">
+     <li data-astro-cid-nns7i3if="">
+      <a class="label" data-astro-cid-nns7i3if="" href="mailto:alwinroman123@gmail.com">
+       alwinroman123@gmail.com
+      </a>
+     </li>
+     <li data-astro-cid-nns7i3if="">
+      <a class="label" data-astro-cid-nns7i3if="" href="https://linkedin.com/in/alwin-varghese-58a45a330" rel="noopener" target="_blank">
+       LinkedIn ↗
+      </a>
+     </li>
+    </ul>
+   </div>
+   <section aria-labelledby="built-heading" class="built" data-astro-cid-nns7i3if="">
+    <h2 class="label built-heading" data-astro-cid-nns7i3if="" id="built-heading">
+     Explore
+    </h2>
+    <ul data-astro-cid-nns7i3if="">
+     <li data-astro-cid-nns7i3if="">
+      <a data-astro-cid-nns7i3if="" href="projects.html" rel="noopener">
+       <span class="label built-name" data-astro-cid-nns7i3if="">
+        Projects
+       </span>
+       <span class="built-what" data-astro-cid-nns7i3if="">
+        Hardware and firmware
+       </span>
+      </a>
+     </li>
+     <li data-astro-cid-nns7i3if="">
+      <a data-astro-cid-nns7i3if="" href="contact.html" rel="noopener">
+       <span class="label built-name" data-astro-cid-nns7i3if="">
+        Contact
+       </span>
+       <span class="built-what" data-astro-cid-nns7i3if="">
+        Get in touch
+       </span>
+      </a>
+     </li>
+     <li data-astro-cid-nns7i3if="">
+      <a data-astro-cid-nns7i3if="" href="https://github.com/Alwin111" rel="noopener" target="_blank">
+       <span class="label built-name" data-astro-cid-nns7i3if="">
+        GitHub ↗
+       </span>
+       <span class="built-what" data-astro-cid-nns7i3if="">
+        Code and builds
+       </span>
+      </a>
+     </li>
+    </ul>
+   </section>
+  </div>
+  <div class="base label" data-astro-cid-nns7i3if="">
+   <p class="availability" data-astro-cid-nns7i3if="">
+    bi0s Hardware · Embedded systems &amp; wireless security
+   </p>
+   <p class="credit-line" data-astro-cid-nns7i3if="">
+    Alwin Varghese · © 2026
+   </p>
+  </div>
+ </div>
 </footer>
-
+<script src="js/portfolio.js" defer></script><script src="js/interactions.js" defer></script>
+<script src="js/sound.js" defer></script>
+<script src="js/signal-lab.js" defer></script>
+<script src="js/type-motion.js" defer></script>
+<aside class="v-orbit" aria-label="Vanguard satellite telemetry simulation">
+  <svg class="vo-sky" viewBox="0 0 104 80" fill="none" stroke="currentColor" stroke-width=".9" aria-hidden="true">
+    <ellipse cx="52" cy="40" rx="44" ry="24" stroke-dasharray="2 4"/>
+    <g transform="rotate(-15 52 40)"><circle cx="52" cy="40" r="18" fill="var(--vo-stock)"/><ellipse cx="52" cy="40" rx="8" ry="18"/><ellipse cx="52" cy="40" rx="18" ry="6"/></g>
+    <line class="vo-beam" x1="52" y1="40" x2="90" y2="40"/>
+  </svg>
+  <button type="button" class="vo-send" aria-label="Send a simulated Vanguard uplink packet" aria-describedby="vo-caption">
+    <svg viewBox="0 0 32 24" aria-hidden="true" stroke="currentColor" fill="var(--vo-stock)" stroke-width="1.6"><g transform="rotate(-22 16 12)"><path d="M2 8h8v8H2zm20 0h8v8h-8zM10 12h12"/><path d="M12 6h8v12h-8zm4-4v4M6 8v8m20-8v8"/></g></svg>
+  </button>
+  <div class="vo-tip"><p id="vo-caption">Vanguard’s simulated satellite link.</p><p>LoRa 433 MHz · AX.25 · CCSDS</p><p><span class="vo-state">In orbit</span> · Packets <span class="vo-count">0</span></p><output class="vo-result" aria-live="polite"></output></div>
+</aside>
 <script>
-// Nav scroll effect
-const nav = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 10);
-});
+(() => {
+// Animate the Vanguard orbit and render simulated uplink telemetry.
+function initOrbit() {
+  const scene = document.querySelector('.v-orbit');
+  if (!scene || scene.dataset.ready) return;
+  scene.dataset.ready = 'true';
+  const craft = scene.querySelector('.vo-send');
+  const beam = scene.querySelector('.vo-beam');
+  const counter = scene.querySelector('.vo-count');
+  const result = scene.querySelector('.vo-result');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let angle = -.6, previous = 0, speed = 0, y = scrollY, count = 0, pulseUntil = 0, handle = 0, inView = true, tracking = false;
+  // Rebuild geometry on resize so the animation reuses cached transforms.
+  let steps, lastStep = -1;
+  function measureOrbit() {
+    const ratio = scene.clientWidth / 104;
+    steps = Array.from({length: 360}, (_, degree) => {
+      const rad = degree * Math.PI / 180;
+      const x = 44 * Math.cos(rad), y = 24 * Math.sin(rad);
+      return ['translate(' + x*ratio + 'px,' + y*ratio + 'px)', String(52+x), String(40+y)];
+    });
+    lastStep = -1;
+    paint();
+  }
+  function paint() {
+    const index = (Math.round(angle * 180 / Math.PI) % 360 + 360) % 360;
+    if (lastStep === index) return;
+    lastStep = index;
+    const point = steps[index];
+    craft.style.transform = point[0];
+    beam.setAttribute('x2', point[1]);
+    beam.setAttribute('y2', point[2]);
+  }
+  function tick(now) {
+    handle = 0;
+    const dt = previous ? Math.min(now-previous, 60) : 0;
+    previous = now;
+    if (!tracking && !reduced.matches) {
+      angle += dt * (.0003 + speed);
+      speed *= .95;
+      paint();
+    }
+    if (now >= pulseUntil) scene.removeAttribute('data-pulse');
+    if (!document.hidden && inView && (!reduced.matches || now < pulseUntil)) handle = requestAnimationFrame(tick);
+  }
+  function resume() {
+    cancelAnimationFrame(handle); previous = 0;
+    if (!document.hidden && inView) handle = requestAnimationFrame(tick);
+  }
+  function edgePosition() {
+    speed = Math.min(.001, Math.abs(scrollY-y)*.00001);
+    y = scrollY;
+    const progress = Math.min(1, y/Math.max(1,document.documentElement.scrollHeight-innerHeight));
+    scene.style.top = 18 + progress*48 + 'vh';
+  }
+  craft.addEventListener('click', () => {
+    scene.setAttribute('data-open',''); scene.setAttribute('data-pulse','');
+    counter.textContent = ++count; result.textContent = 'UPLINK OK'; pulseUntil = performance.now()+700;
+    resume();
+  });
+  craft.addEventListener('pointerenter', () => { tracking=true; });
+  craft.addEventListener('pointerleave', () => { tracking=false; });
+  document.addEventListener('pointerdown', e => { if (!scene.contains(e.target)) scene.removeAttribute('data-open'); });
+  document.addEventListener('keydown', e => { if(e.key==='Escape') {scene.removeAttribute('data-open'); craft.blur();} });
+  window.addEventListener('portfolio:deploy', e => {
+    scene.querySelector('.vo-state').textContent = e.detail?.deployed ? 'Deployed' : 'In orbit';
+    scene.toggleAttribute('data-open', Boolean(e.detail?.deployed));
+  });
+  window.addEventListener('scroll',edgePosition,{passive:true});
+  window.addEventListener('resize', measureOrbit);
+  document.addEventListener('visibilitychange',resume);
+  reduced.addEventListener('change',resume);
+  new IntersectionObserver(entries => { inView=entries[0].isIntersecting; resume(); }).observe(scene);
+  edgePosition(); measureOrbit(); resume();
+}
 
-// Mobile nav toggle
-const toggle = document.getElementById('navToggle');
-const links = document.getElementById('navLinks');
-toggle.addEventListener('click', () => links.classList.toggle('open'));
+// Animate the illustrative firmware console only while the bench is visible.
+function initBootDemo() {
+  const bench = document.querySelector('.boot-bench');
+  if (!bench || bench.dataset.initialized) return;
+  bench.dataset.initialized = 'true';
+  const log = bench.querySelector('.boot-log');
+  const status = bench.querySelector('.boot-status');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const boot = 'ROM boot\nFreeRTOS tasks start\nLoRa ready · BLE ready';
+  const prefixes = Array.from({length: boot.length + 1}, (_, i) => boot.slice(0, i));
+  const faults = ['Task unresponsive', 'Guru Meditation Error', 'Bad checksum accepted', 'Watchdog reset'];
+  let visible = false, frame = 0, elapsed = 0, previous = null, index = 0;
+  function enter(state, label, text) {
+    bench.dataset.state = state;
+    status.textContent = label;
+    log.textContent = text;
+    elapsed = 0;
+  }
+  function reset() {
+    if (motion.matches) enter('running', 'Running', boot);
+    else enter('boot', 'Power on', '');
+  }
+  function inject() {
+    if (bench.dataset.state === 'packet') return;
+    if (motion.matches) fault();
+    else enter('packet', 'Packet received', 'Test event → firmware');
+  }
+  function fault() {
+    enter('fault', 'Fault detected', faults[index]);
+    index = (index + 1) % faults.length;
+  }
+  function tick(now) {
+    elapsed += previous === null ? 0 : Math.min(100, now - previous);
+    previous = now;
+    switch (bench.dataset.state) {
+      case 'boot': {
+        const text = prefixes[Math.min(boot.length, Math.floor(elapsed / 34))];
+        if (log.textContent !== text) log.textContent = text;
+        if (elapsed > 2100) enter('running', 'Running', boot);
+        break;
+      }
+      case 'running': if (elapsed > 5200) inject(); break;
+      case 'packet': if (elapsed > 800) fault(); break;
+      case 'fault': if (elapsed > 2600) enter('reset', 'Reset', 'Restarting firmware…'); break;
+      case 'reset': if (elapsed > 800) reset(); break;
+    }
+    frame = requestAnimationFrame(tick);
+  }
+  function sync() {
+    cancelAnimationFrame(frame);
+    previous = null;
+    const paused = !visible || document.hidden || motion.matches;
+    bench.toggleAttribute('data-paused', paused);
+    if (!paused) frame = requestAnimationFrame(tick);
+  }
+  bench.querySelector('.boot-reset').addEventListener('click', reset);
+  bench.querySelector('.boot-inject').addEventListener('click', inject);
+  new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; sync(); }).observe(bench);
+  document.addEventListener('visibilitychange', sync);
+  motion.addEventListener('change', () => { reset(); sync(); });
+  reset();
+}
 
-// Scroll reveal
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
-}, { threshold: 0.1 });
-document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+// Run the simulated launch clock only while the pad is visible.
+function initLaunch() {
+  const pad = document.querySelector('.av-pad');
+  if (!pad) return;
+  const button = pad.querySelector('.av-fire'), state = pad.querySelector('output');
+  const craft = pad.querySelector('.av-craft'), exhaust = pad.querySelector('.av-exhaust');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let phase = 'ready', elapsed = 0, frame = 0, last = null, visible = false;
+  function setDeployed(deployed) {
+    phase = deployed ? 'deployed' : 'ready';
+    state.textContent = deployed ? 'Satellite deployed' : 'Pad ready';
+    button.textContent = deployed ? 'Reset pad' : 'Launch';
+    craft.style.transform = deployed ? 'translateY(-180px)' : '';
+    exhaust.style.opacity = '0';
+    window.dispatchEvent(new CustomEvent('portfolio:deploy', {detail:{deployed}}));
+  }
+  function tick(now) {
+    elapsed += last === null ? 0 : now-last;
+    last = now;
+    const countdown = Math.max(0,5-Math.floor(elapsed/1000));
+    const label = 'T−'+countdown;
+    if (state.textContent!==label) state.textContent=label;
+    if (elapsed>=5000) {
+      const progress=Math.min(1,(elapsed-5000)/1600);
+      craft.style.transform='translateY('+(-180*progress*progress)+'px)';
+      exhaust.style.opacity=String(1-progress);
+      if(progress===1){setDeployed(true);frame=0;return;}
+    }
+    frame=requestAnimationFrame(tick);
+  }
+  function sync(){
+    cancelAnimationFrame(frame); last=null;
+    if(phase!=='launching') return;
+    if(reduced.matches){setDeployed(true);return;}
+    if(visible&&!document.hidden) frame=requestAnimationFrame(tick);
+  }
+  button.addEventListener('click',()=>{
+    if(phase!=='ready'){setDeployed(false);sync();return;}
+    elapsed=0;phase='launching';button.textContent='Reset pad';state.textContent='T−5';sync();
+  });
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync();}).observe(pad);
+  document.addEventListener('visibilitychange',sync);
+  reduced.addEventListener('change',sync);
+}
+
+// Point the dish with touch, pointer or arrow keys; render only on input.
+function initDish() {
+  const dish=document.querySelector('.av-dish');
+  if(!dish)return;
+  const angle=dish.querySelector('input'), svg=dish.querySelector('svg');
+  const reflector=dish.querySelector('.av-reflector'), status=dish.querySelector('output');
+  function aim(){
+    const degrees=Number(angle.value);
+    reflector.style.transform='rotate('+degrees+'deg)';
+    angle.setAttribute('aria-valuetext',degrees+' degrees');
+    const next=Math.abs(degrees-32)<=4?'Beacon decoded · VANGUARD{AOS}':'Searching for beacon';
+    if(status.textContent!==next)status.textContent=next;
+  }
+  function point(event){
+    const matrix=svg.getScreenCTM();
+    if(!matrix)return;
+    const pos=new DOMPoint(event.clientX,event.clientY).matrixTransform(matrix.inverse());
+    angle.value=Math.round(Math.atan2(pos.x-120,99-pos.y)*180/Math.PI);aim();
+  }
+  svg.style.touchAction='pan-y';
+  svg.addEventListener('pointerdown',e=>{svg.setPointerCapture(e.pointerId);point(e);});
+  svg.addEventListener('pointermove',e=>{if(svg.hasPointerCapture(e.pointerId))point(e);});
+  angle.addEventListener('input',aim);aim();
+}
+
+initDish();
+initOrbit();
+initBootDemo();
+initLaunch();
+})();
 </script>
-</body>
-</html>
+</body></html>

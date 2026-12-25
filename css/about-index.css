@@ -1,0 +1,29 @@
+.profile { --profile-ink:#17271e; --profile-sheet:#e7e995; }
+.profile-cover { background:#648579 url("press/paper.webp") center/cover; background-blend-mode:multiply; padding:clamp(1.2rem,4vw,4rem) max(5vw,1rem); }
+.profile-cover-inner { max-width:78rem; margin:auto; display:grid; grid-template-columns:1.1fr 1fr; gap:clamp(1.5rem,5vw,5rem); align-items:center; }
+.profile-sheet { padding:clamp(1.5rem,4.8vw,5rem); background:var(--profile-sheet) url("press/paper.webp") center/cover; background-blend-mode:soft-light; color:var(--profile-ink); box-shadow:2px 4px 0 #21352d; }
+.profile-sheet h1 { margin:.35em 0 .26em; font:800 clamp(3.8rem,7.5vw,7.9rem)/.82 var(--font-print-geometric); letter-spacing:-.07em; text-transform:uppercase; }
+.profile-sheet p { max-width:32ch; margin:1.5rem 0; font-size:1.12rem; }
+.profile-sheet a,.profile-board span { font:600 .78rem var(--font-label); text-transform:uppercase; }
+.profile-sheet .profile-home { color:inherit; }
+.profile-sheet .profile-jump { display:inline-block; padding:.9rem 1.1rem; background:#263fa8; color:white; text-decoration:none; }
+.profile-board { margin:0; text-align:center; background:radial-gradient(ellipse closest-side,#ebd377 95%,transparent 96%); }
+.profile-board a { display:inline-grid; justify-items:center; }
+.profile-board img { max-height:clamp(14rem,32vw,26rem); max-width:90%; object-fit:contain; rotate:9deg; filter:drop-shadow(5px 10px 2px #162e2855); }
+.profile-board span { padding:.5rem .8rem; color:#121e17; background:#fffaeb; rotate:-4deg; }
+.profile .about-intro { align-items:start; }
+.profile .about-intro h2,.profile .section-title { font:700 clamp(2.3rem,3.7vw,3.9rem)/1 var(--font-print-geometric); margin:0 0 1rem; letter-spacing:-.04em; }
+.profile .about-text p { font-size:1rem; max-width:60ch; }
+.profile .interest-cards { display:block; border-top:1px solid var(--profile-ink); }
+.profile details.interest-card { padding:0; border:0; border-bottom:1px solid var(--profile-ink); background:none; border-radius:0; }
+.profile details summary { font:600 1.2rem var(--font-text); cursor:pointer; padding:.85rem 0; }
+.profile details summary:focus-visible { outline:2px solid #254cb9; }
+.profile details p { padding:0 0 1rem; font-size:.95rem; }
+.profile #experience { scroll-margin-top:5rem; }
+.profile .skill-card { border-radius:0; border-top:3px solid var(--profile-ink); }
+.profile .tl-title { font:600 1.35rem var(--font-text); }
+@media(max-width:760px) {
+  .profile-cover-inner { grid-template-columns:minmax(0,1fr); }
+  .profile-board img { max-height:12rem; }
+  .profile-sheet h1 { font-size:clamp(2.75rem,13vw,5rem); }
+}

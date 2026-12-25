@@ -1,0 +1,80 @@
+.peer-case { --ink:#163433; --page:#f3efd9; --signal:#dded80; color:var(--ink); background:#f6f3e8; }
+.peer-cover { display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4%;padding:clamp(2rem,5vw,5rem) 5vw;background:#4c797c url("press/paper.webp") center/cover;background-blend-mode:overlay; }
+.peer-sheet,.peer-cover figure {background:var(--page);box-shadow:4px 5px #1b3936; }
+.peer-sheet {padding:clamp(1.5rem,4vw,4rem);rotate:-1deg}
+.peer-sheet h1,.peer-case h2,.peer-case h3 {font-family:var(--font-print-geometric);letter-spacing:-.05em;line-height:.98}
+.peer-sheet h1 {font-size:clamp(3.4rem,8vw,8rem);margin:.18em 0}
+.peer-sheet h2 {font-size:clamp(1.8rem,3vw,3rem)}
+.peer-case a {color:inherit}
+.peer-sheet .peer-cta,.peer-console button,.bench-foot button {display:inline-block;padding:.68rem 1rem;color:var(--page);background:var(--ink);border:1px solid currentColor;font:600 .8rem var(--font-label);text-decoration:none;cursor:pointer}
+.peer-cover figure {margin:0;padding:.8rem;rotate:2deg}
+.peer-cover img {display:block;width:100%;height:auto}
+.peer-cover figcaption,.peer-meta,.peer-view header,.bench-foot,.sim-note {font:550 .76rem/1.45 var(--font-label);letter-spacing:.04em}
+.peer-cover figcaption {margin-top:.45rem}
+.peer-meta,.peer-view header {text-transform:uppercase}
+.peer-sheet .peer-meta {margin-top:2rem}
+.peer-section,.peer-more {width:min(90%,76rem);margin:auto;padding-block:clamp(2.5rem,5vw,5rem);scroll-margin-top:5rem}
+.peer-section h2 {font-size:clamp(2.6rem,5vw,5rem);margin:.15em 0}
+.peer-section>p:not(.peer-meta) {max-width:76ch}
+.peer-bench {display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);border:1px solid var(--ink)}
+.peer-view {background:#1a3533;color:#ecf3cd}
+.peer-view header,.bench-foot {padding:.85rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.peer-view header {border-bottom:1px solid #667a6e}
+#phase {color:var(--signal)}
+#airspace {position:relative;isolation:isolate;height:clamp(220px,23vw,325px);overflow:hidden;background-image:radial-gradient(#5f796a 1px,transparent 1px);background-size:16px 16px}
+.peer-device {position:absolute;z-index:2;width:3.6rem;height:3.6rem;transform:translate(-50%,-50%);background:#e0edac;color:#132c2a;border:3px double #1d3d38;outline:2px solid #afbd9e;box-shadow:0 0 0 6px #23483f;border-radius:6px;touch-action:none;cursor:grab;user-select:none}
+.peer-device:active {cursor:grabbing}
+.peer-device span,.peer-device small {display:block}
+.peer-device span {font:700 1.55rem/1 var(--font-print-geometric)}
+.peer-device small {font:600 .6rem var(--font-label);text-transform:uppercase}
+.peer-device#unit-b {background:#e9bfa2}
+#unit-a {top:70%;left:16%}#unit-b {top:30%;left:84%}
+.peer-path {position:absolute;height:1px;transform-origin:left center;background:repeating-linear-gradient(90deg,#cde2ad 0 5px,transparent 5px 10px)}
+.peer-packet {position:absolute;width:.8rem;height:.8rem;background:#ffd665;transform:translate(-50%,-50%) rotate(45deg);opacity:0;z-index:3;pointer-events:none}
+.peer-console {padding:clamp(1.2rem,3vw,2.4rem);background:var(--page);min-width:0}
+.peer-console label,.peer-console input,#alwin-inbox,#spartan-inbox {display:block;width:100%;box-sizing:border-box}
+.peer-console input {padding:.6rem;border:1px solid var(--ink);font:inherit;margin:.25rem 0 .6rem}
+.peer-console button:disabled {opacity:.5;cursor:default}
+.inbox-label {margin:1.5rem 0 .4rem}
+#alwin-inbox,#spartan-inbox {border-left:3px solid #8e9f63;padding-left:.6rem;overflow-wrap:anywhere}
+#bench-hint {font-size:.83rem;line-height:1.4}
+.peer-notes {border-top:1px solid;display:grid;grid-template-columns:1fr 1.2fr;gap:5%}
+.peer-notes ol {margin:0;padding-inline-start:1.8rem}
+.peer-notes li {border-bottom:1px solid #adb8a8;padding:.8rem 0}
+.peer-notes h3,.peer-notes p {margin:.25rem 0}
+.peer-notes h3 {font-size:1.65rem}
+.peer-more {display:flex;gap:1.5rem;padding-block:1rem 4rem}
+.peer-case :focus-visible {outline:3px solid #dd8408;outline-offset:4px}
+@media(max-width:760px){.peer-cover,.peer-bench,.peer-notes{grid-template-columns:minmax(0,1fr);gap:0}.peer-cover figure{margin:2rem .5rem 0}.peer-device{width:2.9rem;height:2.9rem}}
+
+/* Two pocket radios, each with a recessed LCD, antenna and speaker grille. */
+.peer-device {
+  --case: #aac8b5;
+  --edge: #5a7567;
+  width: clamp(4.75rem, 9vw, 7.8rem);
+  height: clamp(4.75rem, 9vw, 7.8rem);
+  padding: .4rem .3rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  border: 2px solid #152c29;
+  border-radius: 12% 12% 16% 16%;
+  background: radial-gradient(circle at 12% 87%, #273b37 0 2px, transparent 3px),
+    radial-gradient(circle at 22% 87%, #273b37 0 2px, transparent 3px), var(--case);
+  box-shadow: inset 0 2px #ffffff90, inset -3px -4px var(--edge), 3px 6px 0 #07161570;
+  outline: 1px solid #dbddbb;
+}
+.peer-device#unit-b { --case: #e4b495; --edge: #9e745e; background-color: var(--case); background-image: radial-gradient(circle at 12% 87%,#473329 0 2px,transparent 3px),radial-gradient(circle at 22% 87%,#473329 0 2px,transparent 3px); }
+.peer-device::before {
+  content: ""; position: absolute; bottom: 100%; left: 16%; height: 17%; width: 8%; border: 1px solid #0c1714;
+  border-radius: 3px 3px 0 0; background: repeating-linear-gradient(0deg,#64746b 0 2px,#27352e 2px 4px);
+}
+.peer-device::after {
+  content: ""; position: absolute; bottom: 10%; right: 12%; width: 32%; height: 7%;
+  background: repeating-linear-gradient(90deg,#32453e 0 2px,transparent 2px 5px);
+}
+.peer-device span,.peer-device small { display:block; margin:0; background:#d2e498; color:#20332a; }
+.peer-device span { border:2px solid #35483f; border-bottom:0; padding:.16em .05em .04em; border-radius:4px 4px 0 0; font:700 clamp(.95rem,1.6vw,1.55rem)/1.1 var(--font-label); }
+.peer-device small { border:2px solid #35483f; border-top:0; border-radius:0 0 4px 4px; font:550 clamp(.52rem,.75vw,.7rem)/1.15 var(--font-label); padding:.18em .05em .4em; text-transform:none; }
+.peer-device:focus-visible { z-index:4; outline:3px solid #ffce63; }

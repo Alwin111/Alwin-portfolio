@@ -1,64 +1,94 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>D4RK NULL — Alwin Varghese</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css">
-</head>
-<body>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>D4RK NULL — Alwin Varghese</title>
+<link rel="stylesheet" href="../css/press/print-01.DxI1Zz2e.css">
+<link rel="stylesheet" href="../css/press/ProofSheetRow.D8OtImtd.css">
+<link rel="stylesheet" href="../css/press/index.BdGUiLYh.css">
+<link rel="stylesheet" href="../css/press/Base.CBf6zZiv.css">
+<link rel="stylesheet" href="../css/portfolio.css"><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/interactions.css">
+<link rel="stylesheet" href="../css/sound.css">
+<link rel="stylesheet" href="../css/type-motion.css">
+<link rel="stylesheet" href="../css/controller-case.css">
+<style id="portfolio-scenes">
+.v-orbit {--vo-stock:#f2e6d7; --vo-size:88px; position:fixed; right:2px; top:18vh; width:var(--vo-size); aspect-ratio:104/80; pointer-events:none; z-index:8; color:#415046;}
+.vo-sky {display:block;width:100%;height:100%;opacity:.64;filter:drop-shadow(0 0 1px var(--vo-stock));}
+.vo-send {position:absolute;left:50%;top:50%;width:30px;height:30px; margin:-15px 0 0 -15px;display:grid;place-items:center;pointer-events:auto;background:transparent;border:0;color:#304238;padding:2px;cursor:pointer;touch-action:manipulation;}
+.vo-send svg {width:100%;filter:drop-shadow(0 0 1px #fff);}
+.vo-send:focus-visible {outline:2px solid #bd6d40;border-radius:50%;}
+.vo-tip {position:absolute;right:3px;top:100%;width:max-content;max-width:85vw;padding:.5rem .65rem;background:var(--vo-stock);border:1px solid #797869;color:#26392d;font:500 11px/1.5 var(--font-label,monospace);visibility:hidden;}
+.vo-tip p {margin:0;}
+.vo-send:hover+.vo-tip,.vo-send:focus-visible+.vo-tip,.v-orbit[data-open] .vo-tip {visibility:visible;}
+.vo-result {font-weight:700;}
+.vo-beam {opacity:0;stroke:#ad6337;stroke-width:1.8;}
+.v-orbit[data-pulse] .vo-beam {opacity:1;}
+@media(max-width:800px){.v-orbit{--vo-size:48px;right:1px;}.vo-send{width:25px;height:25px;margin:-12.5px 0 0 -12.5px;}}
+@media print{.v-orbit{display:none;}}
+</style>
+</head><body>
+<header class="site-header" data-astro-cid-fzpbxy5g="">
+ <div class="container container--wide inner" data-astro-cid-fzpbxy5g="">
+  <a aria-label="Alwin Varghese, home" class="logo" data-astro-cid-qisgtjgl="" href="../index.html">
+   <span aria-hidden="true" class="word" data-astro-cid-qisgtjgl="" data-copy="Alwin Varghese">
+    Alwin Varghese
+   </span>
+   <span aria-hidden="true" class="tag" data-astro-cid-qisgtjgl="">
+    Hardware
+   </span>
+  </a>
+  <p aria-hidden="true" class="edition label" data-astro-cid-fzpbxy5g="">
+   <span data-astro-cid-fzpbxy5g="">
+    Portfolio
+    <br data-astro-cid-fzpbxy5g=""/>
+    2026
+    <span class="version" data-astro-cid-fzpbxy5g="">
+     V2
+    </span>
+   </span>
+  </p>
+  <nav aria-label="Main" data-astro-cid-fzpbxy5g="">
+   <ul data-astro-cid-fzpbxy5g="">
+    <li data-astro-cid-fzpbxy5g="">
+     <a class="label" data-astro-cid-fzpbxy5g="" href="../projects.html" style="--mark: var(--section-product)">
+      Projects
+     </a>
+    </li>
+    <li data-astro-cid-fzpbxy5g="">
+     <a class="label" data-astro-cid-fzpbxy5g="" href="../achievements.html" style="--mark: var(--section-graphic)">
+      Achievements
+     </a>
+    </li>
+    <li data-astro-cid-fzpbxy5g="">
+     <a class="label" data-astro-cid-fzpbxy5g="" href="../about.html" style="--mark: var(--paper)">
+      About
+     </a>
+    </li>
+    <li data-astro-cid-fzpbxy5g=""><a class="label" data-astro-cid-fzpbxy5g="" href="../index.html#signal-lab">Signal lab</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main class="portfolio-page control-case">
 
-<!-- NAV -->
-<nav id="navbar">
-  <a href="../index.html" class="logo">Alwin Varghese</a>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="../index.html">Home</a></li>
-    <li><a href="../projects.html" class="active">Projects</a></li>
-    <li><a href="../achievements.html">Achievements</a></li>
-    <li><a href="../about.html">About</a></li>
-    <li><a href="../contact.html">Contact</a></li>
-  </ul>
-  <button class="nav-toggle" id="navToggle" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
 
-<!-- PROJECT HERO -->
-<div class="project-hero">
-  <div class="project-hero-inner">
-    <div class="breadcrumb" style="font-size:.7rem;font-family:var(--mono);color:var(--text-muted);letter-spacing:1px;text-transform:uppercase;margin-bottom:.5rem">
-      <a href="../projects.html" style="color:var(--text-muted)">Projects</a> / D4RK NULL
-    </div>
-
-    <div class="project-meta">
-      <span class="badge-sm">🏆 Competition</span>
-      <span class="meta-text">Caterpillar Tech Challenge 2026 | Problem Statement 2</span>
-      <span class="meta-text">·</span>
-      <span class="meta-text">2nd Runner-Up — Problem Statement 2</span>
-    </div>
-
-    <h1 style="font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;color:var(--text-bright);margin-top:.8rem;letter-spacing:-.5px;line-height:1.15">
-      D4RK NULL — ML-Based Adaptive PI Controller
-    </h1>
-
-    <p style="font-size:1rem;color:var(--text);margin-top:.8rem;max-width:600px;line-height:1.7">
-      An LSTM neural network that monitors controller behavior in real time and dynamically adjusts PI gain parameters to maintain optimal performance under changing conditions.
-    </p>
-
-    <div style="display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem">
-      <span class="tag tag-accent">Python</span>
-      <span class="tag tag-accent">TensorFlow / Keras</span>
-      <span class="tag tag-accent">MATLAB Simulink</span>
-      <span class="tag tag-accent">NumPy</span>
-      <span class="tag tag-accent">Pandas</span>
-      <span class="tag tag-accent">Matplotlib</span>
-    </div>
+<header class="control-cover">
+  <div class="control-sheet">
+    <a href="../projects.html">← Project index</a>
+    <h1>D4RK<br>NULL.</h1>
+    <h2>ML-based adaptive PI controller</h2>
+    <p>What happens when a load changes mid-run? Our controller uses recent error measurements to adjust its PI gains. My work focused on keeping those adjustments within bounds.</p>
+    <small>Caterpillar Tech Challenge 2026 · Problem Statement 2 · 2nd Runner-Up</small>
   </div>
-</div>
-
-<div class="project-divider"><hr></div>
+  <section class="control-scope" aria-labelledby="scope-heading">
+    <small>Control bench / illustrative simulation</small>
+    <h2 id="scope-heading">Step the load</h2>
+    <p>A sustained load arrives at 2 seconds. Adjust its size to see the output dip and the controller work back toward the setpoint.</p>
+    <canvas width="720" height="300" aria-label="Simulated output over ten seconds, with the target at 100 percent"></canvas>
+    <label for="load-step">Applied load <output for="load-step" id="load-value">45%</output></label>
+    <input id="load-step" type="range" min="0" max="100" value="45">
+    <p id="trace-description" aria-live="polite"></p>
+    <small>First-order plant with bounded gain scheduling. The project’s trained LSTM and measured results are documented below.</small>
+  </section>
+</header>
+<p class="control-tools">Python · TensorFlow / Keras · MATLAB Simulink · NumPy · Pandas · Matplotlib</p>
 
 <!-- OVERVIEW -->
 <div class="project-section">
@@ -110,10 +140,13 @@
     <span class="pipeline-step">System Response</span>
   </div>
 
-  <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;overflow:hidden;margin:1.5rem 0">
-    <img src="../img/d4rk-null/slide4.png" alt="System Architecture" style="width:100%;display:block">
-    <div style="padding:.5rem .8rem;font-size:.65rem;color:var(--text-muted);font-family:var(--mono)">Complete System Architecture — Simulation to Adaptive Control</div>
-  </div>
+  <figure style="margin:1.5rem 0">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="../assets/d4rk-null-demo.webp">
+      <img src="../assets/d4rk-null-demo.gif" width="840" height="530" alt="A disturbance moves the output below its setpoint. Bounded gain corrections help the PI controller recover." style="width:100%;height:auto;display:block">
+    </picture>
+    <figcaption>Illustrative controller response. The results table below reports the measured performance.</figcaption>
+  </figure>
 
   <p>The ML model does not directly replace the PI controller. Instead, it provides controlled gain adjustments while the safety layer constrains the ML output. This architecture ensures the system degrades gracefully — if the ML model fails or produces unexpected outputs, the base PI controller continues to operate with its original gains.</p>
 
@@ -271,18 +304,6 @@
     <li><strong style="color:var(--text-bright)">No controller retuning required</strong> — adaptive gain tuning improved disturbance rejection automatically</li>
   </ul>
 
-  <h3>Results Visualization</h3>
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1rem 0">
-    <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;overflow:hidden">
-      <img src="../img/d4rk-null/page8_img0.png" alt="Step Response Comparison" style="width:100%;display:block">
-      <div style="padding:.5rem .8rem;font-size:.65rem;color:var(--text-muted);font-family:var(--mono)">Step Response — Fixed vs Adaptive PI</div>
-    </div>
-    <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;overflow:hidden">
-      <img src="../img/d4rk-null/page9_img0.png" alt="Gain Adaptation" style="width:100%;display:block">
-      <div style="padding:.5rem .8rem;font-size:.65rem;color:var(--text-muted);font-family:var(--mono)">Gain Adaptation Over Time</div>
-    </div>
-  </div>
-
   <h3>Robustness Across Operating Conditions</h3>
   <p>The adaptive controller was tested across three different plant conditions (A = 20,000 / 35,000 / 50,000) with consistent results:</p>
   <ul>
@@ -291,16 +312,7 @@
     <li><strong style="color:var(--text-bright)">Strong generalization</strong> — no retuning needed for different operating points</li>
   </ul>
 
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1rem 0">
-    <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;overflow:hidden">
-      <img src="../img/d4rk-null/page12_img0.png" alt="Long-term Stability" style="width:100%;display:block">
-      <div style="padding:.5rem .8rem;font-size:.65rem;color:var(--text-muted);font-family:var(--mono)">Long-Term Stability — Kp & Ki Adaptation</div>
-    </div>
-    <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;overflow:hidden">
-      <img src="../img/d4rk-null/page12_img1.png" alt="Performance Comparison" style="width:100%;display:block">
-      <div style="padding:.5rem .8rem;font-size:.65rem;color:var(--text-muted);font-family:var(--mono)">20,000s Stability Test Results</div>
-    </div>
-  </div>
+
 </div>
 
 <!-- BACK TO PROJECTS -->
@@ -308,20 +320,171 @@
   <a href="../projects.html" class="btn btn-ghost">← Back to Projects</a>
 </div>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-links">
-    <a href="https://github.com/Alwin111" target="_blank" rel="noopener">GitHub</a>
-    <a href="https://linkedin.com/in/alwin-varghese-58a45a330" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="../contact.html">Contact</a>
+</main>
+<footer class="site-footer" data-astro-cid-nns7i3if="" id="contact">
+ <div class="container" data-astro-cid-nns7i3if="">
+  <div class="top" data-astro-cid-nns7i3if="">
+   <div class="reach" data-astro-cid-nns7i3if="">
+    <div class="title-wrap" data-astro-cid-nns7i3if="">
+     <p class="display" data-astro-cid-nns7i3if="">
+      <span class="title-text" data-astro-cid-nns7i3if="" data-shader-word="">
+       Let’s talk
+      </span>
+     </p>
+    </div>
+    <ul class="contact" data-astro-cid-nns7i3if="">
+     <li data-astro-cid-nns7i3if="">
+      <a class="label" data-astro-cid-nns7i3if="" href="mailto:alwinroman123@gmail.com">
+       alwinroman123@gmail.com
+      </a>
+     </li>
+     <li data-astro-cid-nns7i3if="">
+      <a class="label" data-astro-cid-nns7i3if="" href="https://linkedin.com/in/alwin-varghese-58a45a330" rel="noopener" target="_blank">
+       LinkedIn ↗
+      </a>
+     </li>
+    </ul>
+   </div>
+   <section aria-labelledby="built-heading" class="built" data-astro-cid-nns7i3if="">
+    <h2 class="label built-heading" data-astro-cid-nns7i3if="" id="built-heading">
+     Explore
+    </h2>
+    <ul data-astro-cid-nns7i3if="">
+     <li data-astro-cid-nns7i3if="">
+      <a data-astro-cid-nns7i3if="" href="../projects.html" rel="noopener">
+       <span class="label built-name" data-astro-cid-nns7i3if="">
+        Projects
+       </span>
+       <span class="built-what" data-astro-cid-nns7i3if="">
+        Hardware and firmware
+       </span>
+      </a>
+     </li>
+     <li data-astro-cid-nns7i3if="">
+      <a data-astro-cid-nns7i3if="" href="../contact.html" rel="noopener">
+       <span class="label built-name" data-astro-cid-nns7i3if="">
+        Contact
+       </span>
+       <span class="built-what" data-astro-cid-nns7i3if="">
+        Get in touch
+       </span>
+      </a>
+     </li>
+     <li data-astro-cid-nns7i3if="">
+      <a data-astro-cid-nns7i3if="" href="https://github.com/Alwin111" rel="noopener" target="_blank">
+       <span class="label built-name" data-astro-cid-nns7i3if="">
+        GitHub ↗
+       </span>
+       <span class="built-what" data-astro-cid-nns7i3if="">
+        Code and builds
+       </span>
+      </a>
+     </li>
+    </ul>
+   </section>
   </div>
-  <p>© 2026 Alwin Varghese</p>
+  <div class="base label" data-astro-cid-nns7i3if="">
+   <p class="availability" data-astro-cid-nns7i3if="">
+    bi0s Hardware · Embedded systems &amp; wireless security
+   </p>
+   <p class="credit-line" data-astro-cid-nns7i3if="">
+    Alwin Varghese · © 2026
+   </p>
+  </div>
+ </div>
 </footer>
-
+<script src="../js/interactions.js" defer></script>
+<script src="../js/sound.js" defer></script>
+<script src="../js/type-motion.js" defer></script>
+<script src="../js/controller-case.js" defer></script>
+<aside class="v-orbit" aria-label="Vanguard satellite telemetry simulation">
+  <svg class="vo-sky" viewBox="0 0 104 80" fill="none" stroke="currentColor" stroke-width=".9" aria-hidden="true">
+    <ellipse cx="52" cy="40" rx="44" ry="24" stroke-dasharray="2 4"/>
+    <g transform="rotate(-15 52 40)"><circle cx="52" cy="40" r="18" fill="var(--vo-stock)"/><ellipse cx="52" cy="40" rx="8" ry="18"/><ellipse cx="52" cy="40" rx="18" ry="6"/></g>
+    <line class="vo-beam" x1="52" y1="40" x2="90" y2="40"/>
+  </svg>
+  <button type="button" class="vo-send" aria-label="Send a simulated Vanguard uplink packet" aria-describedby="vo-caption">
+    <svg viewBox="0 0 32 24" aria-hidden="true" stroke="currentColor" fill="var(--vo-stock)" stroke-width="1.6"><g transform="rotate(-22 16 12)"><path d="M2 8h8v8H2zm20 0h8v8h-8zM10 12h12"/><path d="M12 6h8v12h-8zm4-4v4M6 8v8m20-8v8"/></g></svg>
+  </button>
+  <div class="vo-tip"><p id="vo-caption">Vanguard’s simulated satellite link.</p><p>LoRa 433 MHz · AX.25 · CCSDS</p><p><span class="vo-state">In orbit</span> · Packets <span class="vo-count">0</span></p><output class="vo-result" aria-live="polite"></output></div>
+</aside>
 <script>
-const nav = document.getElementById('navbar');
-window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 10));
-document.getElementById('navToggle').addEventListener('click', () => document.getElementById('navLinks').classList.toggle('open'));
+(() => {
+// Animate the Vanguard orbit and render simulated uplink telemetry.
+function initOrbit() {
+  const scene = document.querySelector('.v-orbit');
+  if (!scene || scene.dataset.ready) return;
+  scene.dataset.ready = 'true';
+  const craft = scene.querySelector('.vo-send');
+  const beam = scene.querySelector('.vo-beam');
+  const counter = scene.querySelector('.vo-count');
+  const result = scene.querySelector('.vo-result');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let angle = -.6, previous = 0, speed = 0, y = scrollY, count = 0, pulseUntil = 0, handle = 0, inView = true, tracking = false;
+  // Rebuild geometry on resize so the animation reuses cached transforms.
+  let steps, lastStep = -1;
+  function measureOrbit() {
+    const ratio = scene.clientWidth / 104;
+    steps = Array.from({length: 360}, (_, degree) => {
+      const rad = degree * Math.PI / 180;
+      const x = 44 * Math.cos(rad), y = 24 * Math.sin(rad);
+      return ['translate(' + x*ratio + 'px,' + y*ratio + 'px)', String(52+x), String(40+y)];
+    });
+    lastStep = -1;
+    paint();
+  }
+  function paint() {
+    const index = (Math.round(angle * 180 / Math.PI) % 360 + 360) % 360;
+    if (lastStep === index) return;
+    lastStep = index;
+    const point = steps[index];
+    craft.style.transform = point[0];
+    beam.setAttribute('x2', point[1]);
+    beam.setAttribute('y2', point[2]);
+  }
+  function tick(now) {
+    handle = 0;
+    const dt = previous ? Math.min(now-previous, 60) : 0;
+    previous = now;
+    if (!tracking && !reduced.matches) {
+      angle += dt * (.0003 + speed);
+      speed *= .95;
+      paint();
+    }
+    if (now >= pulseUntil) scene.removeAttribute('data-pulse');
+    if (!document.hidden && inView && (!reduced.matches || now < pulseUntil)) handle = requestAnimationFrame(tick);
+  }
+  function resume() {
+    cancelAnimationFrame(handle); previous = 0;
+    if (!document.hidden && inView) handle = requestAnimationFrame(tick);
+  }
+  function edgePosition() {
+    speed = Math.min(.001, Math.abs(scrollY-y)*.00001);
+    y = scrollY;
+    const progress = Math.min(1, y/Math.max(1,document.documentElement.scrollHeight-innerHeight));
+    scene.style.top = 18 + progress*48 + 'vh';
+  }
+  craft.addEventListener('click', () => {
+    scene.setAttribute('data-open',''); scene.setAttribute('data-pulse','');
+    counter.textContent = ++count; result.textContent = 'UPLINK OK'; pulseUntil = performance.now()+700;
+    resume();
+  });
+  craft.addEventListener('pointerenter', () => { tracking=true; });
+  craft.addEventListener('pointerleave', () => { tracking=false; });
+  document.addEventListener('pointerdown', e => { if (!scene.contains(e.target)) scene.removeAttribute('data-open'); });
+  document.addEventListener('keydown', e => { if(e.key==='Escape') {scene.removeAttribute('data-open'); craft.blur();} });
+  window.addEventListener('portfolio:deploy', e => {
+    scene.querySelector('.vo-state').textContent = e.detail?.deployed ? 'Deployed' : 'In orbit';
+    scene.toggleAttribute('data-open', Boolean(e.detail?.deployed));
+  });
+  window.addEventListener('scroll',edgePosition,{passive:true});
+  window.addEventListener('resize', measureOrbit);
+  document.addEventListener('visibilitychange',resume);
+  reduced.addEventListener('change',resume);
+  new IntersectionObserver(entries => { inView=entries[0].isIntersecting; resume(); }).observe(scene);
+  edgePosition(); measureOrbit(); resume();
+}
+initOrbit();
+})();
 </script>
-</body>
-</html>
+</body></html>

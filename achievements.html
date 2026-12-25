@@ -1,156 +1,329 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Achievements — Alwin Varghese</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-<!-- NAV -->
-<nav id="navbar">
-  <a href="index.html" class="logo">Alwin Varghese</a>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><a href="achievements.html" class="active">Achievements</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-  <button class="nav-toggle" id="navToggle" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-
-<!-- HEADER -->
-<div class="page-header">
-  <div class="breadcrumb"><a href="index.html">Home</a> / Achievements</div>
-  <h1>Achievements</h1>
-  <p class="subtitle">Competitions, awards, certifications, and notable accomplishments.</p>
-</div>
-
-<!-- ACHIEVEMENTS -->
-<section class="section" style="padding-top:0">
-  <div class="container">
-
-    <!-- Featured: Caterpillar Tech Challenge -->
-    <div class="achievement-card featured-achievement" style="margin-bottom:1.5rem">
-      <div class="achievement-icon">🏆</div>
-      <div class="achievement-body">
-        <h3>Caterpillar Tech Challenge 2026</h3>
-        <div class="achievement-subtitle">2nd Runner-Up</div>
-        <p>Led the safety layer design and system integration for <strong style="color:var(--text-bright)">D4RK NULL</strong> — an ML-based adaptive PI controller that uses LSTM neural networks to dynamically adjust PI gain parameters in real time. Problem Statement: Design an adaptive control system that maintains optimal performance under changing operating conditions without manual retuning.</p>
-        <div class="achievement-date">2026 · Machine Learning · Control Systems · Problem Statement 2</div>
-        <div style="margin-top:.8rem">
-          <a href="projects/d4rk-null.html" class="btn btn-ghost btn-sm">View Project →</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- ISEA ISAP CTF -->
-    <div class="achievement-card" style="margin-bottom:1rem">
-      <div class="achievement-icon">🥈</div>
-      <div class="achievement-body">
-        <h3>ISEA ISAP CTF 2025</h3>
-        <div class="achievement-subtitle">Top 10 Finish</div>
-        <p>Secured a Top 10 position in the ISEA ISAP Capture The Flag competition, a national-level cybersecurity challenge focused on information security assessment and protection.</p>
-        <div class="achievement-date">2025 · Cybersecurity · CTF Competition</div>
-      </div>
-    </div>
-
-    <!-- bi0s Hardware -->
-    <div class="achievement-card" style="margin-bottom:1rem">
-      <div class="achievement-icon">🔬</div>
-      <div class="achievement-body">
-        <h3>bi0s Hardware — Wireless Security Lead</h3>
-        <div class="achievement-subtitle">Leadership Role</div>
-        <p>Selected as Wireless Security Lead at bi0s Hardware — India's top hardware security student group. Leading research into BLE, Wi-Fi, and proprietary RF protocol vulnerabilities, and designing CTF challenges for the team.</p>
-        <div class="achievement-date">2024 – Present · Leadership · Research</div>
-      </div>
-    </div>
-
-    <!-- TWIST Hack 2025 -->
-    <div class="achievement-card" style="margin-bottom:1rem">
-      <div class="achievement-icon">🥇</div>
-      <div class="achievement-body">
-        <h3>TWIST Hack 2025</h3>
-        <div class="achievement-subtitle">Winners — FOSS Club CEKNPY</div>
-        <p>Won the 18-hour open-source hackathon with <strong style="color:var(--text-bright)">DataVerse</strong> — a modular platform helping NGOs convert unstructured data into actionable insights using Metabase, Danswer with Llama 3, and Supabase.</p>
-        <div class="achievement-date">2025 · Open Source · Hackathon · Team Project</div>
-      </div>
-    </div>
-
-    <!-- IGNITE 2025 -->
-    <div class="achievement-card" style="margin-bottom:1rem">
-      <div class="achievement-icon">🥇</div>
-      <div class="achievement-body">
-        <h3>IGNITE 2025 Ideathon</h3>
-        <div class="achievement-subtitle">First Prize — Amrita School of Engineering</div>
-        <p>Won first place with <strong style="color:var(--text-bright)">Trail Track</strong> — a child safety device with live tracking, custom safety zones, mesh networking, and piezoelectric charging. Competed against 32 teams from 140+ students.</p>
-        <div class="achievement-date">2025 · Ideathon · Hardware · IoT</div>
-      </div>
-    </div>
-
-    <!-- bi0s Speaker -->
-    <div class="achievement-card" style="margin-bottom:1rem">
-      <div class="achievement-icon">🎤</div>
-      <div class="achievement-body">
-        <h3>bi0s Meetups — Speaker</h3>
-        <div class="achievement-subtitle">Side-Channel Analysis</div>
-        <p>Co-speaker at bi0s Meetups on Introduction to Side-Channel Analysis — exploring how the physical footprint of computation can expose what code never reveals.</p>
-        <div class="achievement-date">2026 · Speaking · Security Research</div>
-      </div>
-    </div>
-
-    <!-- Certifications -->
-    <div class="achievement-card" style="margin-bottom:1rem">
-      <div class="achievement-icon">📜</div>
-      <div class="achievement-body">
-        <h3>Certifications</h3>
-        <div class="achievement-subtitle">3+ Professional Certifications</div>
-        <p>Completed professional certifications in embedded systems, cybersecurity, and related technical domains.</p>
-        <div class="achievement-date">2023 – Present · Professional Development</div>
-      </div>
-    </div>
-
-    <!-- Vanguard Deployment -->
-    <div class="achievement-card" style="margin-bottom:1rem">
-      <div class="achievement-icon">🛡️</div>
-      <div class="achievement-body">
-        <h3>Vanguard — Hardware Security Platform</h3>
-        <div class="achievement-subtitle">Flagship Project Deployment</div>
-        <p>Designed and built Vanguard, a portable hardware security lab deployed at bi0s Hardware events. The platform combines CTF challenges, LoRa mesh networking, and interactive gameplay in a single handheld device.</p>
-        <div class="achievement-date">2025 · Hardware Design · Firmware · Open Source</div>
-        <div style="margin-top:.8rem">
-          <a href="projects/vanguard.html" class="btn btn-ghost btn-sm">View Project →</a>
-        </div>
-      </div>
-    </div>
-
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Achievements — Alwin Varghese</title>
+<link rel="stylesheet" href="css/press/print-01.DxI1Zz2e.css">
+<link rel="stylesheet" href="css/press/ProofSheetRow.D8OtImtd.css">
+<link rel="stylesheet" href="css/press/index.BdGUiLYh.css">
+<link rel="stylesheet" href="css/press/Base.CBf6zZiv.css">
+<link rel="stylesheet" href="css/portfolio.css"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/interactions.css">
+<link rel="stylesheet" href="css/sound.css">
+<link rel="stylesheet" href="css/achievements-index.css">
+<link rel="stylesheet" href="css/type-motion.css">
+<style id="portfolio-scenes">
+.v-orbit {--vo-stock:#f2e6d7; --vo-size:88px; position:fixed; right:2px; top:18vh; width:var(--vo-size); aspect-ratio:104/80; pointer-events:none; z-index:8; color:#415046;}
+.vo-sky {display:block;width:100%;height:100%;opacity:.64;filter:drop-shadow(0 0 1px var(--vo-stock));}
+.vo-send {position:absolute;left:50%;top:50%;width:30px;height:30px; margin:-15px 0 0 -15px;display:grid;place-items:center;pointer-events:auto;background:transparent;border:0;color:#304238;padding:2px;cursor:pointer;touch-action:manipulation;}
+.vo-send svg {width:100%;filter:drop-shadow(0 0 1px #fff);}
+.vo-send:focus-visible {outline:2px solid #bd6d40;border-radius:50%;}
+.vo-tip {position:absolute;right:3px;top:100%;width:max-content;max-width:85vw;padding:.5rem .65rem;background:var(--vo-stock);border:1px solid #797869;color:#26392d;font:500 11px/1.5 var(--font-label,monospace);visibility:hidden;}
+.vo-tip p {margin:0;}
+.vo-send:hover+.vo-tip,.vo-send:focus-visible+.vo-tip,.v-orbit[data-open] .vo-tip {visibility:visible;}
+.vo-result {font-weight:700;}
+.vo-beam {opacity:0;stroke:#ad6337;stroke-width:1.8;}
+.v-orbit[data-pulse] .vo-beam {opacity:1;}
+@media(max-width:800px){.v-orbit{--vo-size:48px;right:1px;}.vo-send{width:25px;height:25px;margin:-12.5px 0 0 -12.5px;}}
+@media print{.v-orbit{display:none;}}
+</style>
+</head><body>
+<header class="site-header" data-astro-cid-fzpbxy5g="">
+ <div class="container container--wide inner" data-astro-cid-fzpbxy5g="">
+  <a aria-label="Alwin Varghese, home" class="logo" data-astro-cid-qisgtjgl="" href="index.html">
+   <span aria-hidden="true" class="word" data-astro-cid-qisgtjgl="" data-copy="Alwin Varghese">
+    Alwin Varghese
+   </span>
+   <span aria-hidden="true" class="tag" data-astro-cid-qisgtjgl="">
+    Hardware
+   </span>
+  </a>
+  <p aria-hidden="true" class="edition label" data-astro-cid-fzpbxy5g="">
+   <span data-astro-cid-fzpbxy5g="">
+    Portfolio
+    <br data-astro-cid-fzpbxy5g=""/>
+    2026
+    <span class="version" data-astro-cid-fzpbxy5g="">
+     V2
+    </span>
+   </span>
+  </p>
+  <nav aria-label="Main" data-astro-cid-fzpbxy5g="">
+   <ul data-astro-cid-fzpbxy5g="">
+    <li data-astro-cid-fzpbxy5g="">
+     <a class="label" data-astro-cid-fzpbxy5g="" href="projects.html" style="--mark: var(--section-product)">
+      Projects
+     </a>
+    </li>
+    <li data-astro-cid-fzpbxy5g="">
+     <a class="label" data-astro-cid-fzpbxy5g="" href="achievements.html" style="--mark: var(--section-graphic)">
+      Achievements
+     </a>
+    </li>
+    <li data-astro-cid-fzpbxy5g="">
+     <a class="label" data-astro-cid-fzpbxy5g="" href="about.html" style="--mark: var(--paper)">
+      About
+     </a>
+    </li>
+    <li data-astro-cid-fzpbxy5g=""><a class="label" data-astro-cid-fzpbxy5g="" href="index.html#signal-lab">Signal lab</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+<main class="achievement-index">
+<section class="program-cover">
+  <div class="program-copy">
+    <a href="index.html">← Portfolio</a>
+    <h1>Achievements</h1>
+    <p>I take the boards and experiments from our lab to workshops and conference stages. Here are the talks, competition results and research roles along the way.</p>
+    <a class="program-jump" href="#event-log">Browse the program ↓</a>
   </div>
+  <a class="program-pass" href="#black-hat-asia">
+    <span class="pass-head">Arsenal · Selected speaker</span>
+    <strong>Black Hat<br>Asia 2027</strong>
+    <img src="assets/compatriot.webp" alt="CompatrIoT training board" width="1599" height="899">
+    <span class="pass-foot">CompatrIoT <span>View record ↘</span></span>
+  </a>
 </section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="footer-links">
-    <a href="https://github.com/Alwin111" target="_blank" rel="noopener">GitHub</a>
-    <a href="https://linkedin.com/in/alwin-varghese-58a45a330" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="contact.html">Contact</a>
-  </div>
-  <p>© 2026 Alwin Varghese</p>
-</footer>
-
+<section class="award-log" id="event-log">
+<h2>Event program</h2>
+<div class="program-filters" role="group" aria-label="Filter achievement records" hidden>
+<button type="button" data-category="all" aria-pressed="true">All records</button>
+<button type="button" data-category="talks" aria-pressed="false">Speaking</button>
+<button type="button" data-category="awards" aria-pressed="false">Competition</button>
+<button type="button" data-category="experience" aria-pressed="false">Professional</button>
+<output aria-live="polite"></output>
+</div>
+<details class="record" data-group="talks" id="black-hat-asia" open>
+  <summary><span class="record-date">Mar 2027</span><span class="record-name">Black Hat Asia Arsenal</span><span class="record-result">Selected speaker</span></summary>
+  <div class="record-body"><p>Selected to present CompatrIoT, a hands-on training board for automotive, embedded and wireless security.</p><small>2–3 March 2027 · Upcoming presentation</small><a href="projects/compatriot.html">Explore CompatrIoT →</a></div>
+</details>
+<details class="record" data-group="talks" id="black-hat-india">
+  <summary><span class="record-date">Oct 2026</span><span class="record-name">Black Hat India Arsenal Lab</span><span class="record-result">Speaker</span></summary>
+  <div class="record-body"><p>Presented “Sysrupt: Portable OT Cyber Range” with Gautham Sai at the Sheraton Grand Bangalore.</p><small>30 October 2026 · Arsenal Lab</small></div>
+</details>
+<details class="record" data-group="talks" id="indiafoss">
+  <summary><span class="record-date">2026</span><span class="record-name">IndiaFOSS Security Devroom</span><span class="record-result">Speaker</span></summary>
+  <div class="record-body"><p>Co-presented “Extracting AES Keys from Embedded Devices Using Open Source Hardware” with Gautham Sai.</p><small>IndiaFOSS 2026 · Security Devroom</small></div>
+</details>
+<details class="record" data-group="awards" id="caterpillar">
+  <summary><span class="record-date">2026</span><span class="record-name">Caterpillar Tech Challenge 2026</span><span class="record-result">2nd Runner-Up</span></summary>
+  <div class="record-body"><p>Led the safety layer design and system integration for <strong>D4RK NULL</strong> — an ML-based adaptive PI controller that uses LSTM neural networks to dynamically adjust PI gain parameters in real time. Problem Statement: Design an adaptive control system that maintains optimal performance under changing operating conditions without manual retuning.</p><small>2026 · Machine Learning · Control Systems · Problem Statement 2</small><a href="projects/d4rk-null.html">Explore D4RK NULL →</a></div>
+</details>
+<details class="record" data-group="awards" id="isea" >
+  <summary><span class="record-date">2025</span><span class="record-name">ISEA ISAP CTF 2025</span><span class="record-result">Top 10 Finish</span></summary>
+  <div class="record-body"><p>Top 10 finish in the ISEA ISAP 2025 Capture The Flag competition.</p><small>2025 · Cybersecurity · CTF Competition</small></div>
+</details>
+<details class="record" data-group="experience" id="bios" >
+  <summary><span class="record-date">2024–present</span><span class="record-name">Hardware Security Researcher / Co-Lead — Team bi0s Hardware</span><span class="record-result">Leadership Role</span></summary>
+  <div class="record-body"><p>Student-led hardware security research team at Amrita Vishwa Vidyapeetham. Team role: Co-Lead; LinkedIn role title: Hardware Security Researcher.</p><small>2024 – Present · Leadership · Research</small></div>
+</details>
+<details class="record" data-group="talks" id="meetups" >
+  <summary><span class="record-date">2026</span><span class="record-name">bi0s Meetups — Speaker</span><span class="record-result">Side-Channel Analysis</span></summary>
+  <div class="record-body"><p>Co-speaker at bi0s Meetups on Introduction to Side-Channel Analysis — exploring how the physical footprint of computation can expose what code never reveals.</p><small>2026 · Speaking · Security Research</small></div>
+</details>
+<details class="record" data-group="experience" id="certificates" >
+  <summary><span class="record-date">Certificates</span><span class="record-name">Certifications</span><span class="record-result">Professional Certifications</span></summary>
+  <div class="record-body"><p>Qualcomm Semiconductor Workshop · VLSI Digital Design – Chip Design &amp; Verilog (Infosys Springboard) · ISEA-ISAP 2026 · Infosys Soft Skills Training Program.</p><small>Professional Development</small></div>
+</details><div class="achievement-card" hidden="">
+<div class="achievement-icon">🥇</div>
+<div class="achievement-body">
+<h3>Hackathon Winner</h3>
+<div class="achievement-subtitle"><span><!-- TODO: name and year --></span></div>
+</div>
+</div>
+</section></main>
 <script>
-const nav = document.getElementById('navbar');
-window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 10));
-document.getElementById('navToggle').addEventListener('click', () => document.getElementById('navLinks').classList.toggle('open'));
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-}, { threshold: 0.1 });
-document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+(() => {
+  const filters = document.querySelector('.program-filters');
+  const records = [...document.querySelectorAll('.record')];
+  function filter(category) {
+    for (const record of records) record.hidden = category !== 'all' && record.dataset.group !== category;
+    for (const button of filters.querySelectorAll('button')) {
+      button.setAttribute('aria-pressed', String(button.dataset.category === category));
+    }
+    filters.querySelector('output').value = records.filter(record => !record.hidden).length + ' records';
+  }
+  filters.hidden = false;
+  filters.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (button) filter(button.dataset.category);
+  });
+  filter('all');
+  function revealRecord() {
+    const record = document.getElementById(location.hash.slice(1));
+    if (!record?.matches('.record')) return;
+    if (record.hidden) filter('all');
+    record.open = true;
+    record.scrollIntoView();
+  }
+  document.querySelector('.program-pass').addEventListener('click', () => {
+    filter('all');
+    document.getElementById('black-hat-asia').open = true;
+  });
+  window.addEventListener('hashchange', revealRecord);
+  revealRecord();
+})();
 </script>
-</body>
-</html>
+<footer class="site-footer" data-astro-cid-nns7i3if="" id="contact">
+ <div class="container" data-astro-cid-nns7i3if="">
+  <div class="top" data-astro-cid-nns7i3if="">
+   <div class="reach" data-astro-cid-nns7i3if="">
+    <div class="title-wrap" data-astro-cid-nns7i3if="">
+     <p class="display" data-astro-cid-nns7i3if="">
+      <span class="title-text" data-astro-cid-nns7i3if="" data-shader-word="">
+       Let’s talk
+      </span>
+     </p>
+    </div>
+    <ul class="contact" data-astro-cid-nns7i3if="">
+     <li data-astro-cid-nns7i3if="">
+      <a class="label" data-astro-cid-nns7i3if="" href="mailto:alwinroman123@gmail.com">
+       alwinroman123@gmail.com
+      </a>
+     </li>
+     <li data-astro-cid-nns7i3if="">
+      <a class="label" data-astro-cid-nns7i3if="" href="https://linkedin.com/in/alwin-varghese-58a45a330" rel="noopener" target="_blank">
+       LinkedIn ↗
+      </a>
+     </li>
+    </ul>
+   </div>
+   <section aria-labelledby="built-heading" class="built" data-astro-cid-nns7i3if="">
+    <h2 class="label built-heading" data-astro-cid-nns7i3if="" id="built-heading">
+     Explore
+    </h2>
+    <ul data-astro-cid-nns7i3if="">
+     <li data-astro-cid-nns7i3if="">
+      <a data-astro-cid-nns7i3if="" href="projects.html" rel="noopener">
+       <span class="label built-name" data-astro-cid-nns7i3if="">
+        Projects
+       </span>
+       <span class="built-what" data-astro-cid-nns7i3if="">
+        Hardware and firmware
+       </span>
+      </a>
+     </li>
+     <li data-astro-cid-nns7i3if="">
+      <a data-astro-cid-nns7i3if="" href="contact.html" rel="noopener">
+       <span class="label built-name" data-astro-cid-nns7i3if="">
+        Contact
+       </span>
+       <span class="built-what" data-astro-cid-nns7i3if="">
+        Get in touch
+       </span>
+      </a>
+     </li>
+     <li data-astro-cid-nns7i3if="">
+      <a data-astro-cid-nns7i3if="" href="https://github.com/Alwin111" rel="noopener" target="_blank">
+       <span class="label built-name" data-astro-cid-nns7i3if="">
+        GitHub ↗
+       </span>
+       <span class="built-what" data-astro-cid-nns7i3if="">
+        Code and builds
+       </span>
+      </a>
+     </li>
+    </ul>
+   </section>
+  </div>
+  <div class="base label" data-astro-cid-nns7i3if="">
+   <p class="availability" data-astro-cid-nns7i3if="">
+    bi0s Hardware · Embedded systems &amp; wireless security
+   </p>
+   <p class="credit-line" data-astro-cid-nns7i3if="">
+    Alwin Varghese · © 2026
+   </p>
+  </div>
+ </div>
+</footer>
+<script src="js/interactions.js" defer></script>
+<script src="js/sound.js" defer></script>
+<script src="js/type-motion.js" defer></script>
+<aside class="v-orbit" aria-label="Vanguard satellite telemetry simulation">
+  <svg class="vo-sky" viewBox="0 0 104 80" fill="none" stroke="currentColor" stroke-width=".9" aria-hidden="true">
+    <ellipse cx="52" cy="40" rx="44" ry="24" stroke-dasharray="2 4"/>
+    <g transform="rotate(-15 52 40)"><circle cx="52" cy="40" r="18" fill="var(--vo-stock)"/><ellipse cx="52" cy="40" rx="8" ry="18"/><ellipse cx="52" cy="40" rx="18" ry="6"/></g>
+    <line class="vo-beam" x1="52" y1="40" x2="90" y2="40"/>
+  </svg>
+  <button type="button" class="vo-send" aria-label="Send a simulated Vanguard uplink packet" aria-describedby="vo-caption">
+    <svg viewBox="0 0 32 24" aria-hidden="true" stroke="currentColor" fill="var(--vo-stock)" stroke-width="1.6"><g transform="rotate(-22 16 12)"><path d="M2 8h8v8H2zm20 0h8v8h-8zM10 12h12"/><path d="M12 6h8v12h-8zm4-4v4M6 8v8m20-8v8"/></g></svg>
+  </button>
+  <div class="vo-tip"><p id="vo-caption">Vanguard’s simulated satellite link.</p><p>LoRa 433 MHz · AX.25 · CCSDS</p><p><span class="vo-state">In orbit</span> · Packets <span class="vo-count">0</span></p><output class="vo-result" aria-live="polite"></output></div>
+</aside>
+<script>
+(() => {
+// Animate the Vanguard orbit and render simulated uplink telemetry.
+function initOrbit() {
+  const scene = document.querySelector('.v-orbit');
+  if (!scene || scene.dataset.ready) return;
+  scene.dataset.ready = 'true';
+  const craft = scene.querySelector('.vo-send');
+  const beam = scene.querySelector('.vo-beam');
+  const counter = scene.querySelector('.vo-count');
+  const result = scene.querySelector('.vo-result');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let angle = -.6, previous = 0, speed = 0, y = scrollY, count = 0, pulseUntil = 0, handle = 0, inView = true, tracking = false;
+  // Rebuild geometry on resize so the animation reuses cached transforms.
+  let steps, lastStep = -1;
+  function measureOrbit() {
+    const ratio = scene.clientWidth / 104;
+    steps = Array.from({length: 360}, (_, degree) => {
+      const rad = degree * Math.PI / 180;
+      const x = 44 * Math.cos(rad), y = 24 * Math.sin(rad);
+      return ['translate(' + x*ratio + 'px,' + y*ratio + 'px)', String(52+x), String(40+y)];
+    });
+    lastStep = -1;
+    paint();
+  }
+  function paint() {
+    const index = (Math.round(angle * 180 / Math.PI) % 360 + 360) % 360;
+    if (lastStep === index) return;
+    lastStep = index;
+    const point = steps[index];
+    craft.style.transform = point[0];
+    beam.setAttribute('x2', point[1]);
+    beam.setAttribute('y2', point[2]);
+  }
+  function tick(now) {
+    handle = 0;
+    const dt = previous ? Math.min(now-previous, 60) : 0;
+    previous = now;
+    if (!tracking && !reduced.matches) {
+      angle += dt * (.0003 + speed);
+      speed *= .95;
+      paint();
+    }
+    if (now >= pulseUntil) scene.removeAttribute('data-pulse');
+    if (!document.hidden && inView && (!reduced.matches || now < pulseUntil)) handle = requestAnimationFrame(tick);
+  }
+  function resume() {
+    cancelAnimationFrame(handle); previous = 0;
+    if (!document.hidden && inView) handle = requestAnimationFrame(tick);
+  }
+  function edgePosition() {
+    speed = Math.min(.001, Math.abs(scrollY-y)*.00001);
+    y = scrollY;
+    const progress = Math.min(1, y/Math.max(1,document.documentElement.scrollHeight-innerHeight));
+    scene.style.top = 18 + progress*48 + 'vh';
+  }
+  craft.addEventListener('click', () => {
+    scene.setAttribute('data-open',''); scene.setAttribute('data-pulse','');
+    counter.textContent = ++count; result.textContent = 'UPLINK OK'; pulseUntil = performance.now()+700;
+    resume();
+  });
+  craft.addEventListener('pointerenter', () => { tracking=true; });
+  craft.addEventListener('pointerleave', () => { tracking=false; });
+  document.addEventListener('pointerdown', e => { if (!scene.contains(e.target)) scene.removeAttribute('data-open'); });
+  document.addEventListener('keydown', e => { if(e.key==='Escape') {scene.removeAttribute('data-open'); craft.blur();} });
+  window.addEventListener('portfolio:deploy', e => {
+    scene.querySelector('.vo-state').textContent = e.detail?.deployed ? 'Deployed' : 'In orbit';
+    scene.toggleAttribute('data-open', Boolean(e.detail?.deployed));
+  });
+  window.addEventListener('scroll',edgePosition,{passive:true});
+  window.addEventListener('resize', measureOrbit);
+  document.addEventListener('visibilitychange',resume);
+  reduced.addEventListener('change',resume);
+  new IntersectionObserver(entries => { inView=entries[0].isIntersecting; resume(); }).observe(scene);
+  edgePosition(); measureOrbit(); resume();
+}
+initOrbit();
+})();
+</script>
+</body></html>

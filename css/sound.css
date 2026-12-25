@@ -1,0 +1,19 @@
+.sound-switch {
+  position: fixed;
+  z-index: 30;
+  left: max(.8rem, env(safe-area-inset-left));
+  bottom: max(.8rem, env(safe-area-inset-bottom));
+  padding: .65rem .85rem;
+  background: #f5efd9;
+  color: #151512;
+  border: 1px solid currentColor;
+  box-shadow: 2px 2px 0 #151512;
+  border-radius: 0;
+  font: 600 .68rem/1.2 var(--font-mono, monospace);
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.sound-switch[aria-pressed="true"] { background: #20201e; color: #fff9e6; }
+.sound-switch:focus-visible { outline: 3px solid #2163dc; outline-offset: 3px; }
+@media print { .sound-switch { display: none; } }

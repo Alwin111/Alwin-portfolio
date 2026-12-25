@@ -1,0 +1,11 @@
+.resonant-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+.resonant-letter {
+  display: inline-block;
+  transform-origin: center 85%;
+}
+@media print, (prefers-reduced-motion: reduce) {
+  .resonant-letter { transform: none !important; }
+}
