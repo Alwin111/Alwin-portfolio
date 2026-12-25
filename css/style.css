@@ -19,7 +19,7 @@
 }
 
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body{background:radial-gradient(circle at 82% 18%,rgba(224,175,160,.055),transparent 18rem),linear-gradient(90deg,rgba(224,175,160,.025) 1px,transparent 1px),linear-gradient(rgba(224,175,160,.018) 1px,transparent 1px),var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 ::selection{background:var(--accent);color:#080808}
 img{max-width:100%;height:auto}
 a{color:var(--accent);text-decoration:none;transition:color .2s}
@@ -133,30 +133,31 @@ nav.scrolled{border-bottom-color:var(--border);background:rgba(8,8,8,.95)}
 
 /* ── HERO (Home page) ────────────────────────── */
 .hero{
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);gap:clamp(2rem,6vw,5rem);max-width:1180px;
   min-height:calc(100vh - var(--nav-h));
-  display:flex;align-items:center;
   padding:0 2rem;max-width:var(--max);margin:0 auto;
 }
-.hero-content{width:100%;padding-top:2rem}
+.hero-content{max-width:680px}
 .hero h1{
-  font-size:clamp(2.8rem,7vw,4.5rem);font-weight:700;
-  color:var(--text-bright);line-height:1.05;margin-bottom:1.2rem;
+  font-size:clamp(2.7rem,6.4vw,5.2rem);line-height:.98;
+  color:var(--text-bright);margin-bottom:1.2rem;
   letter-spacing:-1px;
 }
 .hero h1 .accent{color:var(--accent)}
 .hero .tagline{
-  font-size:1.05rem;color:var(--text);max-width:520px;
+  max-width:none;color:var(--accent);font-family:var(--mono);font-size:.78rem;
   line-height:1.7;margin-bottom:2rem;
 }
 .hero-buttons{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:3rem}
 .hero-stats{
-  display:flex;gap:3rem;flex-wrap:wrap;
-  padding-top:2rem;border-top:1px solid var(--border);
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;
+  padding:0;border:1px solid var(--border);
 }
-.stat-item{text-align:left}
+.stat-item{padding:1.1rem;border-right:1px solid var(--border)}
+.stat-item:last-child{border-right:0}
 .stat-val{
-  font-size:1.5rem;font-weight:700;color:var(--text-bright);
-  display:block;line-height:1.2;
+  font-family:var(--mono);font-size:1.25rem;
+  color:var(--text-bright);display:block;line-height:1.2;
 }
 .stat-label{
   font-size:.62rem;color:var(--text-muted);text-transform:uppercase;
@@ -164,9 +165,9 @@ nav.scrolled{border-bottom-color:var(--border);background:rgba(8,8,8,.95)}
 }
 
 /* ── PROJECT CARDS (listing) ─────────────────── */
-.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.project-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:1.1rem}
 .project-card{position:relative;overflow:hidden}
-.project-card .card-img{height:200px;transition:transform .4s}
+.project-card .card-img{height:220px;transition:transform .4s}
 .project-card:hover .card-img{transform:scale(1.03)}
 .project-card .card-body h3{
   font-size:1rem;color:var(--text-bright);font-weight:600;margin-bottom:.35rem;
@@ -186,7 +187,7 @@ nav.scrolled{border-bottom-color:var(--border);background:rgba(8,8,8,.95)}
 
 /* Featured project card (full width) */
 .featured-card{
-  grid-column:1/-1;
+  grid-column:span 12;
   display:grid;grid-template-columns:1fr 1fr;
   background:var(--surface);border:1px solid var(--border);border-radius:10px;
   overflow:hidden;transition:border-color .3s;
@@ -466,7 +467,7 @@ footer .footer-links a:hover{color:var(--accent)}
 
 /* ── CONTENT REFRESH MOTION ──────────────────── */
 .progress{position:fixed;inset:0 0 auto 0;height:2px;background:var(--neon);z-index:200;transform:scaleX(0);transform-origin:0 50%}
-.reveal{opacity:0;transform:translateY(var(--rise));transition:opacity var(--t-base) var(--ease),transform var(--t-base) var(--ease);transition-delay:calc(var(--i,0)*var(--stagger))}
+.reveal{opacity:0;transform:translateY(var(--rise));transition:opacity var(--t-base) var,--ease,transform var,--t-base var(--ease);transition-delay:calc(var(--i,0)*var(--stagger))}
 .reveal.in{opacity:1;transform:none}
 .hero-intro{font-size:.98rem;color:var(--text);max-width:620px;margin:-1.2rem 0 2rem;line-height:1.75}
 .talk-timeline{position:relative;padding-left:1.5rem}
@@ -529,3 +530,5 @@ nav.nav-hidden{transform:translateY(-100%)}
   .hero-buttons .btn{width:100%;justify-content:center}
   .team-grid{grid-template-columns:1fr}
 }
+
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero-visual{display:none}.hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
