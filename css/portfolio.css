@@ -63,7 +63,7 @@
 .hero .tape.primary { background-color: #3449ce; color: white; }
 .hero .note-row .tear-text { inset: auto; white-space: nowrap; }
 .hero .note-row .tear-text span { display: inline; }
-.hardware-print, .bench-print { cursor: grab; user-select: none; }
+.hardware-print, .bench-print { cursor: grab; user-select: none; touch-action: pan-y pinch-zoom; }
 .hardware-print:active, .bench-print:active { cursor: grabbing; }
 
 /* Preserve diagram labels and all four board corners at every card width. */

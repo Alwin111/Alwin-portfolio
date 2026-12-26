@@ -35,7 +35,7 @@ function arrangePrint(print) {
   let suppressClick = false;
   print.addEventListener("dragstart", event => event.preventDefault());
   print.addEventListener("pointerdown", event => {
-    if (event.button !== 0 || event.pointerType === "touch") return;
+    if (event.button !== 0 || !event.isPrimary) return;
     suppressClick = false;
     gesture = { id: event.pointerId, x: event.clientX, y: event.clientY,
       originX: x, originY: y, box: print.getBoundingClientRect(),
