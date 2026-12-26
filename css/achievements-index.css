@@ -37,3 +37,29 @@
   .record summary::after {grid-column:2;grid-row:2;}
   .record-body {margin:0 .65rem;}
 }
+.event-album {
+  margin: 0 clamp(.65rem, 3vw, 3rem) 2rem;
+  padding: 1rem;
+  background: #2b2831;
+  color: #fcf6e5;
+}
+.event-album header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .75rem;
+  margin-bottom: .8rem;
+}
+.event-album h3 { margin: 0; font-size: 1.35rem; }
+.event-album header span, .album-credit { font: 600 .8rem/1.4 var(--font-display); }
+.event-prints {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+  gap: .65rem;
+}
+.event-prints a { display: block; padding: .24rem; background: #f1e8cf; }
+.event-prints img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; }
+.album-credit { display: inline-block; padding: .9rem 0 .25rem; color: inherit; }
+@media (max-width: 600px) {
+  .event-prints { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
