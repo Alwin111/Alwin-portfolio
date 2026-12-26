@@ -15,3 +15,6 @@
 .vg-readout strong {font:700 1.5rem var(--font-print-geometric)}
 .vg-readout p {margin:.2rem 0;line-height:1.4}
 @media(max-width:760px){.vg-cover{grid-template-columns:minmax(0,1fr)}.vg-diagram{width:min(65%,270px)}}
+
+.vg-route {padding:.8rem 1rem;background:#243c34;display:flex;gap:.4rem;flex-wrap:wrap}.vg-route b{width:100%;font:600 .83rem var(--font-label)}.vg-route button{padding:.65rem .45rem;font:600 .77rem var(--font-label);border:1px solid #87998d;background:transparent;color:inherit;cursor:pointer}.vg-route button[aria-pressed=true]{background:#f1cb4c;color:#192923}
+.vg-diagram button:after{content:attr(data-part);position:absolute;bottom:95%;left:50%;padding:.15rem .35rem;background:#192b24;color:#fff;text-transform:uppercase;font:600 .66rem var(--font-label);border-left:2px solid #f1cb4c}.vg-diagram button[data-part=controls]:after{left:auto;right:50%;border-left:0;border-right:2px solid #f1cb4c}

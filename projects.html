@@ -49,6 +49,7 @@
 @media(prefers-reduced-motion:reduce){.boot-bench[data-state=packet] .boot-face::before{animation:none}}
 .boot-bench[data-paused] .boot-face::before {animation-play-state:paused}
 </style>
+<link rel="stylesheet" href="css/mission-atlas.css">
 </head><body>
 <header class="site-header" data-astro-cid-fzpbxy5g="">
  <div class="container container--wide inner" data-astro-cid-fzpbxy5g="">
@@ -99,8 +100,8 @@
   <div class="catalog-cover-inner">
     <div class="cover-sheet">
       <a class="cover-back" href="index.html">← Home</a>
-      <h1>Project<br>index<span>.</span></h1>
-      <p>My electronics work starts with a question I can test on the bench. Vanguard brings radio firmware together with my interest in satellites.</p>
+      <h1>Payload<br>manifest<span>.</span></h1>
+      <p>Six electronics projects, from a handheld radio to a feedback controller. Choose the bench question you want to investigate.</p>
       <a class="catalog-jump" href="#catalog">Browse projects ↓</a>
     </div>
     <figure class="board-study">
@@ -113,12 +114,12 @@
 </header>
 <section id="catalog" class="catalog-content" aria-labelledby="catalog-title">
   <div class="container">
-    <h2 id="catalog-title">On the workbench</h2>
-    <div class="domain-controls" role="group" aria-label="Filter projects by domain" hidden>
+    <h2 id="catalog-title">What do you want to test?</h2>
+    <div class="domain-controls" role="group" aria-label="Filter projects by bench question" hidden>
       <button type="button" data-domain="all" aria-pressed="true">All projects</button>
-      <button type="button" data-domain="embedded" aria-pressed="false">Embedded</button>
-      <button type="button" data-domain="wireless" aria-pressed="false">Wireless</button>
-      <button type="button" data-domain="ml" aria-pressed="false">Machine learning</button>
+      <button type="button" data-domain="embedded" aria-pressed="false">How does a board talk?</button>
+      <button type="button" data-domain="wireless" aria-pressed="false">What can a radio sense?</button>
+      <button type="button" data-domain="ml" aria-pressed="false">How does a loop settle?</button>
       <output aria-live="polite">6 projects</output>
     </div>
     <div class="project-grid">

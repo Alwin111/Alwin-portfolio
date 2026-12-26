@@ -23,7 +23,14 @@
     return { x: positions[i].x * field.clientWidth, y: positions[i].y * field.clientHeight };
   }
   function status(label, description) {
-    if (phase.textContent !== label) phase.textContent = label;
+    if (phase.textContent !== label) {
+      phase.textContent = label;
+      const log = document.querySelector('#exchange-log');
+      const entry = document.createElement('li');
+      entry.textContent = label === 'Peer discovered' ? 'Alwin ↔ Spartan · peers discovered' : label;
+      log.append(entry);
+      if (log.children.length > 4) log.firstElementChild.remove();
+    }
     if (hint.textContent !== description) hint.textContent = description;
   }
   function update() {
@@ -136,6 +143,8 @@
   send.addEventListener('click',() => begin());
   document.querySelector('#reset-bench').addEventListener('click',()=>{
     cancelAnimationFrame(frame);
+    document.querySelector('#exchange-log').replaceChildren();
+    phase.textContent='';
     transfer=null; exchanged=false; deliveredMessage=false;
     positions[0]={x:.16,y:.70}; positions[1]={x:.84,y:.30};
     input.value=input.defaultValue;

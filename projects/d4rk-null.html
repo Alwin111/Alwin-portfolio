@@ -78,12 +78,14 @@
     <small>Caterpillar Tech Challenge 2026 · Problem Statement 2 · 2nd Runner-Up</small>
   </div>
   <section class="control-scope" aria-labelledby="scope-heading">
-    <small>Control bench / illustrative simulation</small>
+    <small>Flight-control test console / illustrative simulation</small>
     <h2 id="scope-heading">Step the load</h2>
     <p>A sustained load arrives at 2 seconds. Adjust its size to see the output dip and the controller work back toward the setpoint.</p>
     <canvas width="720" height="300" aria-label="Simulated output over ten seconds, with the target at 100 percent"></canvas>
     <label for="load-step">Applied load <output for="load-step" id="load-value">45%</output></label>
     <input id="load-step" type="range" min="0" max="100" value="45">
+    <div class="scope-compare"><button id="save-trace" type="button">Capture reference A</button><button id="clear-trace" type="button" hidden>Clear A</button></div>
+    <p id="comparison" aria-live="polite">B · Live response. Capture A, then change the load to compare runs.</p>
     <p id="trace-description" aria-live="polite"></p>
     <small>First-order plant with bounded gain scheduling. The project’s trained LSTM and measured results are documented below.</small>
   </section>

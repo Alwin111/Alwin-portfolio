@@ -78,3 +78,5 @@
 .peer-device span { border:2px solid #35483f; border-bottom:0; padding:.16em .05em .04em; border-radius:4px 4px 0 0; font:700 clamp(.95rem,1.6vw,1.55rem)/1.1 var(--font-label); }
 .peer-device small { border:2px solid #35483f; border-top:0; border-radius:0 0 4px 4px; font:550 clamp(.52rem,.75vw,.7rem)/1.15 var(--font-label); padding:.18em .05em .4em; text-transform:none; }
 .peer-device:focus-visible { z-index:4; outline:3px solid #ffce63; }
+
+.exchange-log {padding:1rem;border-block:1px solid #718279;background:#142624}.exchange-log h3,.exchange-log ol{font:600 .85rem/1.5 var(--font-label);margin:0}.exchange-log h3{color:#b9da97;text-transform:uppercase}.exchange-log ol{padding-left:1.6em}

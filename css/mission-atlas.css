@@ -1,0 +1,43 @@
+.mission-atlas {
+  margin:clamp(1rem,4vw,4rem) auto;
+  width:min(94%,1440px);
+  box-sizing:border-box;
+  display:grid;
+  grid-template-columns:1.05fr 1.35fr .8fr;
+  background:#e5e2c7;
+  color:#1a291f;
+  border:2px solid currentColor;
+  font-family:system-ui,sans-serif;
+}
+.mission-atlas header,.atlas-map,.atlas-photo {min-width:0;padding:clamp(1rem,2.5vw,3rem)}
+.mission-atlas h2 {font-size:clamp(2.1rem,4.7vw,5.4rem);line-height:.96;letter-spacing:-.065em;margin:.8rem 0 1rem;color:inherit}
+.mission-atlas header>p:last-child {line-height:1.5;max-width:36ch}
+.atlas-caption,.atlas-photo figcaption {font:600 .72rem/1.5 monospace;text-transform:uppercase;letter-spacing:.07em}
+.atlas-map {background-color:#19342e;color:#e3eed0;background-image:linear-gradient(#ffffff0e 1px,transparent 1px),linear-gradient(90deg,#ffffff0e 1px,transparent 1px);background-size:17px 17px;display:grid;align-content:center;gap:1.3rem}
+.atlas-stack {border-left:1px dashed #a3be95;margin-left:10%;padding:12px 0}
+.atlas-layer {display:grid;grid-template-columns:minmax(42px,1fr) minmax(7rem,1fr);align-items:center;gap:12%;min-height:56px;color:inherit;text-decoration:none}
+.atlas-layer i {position:relative;height:33px;background:repeating-linear-gradient(90deg,transparent 0 13px,#e5dbaf50 13px 15px),#497565;border:2px solid #dfdeab;box-shadow:3px 5px #75846c;transform:skewY(-11deg) skewX(28deg)}
+.atlas-layer i::after {content:"";position:absolute;inset:20% 30%;border:2px dotted #f7cf79;background:#293833}
+.atlas-radio i::before {content:"";position:absolute;bottom:100%;height:30px;border-left:3px solid #ffd97a;left:8%}
+.atlas-control i {background-color:#805c3e}
+.atlas-layer b,.atlas-photo b {display:block}
+.atlas-layer span {font: .83rem/1.4 monospace}
+.atlas-layer:hover span,.atlas-layer:focus-visible span {color:#ffda85;text-decoration:underline}
+.atlas-photo {margin:0;display:grid;align-content:center;gap:1rem;background:#f4ce71}
+.atlas-photo img {display:block;width:100%;max-height:220px;object-fit:contain}
+.catalog .domain-controls {flex-wrap:wrap}
+.catalog .domain-controls button {min-height:44px;white-space:normal}
+.catalog .cover-sheet h1 {font-size:clamp(3rem,8vw,8rem)}
+@media(max-width:800px){
+ .mission-atlas {grid-template-columns:1.4fr 1fr}
+ .mission-atlas header {grid-column:1/-1}
+}
+@media(max-width:540px){
+ .mission-atlas {grid-template-columns:1fr}
+ .atlas-photo {grid-template-columns:1fr 1fr;align-items:center}
+ .atlas-photo img {max-height:100px}
+}
+.catalog .project-grid > [data-domains] {border-top:6px solid var(--manifest-ink,#244d51)}
+.catalog .project-grid > [data-domains="ml"] {--manifest-ink:#b55f35}
+.catalog .project-grid > [data-domains="wireless"] {--manifest-ink:#41679b}
+.catalog .featured-img {background-color:#d8d9bb;background-image:linear-gradient(#234c4726 1px,transparent 1px),linear-gradient(90deg,#234c4726 1px,transparent 1px);background-size:22px 22px}

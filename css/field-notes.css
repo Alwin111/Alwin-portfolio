@@ -1,0 +1,22 @@
+.bench-notes, .speaker-stubs { margin:clamp(2rem,6vw,6rem) auto; width:min(88%,72rem); color:#192821; }
+.bench-notes { border:1px solid currentColor; background:#eee9cb; padding:clamp(1rem,3vw,3rem); box-sizing:border-box; }
+.bench-notes small,.speaker-stubs small,.bench-notes figcaption { font:600 .77rem/1.4 var(--font-display,monospace); text-transform:uppercase; letter-spacing:.07em; }
+.bench-notes h2 { font-size:clamp(2rem,5vw,4rem); line-height:1.05; margin:.3rem 0 1rem; }
+.bench-layout {display:grid;grid-template-columns:1.2fr 1fr;gap:1.5rem;align-items:center;}
+.bench-layout figure {margin:0;padding:1rem;background-color:#334d42;background-image:linear-gradient(#ffffff15 1px,transparent 1px),linear-gradient(90deg,#ffffff15 1px,transparent 1px);background-size:18px 18px;color:white;}
+.bench-layout img {display:block;width:100%;height:auto;}
+.bench-entries summary {cursor:pointer; padding:.85rem 0;font-weight:700;}
+.bench-entries details {border-top:1px solid #707b67;}
+.bench-entries p {line-height:1.5;margin:0 0 1rem;}
+.bench-entries a {display:inline-block;padding:.8rem 0;text-decoration:underline;}
+.speaker-stubs {display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+.speaker-stubs a {display:grid;align-content:start;gap:.75rem;padding:1.2rem;color:inherit;background:#e5ebce;border:1px solid #314839;text-decoration:none;box-shadow:3px 3px 0 #354737;}
+.speaker-stubs a:nth-child(2) {background:#eed0ae;}
+.speaker-stubs a:nth-child(3) {background:#c6d9df;}
+.speaker-stubs strong {font-size:clamp(1.5rem,2.5vw,2.4rem);line-height:1.05;}
+.speaker-stubs span {border-top:1px dashed;padding-top:.7rem;}
+.uplink .subject-presets {border:0;padding:0;margin:1rem 0;min-width:0;}
+.subject-presets legend {font:600 .8rem/1.4 var(--font-display,monospace);margin-bottom:.35rem;}
+.uplink .subject-presets button {background:transparent;color:#d8eb88;border:1px solid #78907a;margin:.2rem .2rem .2rem 0;padding:.55rem .7rem;min-height:44px;}
+.uplink .subject-presets button:hover,.uplink .subject-presets button:focus-visible {background:#d8eb88;color:#19261d;}
+@media(max-width:720px){.bench-layout,.speaker-stubs {grid-template-columns:1fr;}}

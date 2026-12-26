@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="css/sound.css">
 <link rel="stylesheet" href="css/type-motion.css">
 <link rel="stylesheet" href="css/about-index.css">
+<link rel="stylesheet" href="css/field-notes.css">
 <style id="portfolio-scenes">
 .v-orbit {--vo-stock:#f2e6d7; --vo-size:88px; position:fixed; right:2px; top:18vh; width:var(--vo-size); aspect-ratio:104/80; pointer-events:none; z-index:8; color:#415046;}
 .vo-sky {display:block;width:100%;height:100%;opacity:.64;filter:drop-shadow(0 0 1px var(--vo-stock));}
@@ -78,6 +79,19 @@
     <figure class="profile-board"><a href="projects/vanguard.html"><img src="assets/vanguard-back-cutout.webp" alt="Reverse of the Vanguard hardware badge"><span>Vanguard / PCB reverse ↗</span></a></figure>
   </div>
 </header>
+<section class="bench-notes" aria-labelledby="bench-heading">
+  <header><small>Hardware field notes</small><h2 id="bench-heading">On my bench</h2></header>
+  <div class="bench-layout">
+    <figure><img src="assets/compatriot.webp" width="1599" height="899" alt="CompatrIoT board with its Ethernet connector on the left, ESP32 module in the middle and display on the right">
+    <figcaption>CompatrIoT · top view</figcaption></figure>
+    <div class="bench-entries">
+      <details open><summary>Ethernet jack · left edge</summary><p>A physical link I can follow from the connector to the board. On a spacecraft, what happens to instrument data when the downlink drops?</p></details>
+      <details><summary>Radio module · center</summary><p>The ESP32-C6 gives me a place to experiment with wireless firmware. How much telemetry could a ground station collect in one short pass?</p></details>
+      <details><summary>Display · right edge</summary><p>Here I can read the board directly. For a satellite hundreds of kilometers away, which readings would I want in its first status packet?</p></details>
+      <a href="projects/compatriot.html">Inspect the board ↗</a>
+    </div>
+  </div>
+</section>
 <!-- BACKGROUND -->
 <section class="section">
   <div class="container">

@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="css/sound.css">
 <link rel="stylesheet" href="css/type-motion.css">
 <link rel="stylesheet" href="css/contact-station.css">
+<link rel="stylesheet" href="css/field-notes.css">
 <style id="portfolio-scenes">
 .v-orbit {--vo-stock:#f2e6d7; --vo-size:88px; position:fixed; right:2px; top:18vh; width:var(--vo-size); aspect-ratio:104/80; pointer-events:none; z-index:8; color:#415046;}
 .vo-sky {display:block;width:100%;height:100%;opacity:.64;filter:drop-shadow(0 0 1px var(--vo-stock));}
@@ -83,6 +84,12 @@
       <header><span class="station-led" aria-hidden="true"></span> Ground station / outbound</header>
       <h2>Message uplink</h2>
       <p>Compose your message here, then review and send it in your email app.</p>
+      <fieldset class="subject-presets" hidden>
+        <legend>Start with a subject</legend>
+        <button type="button">Talk invitation</button>
+        <button type="button">Hardware collaboration</button>
+        <button type="button">Research opportunity</button>
+      </fieldset>
       <div class="uplink-fields">
         <label for="contact-name">Name<input id="contact-name" name="name" autocomplete="name" required></label>
         <label for="contact-email">Reply email<input id="contact-email" name="email" type="email" autocomplete="email" required></label>
@@ -93,6 +100,15 @@
     </form>
   </div>
 <script>
+const presets = document.querySelector('.subject-presets');
+presets.hidden = false;
+presets.addEventListener('click', event => {
+  const button = event.target.closest('button');
+  if (!button) return;
+  const subject = document.getElementById('contact-subject');
+  subject.value = button.textContent;
+  subject.focus();
+});
 const messageField = document.getElementById('contact-message');
 messageField.addEventListener('input', () => {
   const count = Array.from(messageField.value).length;

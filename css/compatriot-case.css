@@ -38,3 +38,5 @@
 .compat-case [hidden]{display:none}
 .compat-case :focus-visible {outline:3px solid #5c9dd6;outline-offset:3px}
 @media(max-width:760px){.compat-cover,.pcb-explorer,.track{grid-template-columns:minmax(0,1fr)}.compat-cover{gap:2rem}.track{gap:0}.track-filters output{flex-basis:100%}.pcb-pin{min-width:1.8rem;height:1.8rem}}
+
+.component-track { display:inline-block; padding:.7rem 1rem; margin:0 1rem 1rem; background:#253636; color:#fff5ce; font:600 .88rem var(--font-label); }

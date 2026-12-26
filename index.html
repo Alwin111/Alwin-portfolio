@@ -61,6 +61,7 @@
 .av-launch :focus-visible{outline:3px solid white;outline-offset:2px}
 @media(max-width:700px){.av-launch{grid-template-columns:minmax(0,1fr)}}
 </style>
+<link rel="stylesheet" href="css/mission-atlas.css">
 </head><body>
 <header class="site-header" data-astro-cid-fzpbxy5g="">
  <div class="container container--wide inner" data-astro-cid-fzpbxy5g="">
@@ -218,6 +219,21 @@
  </a>
 </section>
 
+<section class="mission-atlas" aria-labelledby="atlas-title">
+  <header><p class="atlas-caption">Mission overview / Concept study</p>
+    <h2 id="atlas-title">Inside a small satellite</h2>
+    <p>I use a spacecraft as a map of the questions I explore on my electronics bench. Pick a subsystem to find a related project.</p>
+  </header>
+  <div class="atlas-map" aria-label="Concept spacecraft cutaway">
+    <div class="atlas-stack">
+      <a href="projects/vanguard.html" class="atlas-layer atlas-radio"><i aria-hidden="true"></i><span>Radio deck <b>Vanguard ↗</b></span></a>
+      <a href="projects/compatriot.html" class="atlas-layer atlas-bus"><i aria-hidden="true"></i><span>Data bus <b>CompatrIoT ↗</b></span></a>
+      <a href="projects/d4rk-null.html" class="atlas-layer atlas-control"><i aria-hidden="true"></i><span>Control loop <b>D4RK NULL ↗</b></span></a>
+    </div>
+    <p class="atlas-caption">Exploded subsystem view · Concept illustration</p>
+  </div>
+  <figure class="atlas-photo"><img loading="lazy" src="assets/vanguard-cutout.webp" alt="Component side of my Vanguard hardware badge"><figcaption>From the bench <b>Vanguard PCB</b></figcaption></figure>
+</section>
 <section class="signal-lab container section" id="signal-lab" aria-labelledby="lab-title">
   <header class="lab-heading">
     <h2 id="lab-title">Satellites &amp; circuits</h2>

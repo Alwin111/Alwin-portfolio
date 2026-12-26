@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="css/sound.css">
 <link rel="stylesheet" href="css/achievements-index.css">
 <link rel="stylesheet" href="css/type-motion.css">
+<link rel="stylesheet" href="css/field-notes.css">
 <style id="portfolio-scenes">
 .v-orbit {--vo-stock:#f2e6d7; --vo-size:88px; position:fixed; right:2px; top:18vh; width:var(--vo-size); aspect-ratio:104/80; pointer-events:none; z-index:8; color:#415046;}
 .vo-sky {display:block;width:100%;height:100%;opacity:.64;filter:drop-shadow(0 0 1px var(--vo-stock));}
@@ -72,7 +73,7 @@
     <a href="index.html">← Portfolio</a>
     <h1>Achievements</h1>
     <p>I take the boards and experiments from our lab to workshops and conference stages. Here are the talks, competition results and research roles along the way.</p>
-    <a class="program-jump" href="#event-log">Browse the program ↓</a>
+    <a class="program-jump" href="#event-log">Browse the field notebook ↓</a>
   </div>
   <a class="program-pass" href="#black-hat-asia">
     <span class="pass-head">Arsenal · Selected speaker</span>
@@ -81,8 +82,13 @@
     <span class="pass-foot">CompatrIoT <span>View record ↘</span></span>
   </a>
 </section>
+<nav class="speaker-stubs" aria-label="Speaker passes">
+  <a href="#black-hat-asia"><small>Selected speaker · March 2027</small><strong>Black Hat Asia</strong><span>CompatrIoT training board ↘</span></a>
+  <a href="#black-hat-india"><small>Speaker · October 2026</small><strong>Black Hat India</strong><span>Sysrupt with Gautham Sai ↘</span></a>
+  <a href="#indiafoss"><small>Speaker · 2026</small><strong>IndiaFOSS</strong><span>Security Devroom with Gautham Sai ↘</span></a>
+</nav>
 <section class="award-log" id="event-log">
-<h2>Event program</h2>
+<h2>Field notebook</h2>
 <div class="program-filters" role="group" aria-label="Filter achievement records" hidden>
 <button type="button" data-category="all" aria-pressed="true">All records</button>
 <button type="button" data-category="talks" aria-pressed="false">Speaking</button>
@@ -153,10 +159,12 @@
     record.open = true;
     record.scrollIntoView();
   }
-  document.querySelector('.program-pass').addEventListener('click', () => {
-    filter('all');
-    document.getElementById('black-hat-asia').open = true;
-  });
+  for (const pass of document.querySelectorAll('.program-pass, .speaker-stubs a')) {
+    pass.addEventListener('click', () => {
+      filter('all');
+      document.querySelector(pass.hash).open = true;
+    });
+  }
   window.addEventListener('hashchange', revealRecord);
   revealRecord();
 })();

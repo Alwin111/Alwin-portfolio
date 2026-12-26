@@ -29,3 +29,16 @@ flip.addEventListener('click', () => {
   if (reverse) updateReadout('Reverse side', 'Turn the board over again to inspect the components on the front.');
   else updateReadout(...parts[selected]);
 });
+
+const stages = document.querySelectorAll('[data-stage]');
+function markStage() {
+  for (const stage of stages) stage.setAttribute('aria-pressed', String(stage.dataset.stage === selected));
+}
+diagram.addEventListener('click', markStage);
+for (const stage of stages) {
+  stage.addEventListener('click', () => {
+    if (reverse) flip.click();
+    diagram.querySelector('[data-part="' + stage.dataset.stage + '"]').click();
+  });
+}
+markStage();

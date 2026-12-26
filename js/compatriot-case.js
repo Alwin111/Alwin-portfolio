@@ -25,3 +25,10 @@ filters.addEventListener('click', event => {
   }
   filters.querySelector('output').value = count + ' challenges';
 });
+
+for (const link of document.querySelectorAll('[data-related]')) {
+  link.addEventListener('click', () => {
+    filters.querySelector('[data-track="' + link.dataset.related + '"]').click();
+    document.querySelector('#challenges h2').focus({ preventScroll: true });
+  });
+}

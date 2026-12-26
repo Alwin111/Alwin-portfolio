@@ -18,3 +18,5 @@
 .control-tools { margin:0;padding:1rem 5vw;border-bottom:1px solid var(--border); }
 .control-case .project-section h2 {font-family:var(--font-print-geometric);font-size:clamp(2rem,4vw,4rem);letter-spacing:-.045em;}
 @media(max-width:800px){.control-cover{grid-template-columns:minmax(0,1fr);}}
+
+.scope-compare {display:flex;gap:.7rem;flex-wrap:wrap}.scope-compare button {font:600 .85rem var(--font-label);padding:.8rem;background:#e5dea3;border:1px solid #abbfae;color:#14251c;cursor:pointer}#comparison{font:500 .84rem/1.5 var(--font-label);color:#f6dea2}
